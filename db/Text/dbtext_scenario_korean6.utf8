@@ -1,0 +1,115 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean6_killed,"""Your leader has been killed!"""
+
+tx_k6_blank,""""""
+
+
+// 6,
+tx_k6_name,"""意外的盟友"""
+tx_k6_brief,""""""
+tx_k6_victory,"""你獲勝了！"""
+tx_k6_loss,"""你戰敗了。"""
+tx_k6_hints,"""●　及早建造花郎，才能讓他們上陣。\n\n●　可以試著讓間諜走陸路穿越百濟和高句麗，或在公海上硬闖海盜的封鎖。\n\n●　別妄想擊敗百濟或高句麗！你只需穿過他們抵達中國。\n\n●　用護衛指令確保間諜安全！\n\n●　抵達中國後，他們很可能派使節回訪新羅，你也得保護這位使節。"""
+tx_k6_history,"""伽耶已遭併吞，日本在當地的據點不復存在。新羅培育了一支青年志願軍事團體－花郎。新羅與高句麗、百濟的衝突仍在持續。高句麗已與中國決裂。新羅如今有機會與中國締結戰略同盟，共同擊敗彼此的敵人。然而，中國與新羅之間盡是敵對的領土。"""
+tx_k6_desc,"""政局不斷動盪。高句麗、百濟與新羅仍爭戰不休，但日本的影響力已經萎縮，高句麗也與中國決裂。高句麗三面受敵，正是最脆弱的時候。與中國締結戰略同盟，可能使高句麗陷入兩面作戰，即使強大如高句麗也撐不住。然而新羅與中國之間的領土全在高句麗手中，日本海盜又在海上橫行無忌。要讓間諜平安抵達中國締結同盟並不容易。\n\n擊退百濟與高句麗，同時派間諜前往中國。不惜一切確保與中國結盟！"""
+tx_k6_date,"""西元634-647年"""
+
+tx_k6_pobj1,"""搶在百濟或高句麗之前，護送任一間諜抵達中國的城市中心。提防百濟和高句麗的巡邏隊與封鎖！"""
+tx_k6_pobj1_short,"""把任一間諜送到中國"""
+
+tx_k6_pobj2,"""中國很高興聽到新羅的結盟提議，已派出一位使臣。將使臣平安護送到新羅；他若喪命，新羅的未來也隨之斷送。待他們協商完畢，同盟即正式成立。（可在子母畫面視窗找到中國使臣。）"""
+tx_k6_pobj2_short,"""護送中國使臣"""
+
+tx_k6_pirates,"""中國使臣要求新羅證明軍事實力。摧毀附近海域日本海盜的所有要塞，剷除他們的據點。"""
+tx_k6_pirates_short,"""摧毀所有海盜要塞"""
+
+tx_k6_queen,"""若善德女王身亡，你就會落敗。"""
+tx_k6_queen_short,"""善德女王被殺"""
+
+tx_k6_city,"""若新羅的城市中心被摧毀，你就會落敗"""
+tx_k6_city_short,"""新羅被摧毀"""
+
+tx_k6_emissary_lose,"""若中國使臣身亡，你就會落敗。"""
+tx_k6_emissary_lose_short,"""中國使臣身亡"""
+
+tx_k6_tower,"""建造瞻星臺以擴大視野"""
+tx_k6_tower_short,"""建造瞻星臺"""
+tx_k6_pobj3_short,"""建造五名花郎"""
+tx_k6_pobj3,"""建造首批五名花郎以激勵戰士"""
+	//END OBJECTIVES
+
+
+tx_k6_koguryo_ally,"""中國與百濟結盟倒數"""
+//  tx_k6_your_diplomat_has_reached,"""Your diplomat has reached China!"""
+//  tx_k6_guide_the_chinese,"""Escort the Chinese emmisary to your city center."""
+//  tx_k6_ensure_safety,"""Ensure that no harm comes to him, or the political repurcussions would be severe!"""
+
+//  tx_k6_go_home_with_china,"""Your diplomat has reached China!  Escort the Chinese emmisary to your city center.  Ensure that no harm comes to him, or the political repurcussions would be severe!"""
+
+tx_k6_initial_help,"""新羅無法獨力擊敗百濟和高句麗。派間諜前往中國締結同盟。你很可能得一路殺過去，但別嘗試攻打百濟或高句麗的都城！雖然你可以晉升到下一時代來升級單位與建築，敵人在自家境內仍遠比你強大。"""
+
+//  tx_k6_the_chinese_diplomat_has,"""The Chinese Priest has reached your city center!"""
+
+
+tx_k6_you_have_built_the,"""你已建造出規定數量的花郎！"""
+tx_k6_hwarang_rock_your_world,"""這五名花郎將激勵附近部隊在戰鬥中更加驍勇！\n（戰鬥傷害增加20%）"""
+
+tx_k6_hwarang_built,"""你已建造出規定數量的花郎！這五名花郎將激勵附近部隊在戰鬥中更加驍勇！\n（戰鬥傷害增加20%）"""
+
+tx_k6_tower_built,"""你建成了瞻星臺！"""
+tx_k6_pirates_dead_matey_arr,"""你已降服海盜，他們停止對你的攻擊了！"""
+tx_k6_clear_seas,"""現在要送間諜到中國，海路應該暢通多了！"""
+
+tx_k6_a_diplomat_from_koguryo,"""百濟的外交使節已開始與中國協商結盟！中國傳話說他們寧可與新羅結盟，會拖延與百濟的談判……但拖不了太久。立刻火速派間諜前往中國！"""
+
+//  tx_k6_intro_00,"""Korea, 634 A.D."""
+//  tx_k6_intro_01,"""Japan controls the seas."""
+//  tx_k6_intro_02,"""Koguryo and Paekche control the lands between Silla and China"""
+//  tx_k6_intro_03,"""But if Silla can get a diplomat to China, \nan alliance could be formed that would forever change the balance of power in Korea."""
+
+//tx_k6_intro_01,"""The political landscape is in continuous upheaval.  Koguryo, Paekche, and Silla are still contentious,"""
+//tx_k6_intro_02,"""but Japan's influence has atrophied, and Koguryo has broken ties with China."""
+//tx_k6_intro_03,"""With enemies on all three sides, Koguryo is at its most vulnerable."""
+//tx_k6_intro_04,"""A strategic alliance between Silla and China could bring such military force to bear which even the powerful Koguryo could not survive."""
+//tx_k6_intro_05,"""But Koguryo controls all the territory between Silla and China.  \nAnd Japanese pirates prowl the seas with impunity."""
+//tx_k6_intro_06,"""Getting a diplomat to China safely to form an alliance will not be easy."""
+
+tx_k6_queen_dead,"""女王駕崩了。噩耗將重創王國。少了她的指引，新羅必亡！"""
+tx_k6_ambassador_dead,"""中國使臣身亡。中國恐怕很長一段時間都不會再相信新羅的示好。"""
+tx_k6_silla_sacked,"""新羅都城遭到洗劫！曾經強盛的王國再也無法從這一擊中恢復。"""
+tx_k6_chinas_patience_01,"""中國的耐心耗盡了。他們決定與百濟結盟，向新羅開戰！"""
+tx_k6_chinas_patience_02,"""我們無望抵擋中國與百濟的聯合大軍。只能投降。"""
+
+//  tx_k6_escort_emissary_01,"""The Chinese are pleased to hear Silla's offer of an alliance.  They have provided an ambassador."""
+//  tx_k6_escort_emissary_02,"""Escort the ambassador safely to Queen Sonduk.  Once they have negotiated, the alliance will be official."""
+//  tx_k6_escort_emissary,"""The Chinese are pleased to hear Silla's offer of an alliance.  They have provided an ambassador.  Escort the ambassador safely to Queen Sonduk.  Once they have negotiated, the alliance will be official."""
+
+//  tx_k6_now_get_piractes,"""The Chinese emmisary demands that Silla prove it's military.  Destroy the strongholds of the Japanese Pirates in the nearby waters."""
+
+tx_k6_victory_01,"""新羅與中國締結了同盟。威武的花郎軍已踏上戰場。"""
+tx_k6_victory_02,"""朝鮮半島再度統一的舞台已經搭好。"""
+
+///DISPLAY NAMES
+
+tx_k6_name_Shanghai,"""上海"""
+tx_k6_name_Pusan,"""釜山"""
+tx_k6_name_Chongjin,"""清津"""
+tx_k6_name_Hwangju,"""黃州"""
+tx_k6_name_paekchecitycenter,"""百濟城市中心"""
+tx_k6_name_chinesediplomat,"""中國使臣"""
+tx_k6_name_koguryocitycenter,"""高句麗城市中心"""
+tx_k6_name_queensonduk,"""善德女王"""
+tx_k6_name_silla,"""新羅"""
+
+tx_k6_name_human,"""新羅"""
+tx_k6_name_koguryo,"""高句麗"""
+tx_k6_name_paekche,"""百濟"""
+tx_k6_name_china,"""中國"""
+tx_k6_name_japan,"""日本"""
+tx_k6_name_fake_human,"""新羅"""
+
+tx_k6_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k6_blurb_hwarang_count,"""已建造花郎：%COUNT%"""
+tx_k6_blurb_enough,"""夠了！"""
+

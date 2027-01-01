@@ -1,0 +1,560 @@
+﻿// NAME,TEXT
+
+// Epochs,
+tx_enum_eTechTreeEpoch_0,"""無"""
+tx_enum_eTechTreeEpoch_1,"""石器時代"""
+tx_enum_eTechTreeEpoch_2,"""銅器時代"""
+tx_enum_eTechTreeEpoch_3,"""青銅時代"""
+tx_enum_eTechTreeEpoch_4,"""鐵器時代"""
+tx_enum_eTechTreeEpoch_5,"""黑暗時代"""
+tx_enum_eTechTreeEpoch_6,"""中世紀"""
+tx_enum_eTechTreeEpoch_7,"""文藝復興"""
+tx_enum_eTechTreeEpoch_8,"""帝國時代"""
+tx_enum_eTechTreeEpoch_9,"""啟蒙時代"""
+tx_enum_eTechTreeEpoch_10,"""工業時代"""
+tx_enum_eTechTreeEpoch_11,"""現代"""
+tx_enum_eTechTreeEpoch_12,"""原子時代"""
+tx_enum_eTechTreeEpoch_13,"""數位時代"""
+tx_enum_eTechTreeEpoch_14,"""基因時代"""
+tx_enum_eTechTreeEpoch_15,"""合成時代"""
+
+// Epochs, symbolic
+// (i.e. in English, they'll be Arabic numerals for phrases like 'Epoch 12'
+// but apparently in Russian you need to use Roman numerals for that)
+tx_epoch_symbolic_1,"""1"""
+tx_epoch_symbolic_2,"""2"""
+tx_epoch_symbolic_3,"""3"""
+tx_epoch_symbolic_4,"""4"""
+tx_epoch_symbolic_5,"""5"""
+tx_epoch_symbolic_6,"""6"""
+tx_epoch_symbolic_7,"""7"""
+tx_epoch_symbolic_8,"""8"""
+tx_epoch_symbolic_9,"""9"""
+tx_epoch_symbolic_10,"""10"""
+tx_epoch_symbolic_11,"""11"""
+tx_epoch_symbolic_12,"""12"""
+tx_epoch_symbolic_13,"""13"""
+tx_epoch_symbolic_14,"""14"""
+tx_epoch_symbolic_15,"""15"""
+
+// colors,
+tx_enum_ePlayerColor_0,"""藍色"""
+tx_enum_ePlayerColor_1,"""紅色"""
+tx_enum_ePlayerColor_2,"""綠色"""
+tx_enum_ePlayerColor_3,"""橙色"""
+tx_enum_ePlayerColor_4,"""洋紅色"""
+tx_enum_ePlayerColor_5,"""青色"""
+tx_enum_ePlayerColor_6,"""黃色"""
+tx_enum_ePlayerColor_7,"""淡紫色"""
+tx_enum_ePlayerColor_8,"""紫色"""
+tx_enum_ePlayerColor_9,"""黃金"""
+tx_enum_ePlayerColor_10,"""灰色"""
+
+// Climates,
+tx_enum_eClimate_0,"""溫帶"""
+tx_enum_eClimate_1,"""乾燥"""
+tx_enum_eClimate_2,"""熱帶"""
+
+// Player Type,
+tx_enum_ePlayerType_0,"""玩家"""
+tx_enum_ePlayerType_1,"""電腦"""
+tx_enum_ePlayerType_2,"""觀戰者"""
+tx_enum_ePlayerType_3,"""無效"""
+
+// Front-end player type (includes open and computer difficulty)
+tx_enum_eFePlayerType_0,"""玩家"""
+tx_enum_eFePlayerType_1,"""觀戰者"""
+tx_enum_eFePlayerType_2,"""開放"""
+tx_enum_eFePlayerType_3,"""開放（觀戰）"""
+//tx_enum_eFePlayerType_4,"""Computer"""
+tx_enum_eFePlayerType_4,"""電腦（最簡單）"""
+tx_enum_eFePlayerType_5,"""電腦（很簡單）"""
+tx_enum_eFePlayerType_6,"""電腦（簡單）"""
+tx_enum_eFePlayerType_7,"""電腦（普通）"""
+tx_enum_eFePlayerType_8,"""電腦（困難）"""
+tx_enum_eFePlayerType_9,"""電腦（最困難）"""
+
+// front-end player handicap
+tx_enum_eFePlayerHandicap_0,"""新手"""
+tx_enum_eFePlayerHandicap_1,"""一般"""
+tx_enum_eFePlayerHandicap_2,"""熟練"""
+tx_enum_eFePlayerHandicap_3,"""高手"""
+tx_enum_eFePlayerHandicap_4,"""遊戲之神"""
+
+// Civilization,
+tx_enum_ePlayerCivilization_0,"""德國"""
+tx_enum_ePlayerCivilization_1,"""英國"""
+tx_enum_ePlayerCivilization_2,"""羅馬"""
+tx_enum_ePlayerCivilization_3,"""美國"""
+tx_enum_ePlayerCivilization_4,"""希臘"""
+tx_enum_ePlayerCivilization_5,"""中國"""
+tx_enum_ePlayerCivilization_6,"""韓國"""
+tx_enum_ePlayerCivilization_7,"""日本"""
+tx_enum_ePlayerCivilization_8,"""埃及"""
+tx_enum_ePlayerCivilization_9,"""土耳其"""
+tx_enum_ePlayerCivilization_10,"""巴比倫"""
+tx_enum_ePlayerCivilization_11,"""印加"""
+tx_enum_ePlayerCivilization_12,"""阿茲特克"""
+tx_enum_ePlayerCivilization_13,"""馬雅"""
+
+// Region
+tx_enum_eCivilizationRegion_0,"""西方"""
+tx_enum_eCivilizationRegion_1,"""遠東"""
+tx_enum_eCivilizationRegion_2,"""中東"""
+tx_enum_eCivilizationRegion_3,"""中美洲"""
+
+//resource Levels
+tx_enum_eResourceLevels_0, """低"""
+tx_enum_eResourceLevels_1, """防守"""
+tx_enum_eResourceLevels_2, """標準"""
+tx_enum_eResourceLevels_3, """高"""
+tx_enum_eResourceLevels_4, """死鬥"""
+
+//map revealed level
+tx_enum_eMapRevealedLevel_0,"""未揭露"""
+tx_enum_eMapRevealedLevel_1,"""已探索"""
+tx_enum_eMapRevealedLevel_2,"""全揭露"""
+
+// crown type (eCrownType starts with kCrownType_Invalid = -1)
+tx_enum_eCrownType_0,"""無效"""
+tx_enum_eCrownType_1,"""軍事"""
+tx_enum_eCrownType_2,"""經濟"""
+tx_enum_eCrownType_3,"""帝國"""
+
+
+// Geography,
+tx_enum_eGeography_0,"""小型島嶼"""
+tx_enum_eGeography_1,"""大型島嶼"""
+tx_enum_eGeography_2,"""大陸"""
+tx_enum_eGeography_3,"""平原"""
+tx_enum_eGeography_4,"""地中海"""
+tx_enum_eGeography_5,"""盤古大陸"""
+
+// Forestation,
+tx_enum_eForestation_0,"""稀疏"""
+tx_enum_eForestation_1,"""中等"""
+tx_enum_eForestation_2,"""茂密"""
+
+// difficulty setting,
+tx_enum_eDifficultySetting_0,"""最簡單"""
+tx_enum_eDifficultySetting_1,"""很簡單"""
+tx_enum_eDifficultySetting_2,"""簡單"""
+tx_enum_eDifficultySetting_3,"""普通"""
+tx_enum_eDifficultySetting_4,"""困難"""
+tx_enum_eDifficultySetting_5,"""最困難"""
+
+// graphic model detail,
+tx_enum_eGraphicModelDetail_0,"""低"""
+tx_enum_eGraphicModelDetail_1,"""中等"""
+tx_enum_eGraphicModelDetail_2,"""高"""
+
+// graphic animation detail
+tx_enum_eGraphicAnimDetail_0,"""低"""
+tx_enum_eGraphicAnimDetail_1,"""中等"""
+tx_enum_eGraphicAnimDetail_2,"""高"""
+
+// graphic effect detail,
+tx_enum_eGraphicEffectDetail_0,"""低"""
+tx_enum_eGraphicEffectDetail_1,"""中等"""
+tx_enum_eGraphicEffectDetail_2,"""高"""
+tx_enum_eGraphicEffectDetail_3,"""極高"""
+tx_enum_eGraphicEffectDetail_4,"""自訂"""
+
+// graphic weather detail
+tx_enum_eGraphicWtherDetail_0,"""低"""
+tx_enum_eGraphicWtherDetail_1,"""中等"""
+tx_enum_eGraphicWtherDetail_2,"""高"""
+tx_enum_eGraphicWtherDetail_3,"""極高"""
+
+// graphic water detail
+tx_enum_eGraphicWaterDetail_0,"""低"""
+tx_enum_eGraphicWaterDetail_1,"""中等"""
+tx_enum_eGraphicWaterDetail_2,"""高"""
+
+// graphic terrain detail
+tx_enum_eGraphicTerrainDetail_0,"""低"""
+tx_enum_eGraphicTerrainDetail_1,"""中等"""
+tx_enum_eGraphicTerrainDetail_2,"""高"""
+
+// Graphic Shadow Light Detail,
+tx_enum_eGraphicShLtDetail_0,"""低"""
+tx_enum_eGraphicShLtDetail_1,"""中等"""
+tx_enum_eGraphicShLtDetail_2,"""高"""
+tx_enum_eGraphicShLtDetail_4,"""自訂"""
+
+// view selection,
+tx_enum_eGraphicViewSelection_0,"""關閉"""
+tx_enum_eGraphicViewSelection_1,"""主畫面"""
+tx_enum_eGraphicViewSelection_2,"""主畫面和子母畫面"""
+
+// victory conditions - launch screen,
+tx_enum_eVictoryClauseWidget_0,"""征服"""
+tx_enum_eVictoryClauseWidget_1,"""王冠（數量）"""
+tx_enum_eVictoryClauseWidget_2,"""王冠（限時）"""
+tx_enum_eVictoryClauseWidget_3,"""由腳本決定"""
+tx_enum_eVictoryClauseWidget_4,"""山丘之王"""
+tx_enum_eVictoryClauseWidget_5,"""首都"""
+tx_enum_eVictoryClauseWidget_6,"""盟友首都"""
+tx_enum_eVictoryClauseWidget_7,"""弒君"""
+tx_enum_eVictoryClauseWidget_8,"""熱點"""
+tx_enum_eVictoryClauseWidget_9,"""領土控制"""
+tx_enum_eVictoryClauseWidget_10,"""唯一生還者"""
+tx_enum_eVictoryClauseWidget_11,"""領土熱點"""
+
+// river level,
+tx_enum_eRiverLevel_0,"""無"""
+tx_enum_eRiverLevel_1,"""少量"""
+tx_enum_eRiverLevel_2,"""大量"""
+
+// land elevation,
+tx_enum_eElevation_0,"""低地"""
+tx_enum_eElevation_1,"""丘陵"""
+tx_enum_eElevation_2,"""山脈"""
+
+// time of day,
+tx_enum_eTimeOfDay_0,"""黎明"""
+tx_enum_eTimeOfDay_1,"""午後"""
+tx_enum_eTimeOfDay_2,"""黃昏"""
+tx_enum_eTimeOfDay_3,"""夜晚"""
+
+// seasons,
+tx_enum_eSeason_0,"""冬季"""
+tx_enum_eSeason_1,"""春季"""
+tx_enum_eSeason_2,"""夏季"""
+tx_enum_eSeason_3,"""秋季"""
+
+// victory conditions
+tx_enum_eVictoryCondType_0,"""征服"""
+tx_enum_eVictoryCondType_1,"""王冠（數量）"""
+tx_enum_eVictoryCondType_2,"""王冠（限時）"""
+tx_enum_eVictoryCondType_3,"""由腳本決定"""
+tx_enum_eVictoryCondType_4,"""山丘之王"""
+tx_enum_eVictoryCondType_5,"""首都"""
+tx_enum_eVictoryCondType_6,"""盟友首都"""
+tx_enum_eVictoryCondType_7,"""弒君"""
+tx_enum_eVictoryCondType_8,"""熱點"""
+tx_enum_eVictoryCondType_9,"""領土控制"""
+tx_enum_eVictoryCondType_10,"""唯一生還者"""
+tx_enum_eVictoryCondType_11,"""領土熱點"""
+
+// shadow detail,
+tx_enum_eGraphicShadowDetail_0,"""關閉"""
+tx_enum_eGraphicShadowDetail_1,"""低"""
+tx_enum_eGraphicShadowDetail_2,"""中等"""
+tx_enum_eGraphicShadowDetail_3,"""高"""
+tx_enum_eGraphicShadowDetail_4,"""非常高"""
+tx_enum_eGraphicShadowDetail_5,"""極高"""
+
+// texture detail,
+tx_enum_eGraphicTextureDetail_0,"""低"""
+tx_enum_eGraphicTextureDetail_1,"""中等"""
+tx_enum_eGraphicTextureDetail_2,"""高"""
+
+// display modes,
+tx_enum_eDisplayMode_0,"""800 x 600，32 bpp"""
+tx_enum_eDisplayMode_1,"""800 x 600，16 bpp"""
+tx_enum_eDisplayMode_2,"""1024 x 768，32 bpp"""
+tx_enum_eDisplayMode_3,"""1024 x 768，16 bpp"""
+tx_enum_eDisplayMode_4,"""1280 x 960，32 bpp"""
+tx_enum_eDisplayMode_5,"""1280 x 960，16 bpp"""
+tx_enum_eDisplayMode_6,"""1366 x 768，32 bpp"""
+tx_enum_eDisplayMode_7,"""1366 x 768，16 bpp"""
+tx_enum_eDisplayMode_8,"""1600 x 1200，32 bpp"""
+tx_enum_eDisplayMode_9,"""1600 x 1200，16 bpp"""
+tx_enum_eDisplayMode_10,"""1920 x 1080，32 bpp"""
+tx_enum_eDisplayMode_11,"""1920 x 1080，16 bpp"""
+
+// display resolution,
+tx_enum_eDisplayResolution_0,"""800 x 600"""
+tx_enum_eDisplayResolution_1,"""1024 x 768"""
+tx_enum_eDisplayResolution_2,"""1280 x 960"""
+tx_enum_eDisplayResolution_3,"""1366 x 768"""
+tx_enum_eDisplayResolution_4,"""1600 x 1200"""
+tx_enum_eDisplayResolution_5,"""1920 x 1080"""
+
+// default graphical setting
+tx_enum_eGraphicDefaultSet_0,"""建議設定"""
+tx_enum_eGraphicDefaultSet_1,"""最快速度"""
+tx_enum_eGraphicDefaultSet_2,"""最高畫質"""
+tx_enum_eGraphicDefaultSet_3,"""自訂"""
+
+// tool tip mode,
+tx_enum_eTooltipsMode_0,"""關閉"""
+tx_enum_eTooltipsMode_1,"""精簡"""
+tx_enum_eTooltipsMode_2,"""詳細"""
+tx_enum_eTooltipsMode_3,"""兩者"""
+
+// advanced effects detail,
+tx_enum_eGraphicAdvFxDetail_0,"""低"""
+tx_enum_eGraphicAdvFxDetail_1,"""中等"""
+tx_enum_eGraphicAdvFxDetail_2,"""高"""
+tx_enum_eGraphicAdvFxDetail_3,"""非常高"""
+
+// weather detail
+tx_enum_eGraphicWeatherDetail_0,"""低"""
+tx_enum_eGraphicWeatherDetail_1,"""中等"""
+tx_enum_eGraphicWeatherDetail_2,"""高"""
+tx_enum_eGraphicWeatherDetail_3,"""非常高"""
+
+// advanced water detail level,
+tx_enum_eGraphicAdvWtrDetail_0,"""低"""
+tx_enum_eGraphicAdvWtrDetail_1,"""中等"""
+tx_enum_eGraphicAdvWtrDetail_2,"""高"""
+
+// alliance Line of sight,
+tx_enum_eAllianceLOSState_0,"""完整"""
+tx_enum_eAllianceLOSState_1,"""建築"""
+tx_enum_eAllianceLOSState_2,"""機動單位"""
+tx_enum_eAllianceLOSState_3,"""無"""
+
+// alliance duration,
+tx_enum_eAllianceDuration_0,"""直到開戰"""
+tx_enum_eAllianceDuration_1,"""限時"""
+
+// diplomatic state,
+tx_enum_eDiplomaticState_0,"""敵對"""
+tx_enum_eDiplomaticState_1,"""中立"""
+tx_enum_eDiplomaticState_2,"""同盟"""
+
+// alliance border permissions,
+tx_enum_eAllianceBorderPerm_0,"""完整"""
+tx_enum_eAllianceBorderPerm_1,"""民用"""
+tx_enum_eAllianceBorderPerm_2,"""貿易"""
+tx_enum_eAllianceBorderPerm_3,"""無"""
+
+// alliance resource rights,
+tx_enum_eAllianceResRight_0,"""完整"""
+tx_enum_eAllianceResRight_1,"""指定"""
+tx_enum_eAllianceResRight_2,"""無"""
+
+// MP destroyed player modes,
+tx_enum_eMPDestroyPlayerMode_0,"""移除"""
+tx_enum_eMPDestroyPlayerMode_1,"""防守"""
+tx_enum_eMPDestroyPlayerMode_2,"""建立電腦玩家"""
+
+// MP destroyed player mode (with AI difficulty rolled in)
+tx_enum_eMPDestroyPlyrAIDiff_0,"""移除"""
+tx_enum_eMPDestroyPlyrAIDiff_1,"""防守"""
+tx_enum_eMPDestroyPlyrAIDiff_2,"""電腦接手（最簡單）"""
+tx_enum_eMPDestroyPlyrAIDiff_3,"""電腦接手（很簡單）"""
+tx_enum_eMPDestroyPlyrAIDiff_4,"""電腦接手（簡單）"""
+tx_enum_eMPDestroyPlyrAIDiff_5,"""電腦接手（普通）"""
+tx_enum_eMPDestroyPlyrAIDiff_6,"""電腦接手（困難）"""
+tx_enum_eMPDestroyPlyrAIDiff_7,"""電腦接手（最困難）"""
+
+// mp game type,
+//tx_enum_eMPGameType_0,"""Random Map"""
+//tx_enum_eMPGameType_1,"""Load Saved Game"""
+//tx_enum_eMPGameType_2,"""Scenario"""
+
+// gamespy rating type
+tx_enum_eGameSpyRating_0,"""不計分"""
+tx_enum_eGameSpyRating_1,"""錦標賽"""
+tx_enum_eGameSpyRating_2,"""遭遇戰"""
+
+// gamespy privacy type
+tx_enum_eGameSpyPrivacy_0,"""開放"""
+tx_enum_eGameSpyPrivacy_1,"""密碼"""
+
+// game speed,
+tx_enum_eGameSpeed_0,"""慢"""
+tx_enum_eGameSpeed_1,"""普通"""
+tx_enum_eGameSpeed_2,"""快"""
+tx_enum_eGameSpeed_3,"""非常快"""
+
+// team modes,
+tx_enum_eTeamMode_0,"""未鎖定"""
+tx_enum_eTeamMode_1,"""鎖定"""
+tx_enum_eTeamMode_2,"""合作模式"""
+
+// teams
+tx_enum_eTeam_0,"""1"""
+tx_enum_eTeam_1,"""2"""
+tx_enum_eTeam_2,"""3"""
+tx_enum_eTeam_3,"""4"""
+tx_enum_eTeam_4,"""5"""
+tx_enum_eTeam_5,"""6"""
+tx_enum_eTeam_6,"""7"""
+tx_enum_eTeam_7,"""8"""
+tx_enum_eTeam_8,"""9"""
+tx_enum_eTeam_9,"""10"""
+
+
+// EDITOR ENUMS,
+// weather state,
+tx_enum_eWeatherState_0,"""無－請勿使用！"""
+tx_enum_eWeatherState_1,"""普通"""
+tx_enum_eWeatherState_2,"""小雨"""
+tx_enum_eWeatherState_3,"""小雪"""
+tx_enum_eWeatherState_4,"""輕度沙塵暴"""
+tx_enum_eWeatherState_5,"""颶風"""
+tx_enum_eWeatherState_6,"""暴風雪"""
+tx_enum_eWeatherState_7,"""沙暴"""
+
+// territory renaming modes
+tx_enum_eTerritoryRenameMode_0,"""依所有者文明命名"""
+tx_enum_eTerritoryRenameMode_1,"""依所有者地區命名"""
+tx_enum_eTerritoryRenameMode_2,"""依文明命名"""
+tx_enum_eTerritoryRenameMode_3,"""依地區命名"""
+tx_enum_eTerritoryRenameMode_4,"""使用所有領土名稱"""
+
+// GFX ENUMS,
+// messagebox enums,
+tx_enum_eMessageBoxReturn_0,"""是"""
+tx_enum_eMessageBoxReturn_1,"""否"""
+tx_enum_eMessageBoxReturn_2,"""確定"""
+tx_enum_eMessageBoxReturn_3,"""取消"""
+tx_enum_eMessageBoxReturn_4,"""中止"""
+tx_enum_eMessageBoxReturn_5,"""忽略"""
+tx_enum_eMessageBoxReturn_6,"""重試"""
+
+// UNIT ENUMS,
+// unit rps,
+// Sorry, localization folks!  I had to shuffle these around ca 17-2-2005
+tx_enum_eUnitRPS_0,"""空值"""
+tx_enum_eUnitRPS_1,"""輕步兵"""
+tx_enum_eUnitRPS_2,"""重步兵"""
+tx_enum_eUnitRPS_3,"""輕砲"""
+tx_enum_eUnitRPS_4,"""防空"""
+tx_enum_eUnitRPS_5,"""重砲"""
+tx_enum_eUnitRPS_6,"""輕騎乘"""
+tx_enum_eUnitRPS_7,"""重騎乘"""
+tx_enum_eUnitRPS_8,"""市民"""
+tx_enum_eUnitRPS_9,"""祭司"""
+tx_enum_eUnitRPS_10,"""建築物"""
+tx_enum_eUnitRPS_11,"""陸上非戰鬥單位"""
+tx_enum_eUnitRPS_12,"""攻城槌"""
+tx_enum_eUnitRPS_13,"""HERC機甲"""
+tx_enum_eUnitRPS_14,"""動物"""
+tx_enum_eUnitRPS_15,"""戰術轟炸機"""
+tx_enum_eUnitRPS_16,"""戰鬥機"""
+tx_enum_eUnitRPS_17,"""轟炸機"""
+tx_enum_eUnitRPS_18,"""原子轟炸機"""
+tx_enum_eUnitRPS_19,"""直升機"""
+tx_enum_eUnitRPS_20,"""空中非戰鬥單位"""
+tx_enum_eUnitRPS_21,"""潛艇"""
+tx_enum_eUnitRPS_22,"""核子潛艇"""
+tx_enum_eUnitRPS_23,"""戰鬥槳帆船"""
+tx_enum_eUnitRPS_24,"""風帆戰艦"""
+tx_enum_eUnitRPS_25,"""巡防艦"""
+tx_enum_eUnitRPS_26,"""蓋倫帆船"""
+tx_enum_eUnitRPS_27,"""主力艦"""
+tx_enum_eUnitRPS_28,"""驅逐艦"""
+tx_enum_eUnitRPS_29,"""特種部隊"""
+tx_enum_eUnitRPS_30,"""運輸船"""
+tx_enum_eUnitRPS_31,"""海上非戰鬥單位"""
+tx_enum_eUnitRPS_32,"""海岸防禦"""
+tx_enum_eUnitRPS_33,"""戰鬥建築"""
+tx_enum_eUnitRPS_34,"""特種部隊"""
+tx_enum_eUnitRPS_35,"""相剋類型數量"""
+
+// Forest Types
+tx_enum_eForestTypes_0,"""溫帶1"""
+tx_enum_eForestTypes_1,"""溫帶2"""
+tx_enum_eForestTypes_2,"""溫帶3"""
+tx_enum_eForestTypes_3,"""完全隨機"""
+
+// Terrain Types
+tx_enum_eTerrTypeFlags_0,"""草地"""
+tx_enum_eTerrTypeFlags_1,"""丘陵和山脈"""
+tx_enum_eTerrTypeFlags_2,"""森林"""
+tx_enum_eTerrTypeFlags_3,"""海灘和沿岸"""
+tx_enum_eTerrTypeFlags_4,"""河岸"""
+tx_enum_eTerrTypeFlags_5,"""無法通行"""
+
+// Warplan Filter
+tx_enum_eWarPlanFilter_0,"""已送出"""
+tx_enum_eWarPlanFilter_1,"""已收到"""
+
+// initial cease fire
+tx_enum_eCeaseFireTime_0,"""無"""
+tx_enum_eCeaseFireTime_1,"""2分鐘"""
+tx_enum_eCeaseFireTime_2,"""5分鐘"""
+tx_enum_eCeaseFireTime_3,"""10分鐘"""
+tx_enum_eCeaseFireTime_4,"""15分鐘"""
+
+// population capacity per territory
+tx_enum_eTerrPopCap_0,"""20"""
+tx_enum_eTerrPopCap_1,"""30"""
+tx_enum_eTerrPopCap_2,"""40"""
+tx_enum_eTerrPopCap_3,"""50"""
+tx_enum_eTerrPopCap_4,"""60"""
+
+// max population per player
+tx_enum_eMaxPopulation_0,"""100"""
+tx_enum_eMaxPopulation_1,"""200"""
+tx_enum_eMaxPopulation_2,"""400"""
+tx_enum_eMaxPopulation_3,"""600"""
+tx_enum_eMaxPopulation_4,"""800"""
+tx_enum_eMaxPopulation_5,"""1000"""
+tx_enum_eMaxPopulation_6,"""1200"""
+tx_enum_eMaxPopulation_7,"""1600"""
+tx_enum_eMaxPopulation_8,"""2000"""
+
+// num citizens per player
+tx_enum_eQuickStartCit_0,"""5"""
+tx_enum_eQuickStartCit_1,"""10"""
+tx_enum_eQuickStartCit_2,"""15"""
+tx_enum_eQuickStartCit_3,"""20"""
+
+// resource layout
+tx_enum_eResLayout_0,"""均勻"""
+tx_enum_eResLayout_1,"""隨機"""
+
+// tournament mode
+tx_enum_eTournamentMode_0,"""慢"""
+tx_enum_eTournamentMode_1,"""中等"""
+tx_enum_eTournamentMode_2,"""快"""
+tx_enum_eTournamentMode_3,"""自訂"""
+
+// quick start -- army size
+tx_enum_eQuickStartArmySize_0,"""小型"""
+tx_enum_eQuickStartArmySize_1,"""中等"""
+tx_enum_eQuickStartArmySize_2,"""大型"""
+
+// quick start -- empire type
+tx_enum_eQuickStartEmpireType_0,"""均衡"""
+tx_enum_eQuickStartEmpireType_1,"""軍事"""
+tx_enum_eQuickStartEmpireType_2,"""帝國"""
+tx_enum_eQuickStartEmpireType_3,"""經濟"""
+
+// quick start -- force composition
+tx_enum_eQuickStartForceComp_0,"""標準"""
+tx_enum_eQuickStartForceComp_1,"""積極"""
+tx_enum_eQuickStartForceComp_2,"""防守"""
+
+tx_enum_eChatMsgFilter_0,"""開啟"""
+tx_enum_eChatMsgFilter_1,"""關閉"""
+tx_enum_eChatMsgFilter_2,"""僅限盟友"""
+
+tx_enum_eMapSize_0,"""極小"""
+tx_enum_eMapSize_1,"""小型"""
+tx_enum_eMapSize_2,"""中等"""
+tx_enum_eMapSize_3,"""大型"""
+tx_enum_eMapSize_4,"""巨大"""
+tx_enum_eMapSize_5,"""超巨大"""
+
+// Resource types
+// These entries need to be in the same order as eResourceType in DbResourceDefs.h
+// NOTE TO LOCALIZATION:  You do not need to localize any of the following eResourceType
+// items that contain DO NOT LOCALIZE.  These are never displayed in the game,
+// but for programming and implementation reasons must be included in the text database.  If the strings
+// that contain DO NOT USE-DO NOT LOCALIZE ever show up in the game, this is a bug, and it should
+// be reported back to Mad Doc.
+tx_enum_eResourceType_0,"""DO NOT USE-DO NOT LOCALIZE-AllNaturalResources"""
+tx_enum_eResourceType_1,"""食物"""
+tx_enum_eResourceType_2,"""DO NOT USE-DO NOT LOCALIZE-FirstNaturalResource"""
+tx_enum_eResourceType_3,"""木材"""
+tx_enum_eResourceType_4,"""石材"""
+tx_enum_eResourceType_5,"""黃金"""
+tx_enum_eResourceType_6,"""錫"""
+tx_enum_eResourceType_7,"""DO NOT USE-DO NOT LOCALIZE-FirstSpecialNaturalResource"""
+tx_enum_eResourceType_8,"""鐵"""
+tx_enum_eResourceType_9,"""硝石"""
+tx_enum_eResourceType_10,"""石油"""
+tx_enum_eResourceType_11,"""鈾"""
+tx_enum_eResourceType_12,"""DO NOT USE-DO NOT LOCALIZE-LastNaturalResource"""
+tx_enum_eResourceType_13,"""科技"""
+tx_enum_eResourceType_14,"""人口"""
+
+

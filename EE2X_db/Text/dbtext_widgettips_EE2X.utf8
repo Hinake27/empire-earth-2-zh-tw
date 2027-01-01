@@ -1,0 +1,126 @@
+﻿// NAME,TEXT
+tt_widgettips_donotuse_EE2X,"""零號項目－請勿使用"""
+
+// army button tooltips,
+tt_unitact_army_form,"""組成軍隊"""
+tt_unitact_army_disband,"""解散軍隊"""
+tt_unitact_army_quit,"""脫離軍隊"""
+vtt_unitact_army_form,"""組成軍隊。\n按此按鈕可為所選英雄組成軍隊。\n軍隊中與英雄相剋類型相同的單位，生命值+25%、傷害+25%。軍隊中其他單位生命值+10%、傷害+10%。"""
+vtt_unitact_army_disband,"""解散軍隊。\n按此按鈕可解散所選英雄的軍隊。"""
+vtt_unitact_army_quit,"""脫離軍隊。\n按此按鈕可讓所選單位脫離軍隊。"""
+
+// flags
+tt_placeflag_naval,"""海軍旗幟"""
+tt_placeflag_air,"""空軍旗幟"""
+tt_placeflag_infantry,"""步兵旗幟"""
+tt_placeflag_mobile,"""機動旗幟"""
+tt_placeflag_machine,"""機械旗幟"""
+tt_placeflag_cultural,"""文化旗幟"""
+tt_placeflag_religious,"""宗教旗幟"""
+tt_placeflag_financial,"""金融旗幟"""
+vtt_placeflag_naval,"""海軍旗幟：左鍵按旗幟圖示，再左鍵按一座碼頭放置海軍旗幟。該碼頭生產單位的費用與時間會降低。"""
+vtt_placeflag_air,"""空軍旗幟：左鍵按旗幟圖示，再左鍵按一座機場或機庫放置空軍旗幟。該機場或機庫生產單位的費用與時間會降低。"""
+vtt_placeflag_infantry,"""步兵旗幟：左鍵按旗幟圖示，再左鍵按一座兵營放置步兵旗幟。該兵營生產單位的費用與時間會降低。"""
+vtt_placeflag_mobile,"""機動旗幟：左鍵按旗幟圖示，再左鍵按一座馬廄或製造廠放置機動旗幟。該馬廄或製造廠生產單位的費用與時間會降低。"""
+vtt_placeflag_machine,"""機械旗幟：左鍵按旗幟圖示，再左鍵按一座工坊或工廠放置機械旗幟。該工坊或工廠生產單位的費用與時間會降低。"""
+vtt_placeflag_cultural,"""文化旗幟：左鍵按旗幟圖示，再左鍵按一座大學放置文化旗幟。該大學生產單位的費用與時間會降低，科技產出速度加快。"""
+vtt_placeflag_religious,"""宗教旗幟：左鍵按旗幟圖示，再左鍵按一座神廟放置宗教旗幟。該神廟生產單位的費用與時間會降低，科技產出速度加快。"""
+vtt_placeflag_financial,"""金融旗幟：左鍵按旗幟圖示，再左鍵按一座市場或碼頭放置金融旗幟。該市場或碼頭生產單位的費用與時間會降低，貿易產出的黃金加倍，貿易時間縮短。"""
+
+// endgame stats panel - flags pane
+tt_stats_f_naval,"""海軍旗幟：玩家持有海軍旗幟的時間。"""
+tt_stats_f_air,"""空軍旗幟：玩家持有空軍旗幟的時間。"""
+tt_stats_f_infantry,"""步兵旗幟：玩家持有步兵旗幟的時間。"""
+tt_stats_f_mobile,"""機動旗幟：玩家持有機動旗幟的時間。"""
+tt_stats_f_machine,"""機械旗幟：玩家持有機械旗幟的時間。"""
+tt_stats_f_cultural,"""文化旗幟：玩家持有文化旗幟的時間。"""
+tt_stats_f_religious,"""宗教旗幟：玩家持有宗教旗幟的時間。"""
+tt_stats_f_financial,"""金融旗幟：玩家持有金融旗幟的時間。"""
+
+// diplomacy modifications for native tribes
+tt_ig_diplo_nativeTribes_tab,"""同化原住民部落"""
+tt_ig_diplo_status_NT_assim,"""此部落已被你同化"""
+tt_ig_diplo_status_NT_neutral,"""此部落對你保持中立"""
+tt_ig_diplo_status_NT_war,"""此部落正與你交戰"""
+
+// diplomacy native tribes assimilate button tooltips
+tt_dip_NT_assimilate,"""同化此部落"""
+vtt_dip_NT_assimilate,"""按此按鈕可嘗試同化此部落。你可能需要提供一些資源並建立互信，部落才會接納你。"""
+tt_dip_NT_assimCounter,"""檢視同化反提議"""
+vtt_dip_NT_assimCounter,"""此部落對你最初的同化邀請提出了反提議。按此按鈕可檢視提議。"""
+tt_dip_NT_assimDis,"""無法同化此部落"""
+vtt_dip_NT_assimDis_terr,"""必須有領袖位於其領土內，且已佔領一塊相鄰領土，才能同化此部落。"""
+vtt_dip_NT_assimDis_assimOth,"""此部落已被另一名玩家同化，你無法同化。"""
+vtt_dip_NT_assimDis_berserk,"""你激怒了此部落，他們誓言與你戰到至死方休。你與此部落的關係也就此鎖定為交戰。"""
+vtt_dip_NT_assimDis_berserkOth,"""另一名玩家激怒了此部落。你已無法同化他們。"""
+tt_dip_NT_assimCancel,"""取消同化"""
+vtt_dip_NT_assimCancel,"""你正在嘗試同化此部落。按此按鈕可取消。"""
+tt_dip_NT_assimYou,"""你已同化此部落"""
+vtt_dip_NT_assimYou,"""你已同化此部落。本場遊戲中，你對此部落的外交狀態將固定為和平。"""
+tt_dip_NT_assimOtherAlly,"""與此部落和平相處\n外交狀態已鎖定"""
+vtt_dip_NT_assimOtherAlly,"""另一名玩家已同化此部落，而你與該玩家結盟，因此你與此部落也固定為和平狀態。"""
+
+// diplomacy native tribes neutral button tooltips
+tt_dip_NT_setNeutral,"""設為中立"""
+vtt_dip_NT_setNeutral,"""按此按鈕可將你與此部落的外交狀態設為中立。對部落保持中立時，除非先遭到攻擊，否則你的部隊不會出手。"""
+tt_dip_NT_setNeutDis,"""無法設為中立"""
+vtt_dip_NT_setNeutDis_assimOth,"""另一名玩家已同化此部落，而你與該玩家交戰，因此你與此部落也固定為交戰狀態。"""
+vtt_dip_NT_setNeutDis_berserk,"""你激怒了此部落，他們誓言與你戰到至死方休。你與此部落的關係也就此鎖定為交戰。"""
+tt_dip_NT_neutral,"""對此部落中立"""
+vtt_dip_NT_neutral,"""你目前對此部落保持中立。對部落保持中立時，除非先遭到攻擊，否則你的部隊不會出手。"""
+tt_dip_NT_neutral_assimOth,"""對此部落中立\n外交狀態已鎖定"""
+vtt_dip_NT_neutral_assimOth,"""另一名玩家已同化此部落，而你對該玩家保持中立，因此你與此部落也固定為中立狀態。"""
+
+// diplomacy native tribes war button tooltips
+tt_dip_NT_wageWar,"""宣戰"""
+vtt_dip_NT_wageWar,"""按此按鈕可向此部落宣戰。開戰後，你的部隊會將此部落視為敵人，並依各自的姿態應對。"""
+tt_dip_NT_wageWarDis,"""無法宣戰"""
+vtt_dip_NT_wageWarDis_assimOth,"""另一名玩家已同化此部落，而你未與該玩家交戰，因此你也無法與此部落交戰。"""
+tt_dip_NT_atWar,"""與此部落交戰中"""
+vtt_dip_NT_atWar,"""你正與此部落交戰。交戰期間，你的部隊會將此部落視為敵人，並依各自的姿態應對。"""
+tt_dip_NT_atWar_assimOth,"""與此部落交戰中\n外交狀態已鎖定"""
+vtt_dip_NT_atWar_assimOth,"""另一名玩家已同化此部落，而你與該玩家交戰，因此你與此部落也固定為交戰狀態。"""
+tt_dip_NT_atWar_berserk,"""與此部落交戰中\n外交狀態已鎖定"""
+vtt_dip_NT_atWar_berserk,"""你激怒了此部落，他們誓言與你戰到至死方休。你與此部落的關係也就此鎖定為交戰。"""
+
+// Fealty Button tooltips
+tt_dip_demand_fealty,"""要求或宣誓效忠"""
+vtt_dip_demand_fealty,"""按此按鈕可向此玩家宣誓效忠或要求對方效忠。"""
+tt_dip_accept_fealty,"""回覆要求"""
+vtt_dip_accept_fealty,"""按此按鈕可接受或拒絕這項效忠要求。"""
+tt_dip_respond_offer,"""回覆提議"""
+vtt_dip_respond_offer,"""按此按鈕可接受或拒絕這項效忠提議。"""
+tt_dip_demand_sent,"""要求已送出"""
+vtt_dip_demand_sent,"""你的要求已送出"""
+tt_dip_offer_sent,"""提議已送出"""
+vtt_dip_offer_sent,"""你的提議已送出"""
+tt_dip_execute_vassal,"""處決附庸"""
+vtt_dip_execute_vassal,"""按此按鈕可將你的附庸完全逐出遊戲。"""
+tt_dip_your_liege,"""你的宗主"""
+vtt_dip_your_liege,"""這是你的宗主。乖乖聽命，否則小心被處決。"""
+
+
+// Beast horns formation tooltips
+tt_formation_BeastHorns,"""獸角陣"""
+vtt_formation_BeastHorns,"""獸角陣型適合逼近重兵防守的區域，或攻擊擁有致命範圍效果武器的敵人。此陣型會設法包圍敵人，同時減少傷亡、發揮最大火力。"""
+
+// New heal button tips
+tt_unitact_heal,"""治療單位"""
+vtt_unitact_heal,"""命令單位治療另一個單位"""
+
+// Voice Chat Tips
+tt_vchat_active,"""切換語音聊天麥克風"""
+tt_vchat_filter_allies,"""盟友頻道"""
+vtt_vchat_filter_allies,"""選擇此項，語音聊天只有盟友聽得到。"""
+tt_vchat_filter_enemies,"""敵方頻道"""
+vtt_vchat_filter_enemies,"""選擇此項，語音聊天只有敵人聽得到。"""
+tt_vchat_filter_all,"""全體頻道"""
+vtt_vchat_filter_all,"""選擇此項，語音聊天所有玩家都聽得到。"""
+vtt_vchat_addPlayer,"""按一下讓%PLAYERNAME%聽到你的語音聊天訊息。"""
+vtt_vchat_removePlayer,"""按一下讓%PLAYERNAME%聽不到你的語音聊天訊息。"""
+vtt_vchat_disabledPlayer,"""%PLAYERNAME%未啟用語音聊天，可能收不到語音訊息。"""
+tt_vchat_expcoll,"""展開／收合"""
+
+// Continue button is disabled when a battle ends on the client in Tug of War
+tt_ToW_continue_disable,"""用戶端無法繼續"""
+vtt_ToW_continue_disable,"""用戶端無法繼續：只有主機可以選擇前往拉鋸戰大廳。"""

@@ -1,0 +1,427 @@
+﻿// NAME,TEXT
+// PIP,
+tx_ig_pip_disabled,"""子母畫面\n已停用"""
+
+// Tech Tree,
+tx_ig_techtree_title,"""科技樹"""
+
+// Unit picker,
+tx_ig_unitpick_text,"""<Some Unit>"""
+
+// Screenshot,
+tx_ig_screenshot_text,"""螢幕擷圖"""
+
+// game is paused
+tx_ig_gameIsPaused,"""遊戲已暫停"""
+
+// traderoute cursor
+tx_ig_traderoute_home,"""首頁"""
+tx_ig_traderoute_dest,"""目的地"""
+
+// techtree headers,
+tx_ig_techtree_military,"""軍事"""
+tx_ig_techtree_economic,"""經濟"""
+tx_ig_techtree_imperial,"""帝國"""
+
+// crown score
+tx_ig_crownscore,"""分數：%SCORE%"""
+
+// Chat dialog,
+tx_ig_chat_title,"""聊天"""
+tx_ig_chat_allies,"""盟友"""
+tx_ig_chat_enemies,"""敵人"""
+tx_ig_chat_all,"""全部"""
+tx_ig_chat_team,"""隊伍"""
+tx_ig_chat_custom,"""自訂"""
+tx_ig_chat_observers,"""全體觀戰者"""
+tx_ig_chat_history_title,"""聊天紀錄"""
+
+// Pause panel,
+tx_ig_pause_title,"""暫停面板"""
+tx_ig_pause_return,"""返回遊戲"""
+tx_ig_pause_savegame,"""儲存遊戲"""
+
+tx_ig_pause_recordgamestart,"""錄製遊戲"""
+tx_ig_pause_recordgamestop,"""停止錄製"""
+
+tx_ig_bookmark_title,"""建立具名書籤"""
+tx_ig_bookmark_go,"""建立書籤"""
+tx_ig_bookmark_untitled,"""（未命名）"""
+tx_ig_bookmark_def,"""書籤 #%NUMBER% - %TIMESTAMP%"""
+
+tx_ig_pause_restart,"""重新開始遊戲"""
+tx_ig_pause_restartScenario,"""重新開始劇本"""
+tx_ig_pause_resign,"""投降"""
+tx_ig_pause_loadgame,"""載入存檔"""
+tx_ig_pause_settings,"""設定"""
+tx_ig_pause_quit,"""退出遊戲"""
+tx_ig_pause_quitScenario,"""退出劇本"""
+tx_ig_pause_quitDesktop,"""退出到桌面"""
+tx_ig_pause_continue,"""繼續"""
+tx_ig_pause_returnEditor,"""返回編輯器"""
+
+// Endgame panel,
+tx_ig_endgame_youwon,"""你獲勝了"""
+tx_ig_endgame_youlost,"""你落敗了"""
+tx_ig_endgame_examinemap,"""檢視地圖"""
+tx_ig_endgame_replay,"""重新開始"""
+tx_ig_endgame_continue,"""繼續"""
+
+// Diplomacy panel,
+tx_ig_diplo_title,"""外交"""
+tx_ig_diplo_diplomacy,"""外交"""
+tx_ig_diplo_tribres,"""資源"""
+tx_ig_diplo_tribunit,"""單位"""
+tx_ig_diplo_tribterr,"""領土"""
+tx_ig_diplo_sendtribute,"""傳送"""
+tx_ig_diplo_clear,"""清除"""
+tx_ig_diplo_close,"""關閉"""
+tx_ig_diplo_playername,"""玩家"""
+tx_ig_diplo_civilization,"""文明"""
+tx_ig_diplo_yourstance,"""我方姿態"""
+tx_ig_diplo_hisstance,"""對方姿態"""
+tx_ig_diplo_team,"""隊伍"""
+tx_ig_diplo_player_name,"""<player_name>"""
+tx_ig_diplo_player_civ,"""<player_civ>"""
+tx_ig_diplo_towards,"""<towards>"""
+tx_ig_diplo_from,"""<from>"""
+tx_ig_diplo_alliance_op,"""<alliance_op>"""
+tx_ig_diplo_neutrality,"""中立"""
+tx_ig_diplo_declarewar,"""宣戰"""
+tx_ig_diplo_demand,"""要求"""
+tx_ig_diplo_offer,"""提議"""
+tx_ig_diplo_receive,"""你獲得"""
+tx_ig_diplo_give,"""你給予"""
+tx_ig_diplo_header_to,"""給%s"""
+tx_ig_diplo_header_from,"""來自%s"""
+tx_ig_diplo_header_fromto,"""%FROM%與%TO%"""
+tx_ig_diplo_tribunit_cursel,"""目前選取"""
+tx_ig_diplo_tribunit_select,"""選取"""
+tx_ig_diplo_tribunit_clear,"""清除"""
+tx_ig_diplo_totalWithTax,"""總計（進貢稅%PERCENT%\\\\%）："""
+tx_ig_diplo_tax,"""目前進貢稅：%PERCENT%\\\\%"""
+tx_ig_diplo_stockPile,"""目前庫存："""
+
+// DIPLOMACY TOOLTIPS
+tt_ig_diplo_status,"""此玩家%STATUS%。"""
+// items that replace tx_ig_diplo_status %STATUS%
+tt_ig_diplo_status_war,"""正與你交戰"""
+tt_ig_diplo_status_neutral,"""對你保持中立"""
+tt_ig_diplo_status_allied,"""與你結盟"""
+
+tt_ig_diplo_diplomacy_tab,"""外交選項"""
+tt_ig_diplo_resource_tab,"""進貢資源"""
+tt_ig_diplo_unit_tab,"""進貢單位"""
+tt_ig_diplo_territory_tab,"""進貢領土"""
+tt_ig_diplo_close,"""關閉此面板"""
+tt_ig_diplo_select_units,"""按此按鈕選取要進貢的單位"""
+tt_ig_diplo_cursel_units,"""按此按鈕將目前選取的單位加入進貢"""
+tt_ig_diplo_clear_units,"""按此按鈕移除所有已選定要進貢的單位"""
+tt_ig_diplo_send_tribute,"""按此按鈕進貢你選定的所有資源、單位和領土"""
+tt_ig_diplo_clear_tribute,"""按此按鈕清除所有進貢內容"""
+tt_ig_diplo_territory_trib,"""要選取進貢的領土，請在上面按左鍵。要取消，請在領土上按右鍵。"""
+
+// Alliance proposal,
+tx_ig_allprop_tribute_hdr,"進貢"
+tx_ig_allprop_tab_terms,"條款"
+tx_ig_allprop_tab_res,"資源"
+tx_ig_allprop_tab_unit,"單位"
+tx_ig_allprop_tab_terr,"領土"
+tx_ig_allprop_duration,"""期限："""
+tx_ig_allprop_timeRemaining,"""剩餘時間：%TIME%"""
+tx_ig_allprop_lossharing,"""視野共享："""
+tx_ig_allprop_borderpermissions,"""通行權限："""
+tx_ig_allprop_resourcerights,"""資源關稅："""
+tx_ig_allprop_tribute,"""進貢"""
+tx_ig_allprop_cancel,"""取消"""
+tx_ig_allprop_send,"""傳送"""
+tx_ig_allprop_reject,"""拒絕"""
+tx_ig_allprop_reset,"""重設"""
+tx_ig_allprop_givedemand,"""<give/demand>"""
+tx_ig_allprop_accept,"""確定"""
+tx_ig_allprop_counterprop,"""還價"""
+tx_ig_allprop_ok,"""確定"""
+tx_ig_allprop_tax_lbl,"""總成本"""
+tx_ig_allprop_currRes_lbl,"""資源數量"""
+
+// ALLIANCE PROPOSAL TOOLTIPS
+tt_ig_allprop_dur_UntilWar,"""直到開戰：\n條約持續到任一玩家宣戰為止。"""
+tt_ig_allprop_dur_Timed,"""限時：\n條約持續指定的分鐘數，或直到任一玩家宣戰為止。若啟用不可撕毀條約選項，期限內不得撕毀條約。"""
+tt_ig_allprop_los_Full,"""完全：\n雙方可看到盟友所有單位和建築的視野。"""
+tt_ig_allprop_los_Buildings,"""建築：\n雙方可看到盟友所有建築的視野。"""
+tt_ig_allprop_los_MobileUnits,"""移動單位：\n雙方可看到盟友所有單位的視野。"""
+tt_ig_allprop_los_None,"""無：\n盟友之間不共享視野。"""
+tt_ig_allprop_bord_Full,"""完全：\n盟友的任何單位都可不受限制進入你的領土。"""
+tt_ig_allprop_bord_Civilian,"""平民：\n只有盟友的市民可以進入你的領土。"""
+tt_ig_allprop_bord_Trade,"""貿易：\n只有盟友的貿易單位可以進入你的領土。"""
+tt_ig_allprop_bord_None,"""無：\n盟友的任何單位都不得進入你的領土。"""
+tt_ig_allprop_tarriff,"""資源關稅：\n若允許盟友的市民進入你的領土，此設定決定他們在你領土內採集資源時須繳納的關稅比例（%）。關稅在資源送回時支付。"""
+tt_ig_allprop_restrib_costT,"""進貢所選資源數量的總成本"""
+tt_ig_allprop_restrib_cost,"""進貢所選數量%RESOURCE%的成本（含進貢稅）"""
+tt_ig_allprop_restrib_availT,"""可支配的資源數量"""
+tt_ig_allprop_restrib_avail,"""目前%RESOURCE%庫存"""
+tt_ig_allprop_restrib_clear,"""清除所有選定要進貢的資源"""
+tt_ig_allprop_unit_clearF,"""清除選定要進貢給你的單位"""
+tt_ig_allprop_unit_clearT,"""清除你選定要進貢的單位"""
+tt_ig_allprop_unit_select,"""選取要進貢的單位"""
+
+tx_ig_allprop_terrtrib,"""按左鍵選取要進貢的領土，按右鍵取消選取。"""
+
+
+// Ceasefire proposal
+tx_ig_cf_title,"""停戰"""
+tx_ig_cf_duration,"""期限"""
+tx_ig_cf_propose,"""提議"""
+tx_ig_cf_accept,"""確定"""
+tx_ig_cf_reject,"""拒絕"""
+tx_ig_cf_durlabel,"""期限：%.2f"""
+
+// Scenario information,
+tx_ig_sceninfo_title,"""劇本資訊"""
+tx_ig_sceninfo_briefing,"""任務簡報"""
+tx_ig_sceninfo_history,"""歷史"""
+tx_ig_sceninfo_hints,"""提示"""
+tx_ig_sceninfo_close,"""關閉"""
+tx_ig_sceninfo_objects,"""目標"""
+
+// scenario objective dialog
+tx_ig_scenobj_title,"""劇本更新！"""
+tx_ig_scenobj_gotoLoc,"""目標位置"""
+tx_ig_scenobj_gotoMap,"""全地圖目標"""
+
+// Crown power selection,
+tx_ig_crownsel_title,"""王冠力量選擇"""
+tx_ig_crownsel_accept,"""確定"""
+tx_ig_crownsel_cancel,"""取消"""
+
+// Crowns status,
+tx_ig_crownstatus_title,"""王冠面板"""
+tx_ig_crown_timeremaining,"""剩餘時間：%.2f\n"""
+tx_ig_crown_placement,"""%PLACE%/%TOTAL%"""
+
+// Player selection dialog
+tx_ig_playerchoose_title,"""選擇玩家"""
+tx_ig_playerchoose_noplayers,"""沒有可指定的玩家。"""
+
+// Input dialog,
+tx_ig_input_ok,"""確定"""
+tx_ig_input_cancel,"""取消"""
+
+// Fullmap options,
+tx_ig_fullmapopt_units,"""單位"""
+tx_ig_fullmapopt_buildings,"""建築與城牆"""
+tx_ig_fullmapopt_roads,"""道路與橋樑"""
+tx_ig_fullmapopt_resources,"""資源與樹木"""
+tx_ig_fullmapopt_worldobjs,"""世界物件"""
+tx_ig_fullmapopt_battles,"""戰役紀錄"""
+tx_ig_fullmapopt_territories,"""領土"""
+tx_ig_fullmapopt_cityNames,"""城市名稱"""
+tx_ig_fullmapopt_terrNames,"""領土名稱"""
+
+// Citizen manager,
+tx_ig_fullmapcit_idle,"""閒置"""
+tx_ig_fullmapcit_gather,"""採集中："""
+tx_ig_fullmapcit_amount,"""數量："""
+tx_ig_fullmapcit_numgathering,"""%COUNT%/%MAX%"""
+tx_ig_fullmapcit_build,"""建造："""
+
+// Warplans,
+tx_ig_warplans_create,"""建立"""
+tx_ig_warplans_clear,"""清除"""
+tx_ig_warplans_send,"""傳送……"""
+tx_ig_warplans_send_allies,"""傳送給盟友"""
+tx_ig_warplans_untitled,"""未命名"""
+tx_ig_warplans_sendwarplan,"""傳送戰爭計畫"""
+tx_ig_warplans_sendcaps,"""傳送"""
+tx_ig_warplans_cancel,"""取消"""
+tx_ig_warplans_allies,"""盟友"""
+tx_ig_warplans_enemies,"""敵人"""
+tx_ig_warplans_all,"""全部"""
+
+// for the history picker:
+tx_ig_warplans_plansent,"""計畫已於%TIME%送出"""
+tx_ig_warplans_planreceived,"""計畫已於%TIME%收到"""
+
+// for warplan titles
+tx_ig_warplans_title_new,"""新戰爭計畫"""
+tx_ig_warplans_title_sent,"""%TIME%送出的戰爭計畫"""
+tx_ig_warplans_title_received,"""%TIME%收到%PLAYER%的戰爭計畫"""
+
+// for recipients status printout
+tx_ig_warplans_status,"""收件者：\n%RECIPIENTS%"""
+tx_ig_warplans_recipient,"""%PLAYER%（%STATUS%）"""
+
+// fullmap objectives
+tx_ig_objectives_primary,"""<color blue>主要目標："""
+tx_ig_objectives_secondary,"""<colorRGB 0 80 30>次要目標："""
+tx_ig_objectives_lose,"""<color red>失敗條件："""
+tx_ig_objectives_info,"""資訊"""
+
+tx_ig_tech_military,"""軍事科技"""
+tx_ig_tech_economic,"""經濟科技"""
+tx_ig_tech_cultural,"""文化科技"""
+tx_ig_tech_imperial,"""帝國科技"""
+
+tx_ig_dip_prop_cancel,"""取消提議"""
+tx_ig_dip_prop_review,"""檢視提議"""
+tx_ig_dip_prop_view,"""查看目前同盟"""
+tx_ig_dip_prop_propose,"""提議結盟"""
+tx_ig_dip_cf_review,"""檢視停戰提議"""
+tx_ig_dip_cf_propose,"""提議停戰"""
+tx_ig_dip_neutral,"""你對此玩家保持中立。"""
+tx_ig_dip_hostile,"""你正與此玩家交戰。"""
+
+// frame rate
+tx_ig_framerate,"""FPS：%.1f"""
+
+// victory status
+tx_ig_victorystatus,"""%PLAYER%"""
+tx_ig_victorystatus_team,"""%PLAYER%（隊伍：%TEAM%）"""
+tx_ig_crownprogress_number,"""王冠進度：%PLAYERCROWNS%/%TOTALCROWNS%"""
+tx_ig_crownprogress_time,"""王冠進度：%POSTIME%/%REQTIME%"""
+tx_ig_terrcontrol_status,"""控制：%TOTAL%中的%PLAYERCOUNT%（再%REMAINING%個即可獲勝）"""
+tx_ig_terrcontrolteam_status, """控制：%TOTAL%中的%PLAYERCOUNT%（隊友另有 +%TEAMMATECOUNT%）（再%REMAINING%個即可獲勝）"""
+tx_ig_koth_status,"""山丘之王：%PLAYER% 倒數：%REMAININGTIME%"""
+
+// Unit Info
+
+// unitinfo techtree mode text
+tx_unitinfo_tech_req,"""需要："""
+tx_unitinfo_tech_researched,"""（研發完成）"""
+
+// generic amount/bonus format strings
+tx_unitinfo_amount,"""%AMOUNT%"""
+tx_unitinfo_amount_mod,"""%AMOUNT%（%MODIFIER%）"""
+tx_unitinfo_amount_infinite,"""無限"""
+tx_unitinfo_curMax,"""%CURRENT%/%MAX%"""
+tx_unitinfo_curMax_mod,"""%CURRENT%/%MAX%（%MODIFIER%）"""
+tx_unitinfo_pct,"""%PERCENT%\\\\%"""
+
+tx_unitinfo_trade_import,"""貨物：%CARGO%"""
+tx_unitinfo_trade_export,"""貨物：%CARGO%"""
+tx_unitinfo_garrison,"""%CURRENT%/%MAX%"""
+tx_unitinfo_weather_current,"""目前"""
+tx_unitinfo_weather_next,"""下一個"""
+tx_unitinfo_weather_next_timed,"""下一個（%TIME%）"""
+tx_unitinfo_name_otherPlayer,"""（<dropColor Black>%PLAYER%<dropOff>）"""
+
+tx_unitinfo_terr_needToClaim,"""宣告所需：<indent 16 16>"""
+tx_unitinfo_terr_needToClaimEnd,"""</indent>"""
+tx_unitinfo_terr_unitName,"""%UNITS%："""
+tx_unitinfo_terr_unitCount,"""%CUR%/%MAX%"""
+
+// unitinfo animated crown tooltips
+tx_unitinfo_crownpow_military,"""軍事王冠效果："""
+tx_unitinfo_crownpow_economic,"""經濟王冠效果："""
+tx_unitinfo_crownpow_imperial,"""帝國王冠效果："""
+
+tx_ig_unit_dead,"""（死亡）"""
+tx_ig_unit_capitol,"""（首都）\n"""
+tx_ig_unit_resource,"""資源類型：%RESOURCE%\n數量：%AMOUNT%\n"""
+tx_ig_unit_attack_unmod,"""攻擊：%d\n"""
+tx_ig_unit_attack_mod,"""攻擊：%DAMAGE%（%PLUS%%MODIFIER%）\n"""
+tx_ig_unit_range_unmod,"""射程：%d\n"""
+tx_ig_unit_range_mod,"""射程：%RANGE%（%PLUS%%MODIFIER%）\n"""
+tx_ig_unit_speed_unmod,"""速度：%3.1f\n"""
+tx_ig_unit_speed_mod,"""速度：%SPEED%（%PLUS%%MODIFIER%）\n"""
+tx_ig_unit_hitpoints_unmod,"""生命值：%CURRENT%/%MAX%\n"""
+tx_ig_unit_hitpoints_mod,"""生命值：%CURRENT%/%MAX%（%PLUS%%MODIFIER%）\n"""
+tx_ig_unit_power,"""能量：%CURRENT%/%MAX%\n"""
+tx_ig_unit_gather_unmod,"""已採集：%CURRENT%/%MAX%\n"""
+tx_ig_unit_gather_mod,"""已採集：%CURRENT%/%MAX%（%PLUS%%MODIFIER%）\n"""
+tx_ig_unit_garrison,"""駐守：%CURRENT%/%MAX%\n"""
+tx_ig_unit_convresist_bonus,"""抗轉化：%RESIST%（%PLUS%%BONUS%\\\\%）\n"""
+tx_ig_unit_convresist,"""抗轉化：%RESIST%\n"""
+tx_ig_unit_captresist_bonus,"""抗佔領：%RESIST%（%PLUS%%BONUS%\\\\%）\n"""
+tx_ig_unit_captresist,"""抗佔領：%RESIST%\n"""
+tx_ig_unit_gate_locked,"""城門已鎖"""
+tx_ig_unit_gate_unlocked,"""城門未鎖"""
+tx_ig_unit_morale,"""士氣：+%d%%  """
+tx_ig_unit_fervor,"""狂熱：+%d%%\n"""
+tx_ig_unit_res_food,"""食物：+%d%%  """
+tx_ig_unit_res_wood,"""木材：+%d%%\n"""
+tx_ig_unit_res_stone,"""石材：+%d%%  """
+tx_ig_unit_res_gold,"""黃金：+%d%%\n"""
+tx_ig_unit_res_other,"""其他資源：+%d%%\n"""
+tx_ig_units_number,"""%NUMBEROFUNITS% %UNITNAME%"""
+tx_ig_units_hurt_singular,"""\n生命值低於%HURTFRACTION%\\\\%"""
+tx_ig_units_hurt_plural,"""\n%NUMHURT%個生命值低於%HURTFRACTION%\\\\%"""
+tx_ig_units_constr_singular,"""\n建造中"""
+tx_ig_units_constr_plural,"""\n%NUMCONSTR%個建造中"""
+
+// Recording Playback Panel
+tx_ig_playback_title,"""重播"""
+tx_ig_playback_viewasplayer,"""以玩家視角觀看："""
+tx_ig_playback_camFollow,"""鏡頭跟隨"""
+tx_ig_playback_revealmap,"""揭露地圖"""
+tx_ig_playback_entergame,"""進入遊戲"""
+tx_ig_playback_jumpto,"""跳至……"""
+tx_ig_playback_enter_confirm,"""確定要停止重播並進入遊戲嗎？"""
+
+// Jump To... Panel
+tx_ig_jumpto_title,"""跳至"""
+tx_ig_jumpto_bookmarks,"""書籤"""
+tx_ig_jumpto_time,"""時間"""
+tx_ig_jumpto_go_button,"""前往"""
+tx_ig_jumpto_cancel_button,"""取消"""
+
+// Rename City
+tx_ig_renamecity_title,"""重新命名城市"""
+tx_ig_renamecity_text,"""為此城市命名："""
+
+// Rename City
+tx_ig_renameterr_title,"""重新命名領土"""
+tx_ig_renameterr_text,"""為此領土命名："""
+
+// GWCombo
+tx_ig_combo_all,"""全部"""
+tx_ig_combo_none,"""無"""
+tx_ig_combo_custom,"""自訂"""
+
+// tutorial dialog
+tx_ig_tut_title,"""教學對話"""
+
+// Initial ceasefire
+tx_ig_init_ceasefire,"""開局停戰 - %MINUTES%:%SECONDS%"""
+tx_ig_init_ceasefire_lt_ten,"""開局停戰 - %MINUTES%:0%SECONDS%"""
+
+// unit rendering tester
+tx_ig_unitRenderTest_model,"""模型／鏡頭"""
+tx_ig_unitRenderTest_lighting,"""光照"""
+tx_ig_unitRenderTest_offset,"""模型位移："""
+tx_ig_unitRenderTest_scale,"""模型縮放："""
+tx_ig_unitRenderTest_angle,"""模型角度："""
+tx_ig_unitRenderTest_rot,"""旋轉模型"""
+tx_ig_unitRenderTest_rotSpeed,"""模型旋轉速度："""
+tx_ig_unitRenderTest_pitch,"""鏡頭俯仰："""
+tx_ig_unitRenderTest_lightDir,"""光照方向："""
+tx_ig_unitRenderTest_lightAng,"""角度："""
+tx_ig_unitRenderTest_lightPitch,"""俯仰："""
+tx_ig_unitRenderTest_lightDiff,"""漫射色："""
+tx_ig_unitRenderTest_lightSpec,"""鏡面色："""
+tx_ig_unitRenderTest_lightAmb,"""環境色："""
+tx_ig_unitRenderTest_restore,"""還原資料庫數值"""
+tx_ig_unitRenderTest_log,"""記錄目前數值"""
+tx_ig_unitRenderTest_logDefault,"""預設值："""
+tx_ig_unitRenderTest_logParVal,"""父層設定值："""
+tx_ig_eUnitRenderLogMode_0,"""記錄"""
+tx_ig_eUnitRenderLogMode_1,"""記錄並標記"""
+tx_ig_eUnitRenderLogMode_2,"""略過"""
+
+// user music controller
+tx_ig_musicCtrl_title,"""EE2Amp"""
+tx_ig_musicCtrl_select_title,"""選擇使用者音樂目錄"""
+tx_ig_musicCtrl_select_msg,"""指定自訂音樂的目錄。請指定完整路徑，以斜線（\"/\"）分隔目錄。目錄名稱不可為\"Music\"。"""
+tx_ig_musicCtrl_menu_0,"""選擇目錄"""
+tx_ig_musicCtrl_menu_1,"""啟動時播放"""
+tx_ig_musicCtrl_menu_2,"""聊天訊息"""
+tx_ig_musicCtrl_menu_on,"""（開）"""
+tx_ig_musicCtrl_menu_off,"""（關）"""
+
+// one-line (ol) headers for the game status widget when it's minimized
+tx_ig_gamestat_ol_hotspots,"""熱點狀態"""
+tx_ig_gamestat_ol_terrcont,"""領土控制狀態"""
+tx_ig_gamestat_ol_capitol,"""首都狀態"""
+tx_ig_gamestat_ol_kingofhill,"""山丘之王狀態"""
+tx_ig_gamestat_ol_crowns,"""王冠狀態"""
+tx_ig_gamestat_ol_scenario,"""劇本資訊"""

@@ -1,0 +1,97 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_a1_killed,"""Your leader has been killed."""
+//,
+text_scenario_a1_shot0,"""古巴，1898年"""
+text_scenario_a1_shot1,"""美國被迫更積極地介入以解決局勢，\n至少也要保護在島上的美國利益，"""
+text_scenario_a1_shot1a,"""於是麥金利總統派遣主力艦緬因號前往哈瓦那。"""
+text_scenario_a1_shot2,"""對艦上官兵而言不幸的是，緬因號幾乎毫無建樹，只成了引爆古巴這個火藥桶的火花。"""
+text_scenario_a1_shot3,"""奉派前去將西班牙人逐出古巴的美軍，任務是攻佔聖地牙哥城……"""
+text_scenario_a1_shot4,"""……並阻止西班牙艦隊逃脫。"""
+//
+text_scenario_a1_open1,"""拿下這兩座山丘之後，下一個任務目標就是攻佔聖地牙哥。"""
+text_scenario_a1_open2,""" """
+//,
+text_scenario_a1_dead1,"""泰迪．羅斯福之死，讓這場「輝煌的小戰爭」對許多美國人來說成了一場悲劇。"""
+text_scenario_a1_dead2,"""無論勝負，羅斯福命喪古巴，都讓美國失去了一位最具進步精神的領袖。"""
+//,
+text_scenario_a1_caney1,""" """
+text_scenario_a1_caney2,"""只要能解放埃爾卡內，我們要對付的西班牙援軍應該就會減少。攻佔埃爾卡內的城市中心。"""
+text_scenario_a1_caney3,"""古巴自由鬥士已同意帶上一支分遣隊，去騷擾聖地牙哥周邊的西班牙人。這一招應該能清掉一部分躲在叢林裡的西班牙部隊。"""
+text_scenario_a1_caney4,"""西班牙援軍已大幅減少。"""
+text_scenario_a1_caney5,"""不過還是要提高警覺，西班牙佔領軍比我們熟悉這塊土地……注意樹林邊緣的動靜。"""
+text_scenario_a1_caney6,"""記住，要佔領埃爾卡內，不是摧毀它，否則會傷害我們和古巴人的關係。"""
+text_scenario_a1_caney7,"""埃爾卡內被毀了！我們和古巴人的關係受損，他們對我們很不滿。原本可能與我們並肩作戰的古巴人，現在要等西班牙人被逐出聖地牙哥才肯出手。"""
+//,
+text_scenario_a1_kettle1,"""我們應該在高地上布置防禦，準備迎擊敵人的反攻。"""
+text_scenario_a1_kettle2,""" """
+text_scenario_a1_kettle3,""" """
+text_scenario_a1_kettle4,""" """
+//,
+text_scenario_a1_road1,"""古巴盟友會守住聖地牙哥公路，我們趁這段時間擬定攻城計畫。"""
+text_scenario_a1_road2,"""古巴自由鬥士已經控制了聖地牙哥公路。"""
+//,
+text_scenario_a1_kettlehill1,"""西班牙人反攻了！"""
+text_scenario_a1_kettlehill2,"""西班牙人正朝我們反攻過來，準備防禦。"""
+text_scenario_a1_takekettle,"""我們必須拿下水壺丘，才能把西班牙人逼回聖地牙哥。"""
+text_scenario_a1_sanjuanhill1,""" """
+text_scenario_a1_sanjuanhill4,""" """
+text_scenario_a1_sanjuanhill2,"""西班牙人反攻了！"""
+text_scenario_a1_sanjuanhill3,"""西班牙人正朝我們反攻過來，準備防禦。"""
+//,
+text_scenario_a1_spainraid1,"""弟兄們，他們就在我們前面的高處。"""
+text_scenario_a1_spainraid2,"""西班牙部隊正在逼近。"""
+text_scenario_a1_spainraid3,"""弟兄們，給他們好看！"""
+//,
+text_scenario_a1_spanish1,"""弟兄們，注意樹上的狙擊手。"""
+text_scenario_a1_bridge1,"""工兵已經抵達，準備重建河上的橋樑，讓我們能前往水壺丘。弟兄們，小心別毀掉日後可能派得上用場的建築。"""
+//,
+text_scenario_a1_newtroops1,"""援軍到了。"""
+text_scenario_a1_newtroops2,"""指揮官，更多部隊已抵達基地營。"""
+text_scenario_a1_newtroops3,"""指揮官，又有一批弟兄抵達基地營。"""
+text_scenario_a1_newtroops4,"""指揮官，增援部隊已抵達基地營。"""
+text_scenario_a1_newtroops5,"""一隊古巴傭兵援軍出現在埃爾卡內。他們會走在我們前面，與西班牙人交戰。"""
+text_scenario_a1_newtroops6,"""派工兵在山丘上構築防禦工事，協助擊退西班牙人。"""
+//,
+text_scenario_a1_ambush1,"""西班牙人在矮樹叢裡藏了部隊……提高警覺。"""
+text_scenario_a1_ambush2,"""睜大眼睛，留意巡邏隊。"""
+text_scenario_a1_ambush3,"""他們來了，注意背後。"""
+text_scenario_a1_ambush4,"""只要會動的，一律開槍。"""
+//,
+text_scenario_a1_spaincutoff,"""西班牙的援軍已被切斷。"""
+//,
+text_scenario_a1_fleetactive,"""西班牙艦隊停泊在聖地牙哥港。把我們的艦艇開過去，別讓他們逃往外海。"""
+text_scenario_a1_fleetflee,"""西班牙艦隊想逃！我們的艦艇必須在他們脫身前擊沉他們！"""
+//,
+text_scenario_a1_loosefleet1,"""部分西班牙艦隊已經逃脫。"""
+text_scenario_a1_loosefleet2,"""沒有完全掌握制海權，入侵古巴的行動將陷入嚴重危機。"""
+//,
+text_scenario_a1_win1,"""隨著聖地牙哥陷落，美國在古巴的立足點已無可動搖。"""
+text_scenario_a1_win2,"""美國海軍仍封鎖著全島，陸軍開進哈瓦那顯然只是時間問題。"""
+text_scenario_a1_win3,"""八月簽署了停戰協定，十一月和平到來。和平帶來的不只是古巴獨立的承諾，"""
+text_scenario_a1_win4,"""還有全世界的承認：美國如今已是國際舞台上的要角之一。"""
+//,
+text_scenario_a1_lose1,"""美軍傷亡慘重，讓國內許多人認清，入侵古巴根本是一場災難。"""
+text_scenario_a1_lose2,"""原本熱烈支持戰爭的各大報紙，如今紛紛要求盡快結束戰事。"""
+//,
+text_scenario_a1_tedheal,"""泰迪．羅斯福命在旦夕！快把他撤下來，別讓他陣亡！"""
+//,
+text_scenario_a1_name1,"""聖地牙哥"""
+text_scenario_a1_name2,"""埃爾卡內"""
+text_scenario_a1_name3,"""聖胡安山"""
+text_scenario_a1_name4,"""水壺丘"""
+text_scenario_a1_name5,"""緬因號"""
+text_scenario_a1_name6,"""美軍基地"""
+text_scenario_a1_name7,"""美國"""
+text_scenario_a1_name8,"""西班牙文"""
+text_scenario_a1_name9,"""古巴"""
+text_scenario_a1_name10,"""美國"""
+//
+text_scenario_a1_verbose1,"""攻佔聖地牙哥的時機成熟了。我們獲得了特製的野戰砲，射程很遠，應該能從安全的山丘上砲轟西班牙部隊。\n派觀測兵下到城裡為火砲提供視野，消滅城內的西班牙守軍後，再進去佔領城市中心。\n攻佔聖地牙哥城市中心，必要時將它摧毀。"""
+text_scenario_a1_verbose2,"""第一個目標：控制水壺丘，那是架設野戰砲的絕佳戰略位置。要拿下並守住水壺丘，可以用佔領能力奪取那裡的木堡，或直接把它摧毀。\n別拖太久，西班牙援軍一到，任務會更棘手。\n佔領或摧毀水壺丘上的防禦工事。"""
+text_scenario_a1_verbose3,"""聖胡安山是下一個目標。對木堡使用佔領能力，或將它摧毀，以控制聖胡安山。\n佔領或摧毀聖胡安山上的防禦工事"""
+text_scenario_a1_verbose4,"""游擊戰術：只要能派至少5名士兵到這個戰略要點，古巴自由鬥士就能控制通往聖地牙哥的道路，阻止西班牙人繼續增援該城。\n佔領聖地牙哥上方的山丘"""
+text_scenario_a1_verbose5,"""把西班牙人趕出埃爾卡內村，他們就無法從那個方向增援聖地牙哥。用佔領能力奪下埃爾卡內城市中心。\n時間緊迫，進攻聖地牙哥拖得越久，攻下它就越困難。"""
+text_scenario_a1_verbose6,"""莽騎兵的指揮官、未來的總統泰迪．羅斯福若陣亡，本劇本即告失敗。"""
+text_scenario_a1_verbose7,"""兵力降到5人以下，本劇本即告失敗。"""
+

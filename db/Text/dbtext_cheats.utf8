@@ -1,0 +1,57 @@
+﻿// NAME,TEXT
+
+// messages
+db_cheat_sysdisabled,"""Cheating is disabled!"""
+
+// Enable cheat system
+db_cheat_enable_system,"""icheat"""
+db_cheat_enable_system_d,"""**  Cheats Enabled **"""
+
+// Disable cheat system
+db_cheat_disable_system,"""idontcheat"""
+db_cheat_disable_system_d,"""**  Cheats Disabled **"""
+
+//  Add 10,000 of each resource
+db_cheat_tons_resources,"""loot"""
+db_cheat_tons_resources_d,"""Resources increased by 10,000"""
+
+// Subtract 100 of each resource
+db_cheat_lose_resources,"""taxes"""
+db_cheat_lose_resources_d,"""Resources decreased by 100"""
+
+// Inflict 20 points of damage on selected unit
+db_cheat_hurt_selection,"""punish"""
+db_cheat_hurt_selection_d,"""Selected unit damaged"""
+
+// Convert selected unit
+db_cheat_convert_selection,"""convert"""
+db_cheat_convert_selection_d,"""Selected unit converted to your side"""
+
+// Instant recharge power
+db_cheat_instant_recharge_pow,"""recharge me"""
+db_cheat_instant_recharge_pow_d,"""Selected unit recharged to 100% power"""
+
+// Instantly win scenario
+db_cheat_win_game,"""win"""
+db_cheat_win_game_d,"""You've won the scenario!"""
+
+// Toggle the fog of war on\off
+db_cheat_toggle_fogofwar,"""toggle fog"""
+db_cheat_toggle_fogofwar_d,"""Toggle fog of war."""
+
+// Toggle instant build on\off
+db_cheat_toggle_instantbuild,"""sea monkeys"""
+db_cheat_toggle_instantbuild_d,"""Toggle instant build"""
+
+// Advance an epoch without meeting any of the requirements
+db_cheat_advance_epoch,"""epoch up"""
+db_cheat_advance_epoch_d,"""You've advanced to the next epoch!"""
+
+// Add 50 technology points
+db_cheat_add_techpoints,"""give tech"""
+db_cheat_add_techpoints_d,"""Tech points increased by 50"""
+
+// God Mode
+db_cheat_god_mode, """play god"""
+db_cheat_god_mode_d,"""Toggle God Mode"""
+

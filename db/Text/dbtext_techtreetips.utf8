@@ -1,0 +1,138 @@
+﻿// ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//	TECH TREE UPGRADE VERBOSE TOOLTIPS
+// 	FORMAT:  NAME,TEXT
+// ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+vtt_tt_donotuse,"""零號項目－請勿使用"""
+
+
+// FRAGMENTS FOR CONSTRUCTING TECHTREE TOOLTIPS
+
+tt_tt_notYetImplemented,"""<color red>尚未實作</color>"""
+tt_tt_bonus,"""<colorRGB 128 128 255>加成：</color>"""
+tt_tt_affects,"""<colorRGB 128 128 255>影響單位：</color>"""
+tt_tt_comma,""", """
+tt_tt_newline,"""\n<indent 0 16>•"""
+tt_tt_lineEnd,"""</indent>"""
+tt_tt_nameIndentStart,"""<indent 0 16>"""
+tt_tt_nameIndentEnd,"""</indent>"""
+tt_tt_resCost,"""%RESOURCE%：%COST%"""
+tt_tt_resCost_cantAfford,"""%RESOURCE%：<color Red>%COST%</color>"""
+tt_tt_rps,"""相剋：%RPS%"""
+tt_tt_popCost,"""人口花費：%COST%"""
+tt_tt_popCost_cantAfford,"""人口花費：<color Red>%COST%</color>"""
+tt_tt_buildReq,"""<indent 0 16>需要：%BUILDING%</indent>"""
+tt_tt_buildReq_dontHave,"""<indent 0 16>需要：<color Red>%BUILDING%</color></indent>"""
+tt_tt_researched,"""（研發完成）"""
+
+// some alternate versions used for unit info area
+tt_tt_bonus_unitinfo,"""<color blue>加成：</color>"""
+tt_tt_bonus_unitinfo_nospace,"""<color blue>加成：</color>"""
+tt_tt_affects_unitinfo,"""<color blue>影響：</color>"""
+tt_tt_affects_unitinfo_nospace,"""<color blue>影響：</color>"""
+
+
+
+// UNIT TYPE FACTOR UPGRADE TOOLTIPS,
+
+tt_tt_factor_simple,"""%VALUE%"""
+tt_tt_factor_percent,"""%VALUE%\\\\%"""
+
+tt_tt_factor_BldCaptureTime,"""%VALUE%\\\\%建築物佔領時間"""
+tt_tt_factor_CaptureResist,"""%VALUE%\\\\%抗佔領能力"""
+tt_tt_factor_ConversionResist,"""%VALUE%\\\\%抗轉化能力"""
+tt_tt_factor_ConversionRange,"""%VALUE%轉化距離"""
+tt_tt_factor_ConvertTimeMod,"""%VALUE%\\\\%轉化時間修正"""
+tt_tt_factor_Damage,"""%VALUE%\\\\%傷害"""
+tt_tt_factor_AreaDamageRadius,"""%VALUE%範圍傷害半徑"""
+tt_tt_factor_GarrisonSlots,"""%VALUE%駐守欄位"""
+tt_tt_factor_GarrisonHealRate,"""%VALUE%\\\\%駐守治療速度"""
+tt_tt_factor_HealingRate,"""%VALUE%\\\\%治療速度"""
+tt_tt_factor_HealingRadius,"""%VALUE%治療半徑"""
+tt_tt_factor_HitPoints,"""%VALUE%\\\\%生命值"""
+tt_tt_factor_LOS,"""%VALUE%視野"""
+tt_tt_factor_popCap,"""%VALUE%人口上限"""
+tt_tt_factor_PowerRechargeTime,"""%VALUE%\\\\%能力充能時間"""
+tt_tt_factor_Range,"""%VALUE%射程"""
+tt_tt_factor_ReloadTime,"""%VALUE%\\\\%裝填時間"""
+tt_tt_factor_Speed,"""%VALUE%\\\\%速度"""
+tt_tt_factor_paratrooper,"""%VALUE%名傘兵"""
+
+// ability upgrades
+tt_tt_factor_ICBMTargetingProb,"""洲際彈道飛彈瞄準機率"""
+tt_tt_factor_LatentAttackAb,"""賦予攻擊能力"""
+tt_tt_factor_SpySabRest,"""賦予破壞與修復能力"""
+tt_tt_factor_SpyContamDecon,"""賦予污染與除污能力"""
+tt_tt_factor_TanksFullMove,"""惡劣天氣下移動不受影響"""
+tt_tt_factor_EliteUpgrade,"""啟用菁英升級"""
+tt_tt_factor_Currency,"""允許對外貿易"""
+tt_tt_factor_SabBonus,"""破壞持續時間+20\\\\%"""
+tt_tt_factor_ContamBonus,"""污染傷害+20\\\\%"""
+
+// resource gathering upgrades
+tt_tt_factor_GatherFoodFarming,"""%VALUE%\\\\%食物採集（農耕）"""
+tt_tt_factor_GatherFood,"""%VALUE%\\\\%食物採集（一般）"""
+tt_tt_factor_GatherWood,"""%VALUE%\\\\%木材採集"""
+tt_tt_factor_GatherStone,"""%VALUE%\\\\%石材採集"""
+tt_tt_factor_GatherGold,"""%VALUE%\\\\%黃金採集"""
+tt_tt_factor_GatherTin,"""%VALUE%\\\\%錫採集"""
+tt_tt_factor_GatherIron,"""%VALUE%\\\\%鐵採集"""
+tt_tt_factor_GatherSaltpeter,"""%VALUE%\\\\%硝石採集"""
+tt_tt_factor_GatherOil,"""%VALUE%\\\\%石油採集"""
+tt_tt_factor_GatherUranium,"""%VALUE%\\\\%鈾採集"""
+tt_tt_factor_GatherTech,"""%VALUE%\\\\%科技採集"""
+tt_tt_factor_GatherBasic,"""%VALUE%\\\\%基本資源採集速度"""
+tt_tt_factor_GatherSpecial,"""%VALUE%\\\\%特殊資源採集速度"""
+tt_tt_factor_TechOnGatherIntel,"""%VALUE%\\\\%蒐集情報所得科技點數"""
+
+// trade upgrades
+tt_tt_factor_TradeRouteDrop,"""%VALUE%\\\\%貿易路線卸貨量"""
+tt_tt_factor_TradeLoadTime,"""%VALUE%\\\\%貿易裝貨時間"""
+
+// city upgrades
+tt_tt_factor_CityRadius,"""%VALUE%\\\\%城市半徑"""
+tt_tt_factor_CityHealRate,"""%VALUE%\\\\%城市治療速度"""
+tt_tt_factor_CityCaptureResist,"""%VALUE%\\\\%城市抗佔領能力"""
+
+// territory upgrades
+tt_tt_factor_TerrMoraleBonus,"""%VALUE%\\\\%士氣"""
+tt_tt_factor_TerrFervorBonus,"""%VALUE%\\\\%狂熱"""
+tt_tt_factor_TerrMaxMFBonus,"""%VALUE%\\\\%領土士氣／狂熱加成上限"""
+tt_tt_factor_TerrFoodBonus,"""%VALUE%\\\\%領土食物加成"""
+tt_tt_factor_TerrGoldBonus,"""%VALUE%\\\\%領土黃金加成"""
+tt_tt_factor_TerrStoneBonus,"""%VALUE%\\\\%領土石材加成"""
+tt_tt_factor_TerrWoodBonus,"""%VALUE%\\\\%領土木材加成"""
+tt_tt_factor_TerrGenResBonus,"""%VALUE%\\\\%領土一般資源加成"""
+tt_tt_factor_TerrMaxResBonus,"""%VALUE%\\\\%領土資源加成上限"""
+
+// techtree uppgrades
+tt_tt_factor_BuildTime,"""%VALUE%\\\\%生產時間"""
+tt_tt_factor_Cost,"""%VALUE%\\\\%造價"""
+tt_tt_factor_CostBasic,"""%VALUE%\\\\%造價（基本資源）"""
+tt_tt_factor_CostSpecial,"""%VALUE%\\\\%造價（特殊資源）"""
+tt_tt_factor_CostFood,"""%VALUE%\\\\%造價（食物）"""
+tt_tt_factor_CostWood,"""%VALUE%\\\\%造價（木材）"""
+tt_tt_factor_CostStone,"""%VALUE%\\\\%造價（石材）"""
+tt_tt_factor_CostGold,"""%VALUE%\\\\%造價（黃金）"""
+tt_tt_factor_CostTin,"""%VALUE%\\\\%造價（錫）"""
+tt_tt_factor_CostIron,"""%VALUE%\\\\%造價（鐵）"""
+tt_tt_factor_CostSaltpeter,"""%VALUE%\\\\%造價（硝石）"""
+tt_tt_factor_CostOil,"""%VALUE%\\\\%造價（石油）%VALUE%\\\\%"""
+tt_tt_factor_CostUranium,"""%VALUE%\\\\%造價（鈾）"""
+tt_tt_factor_CostTech,"""%VALUE%\\\\%造價（科技）"""
+
+// player upgrades
+tt_tt_factor_TributeTax,"""%VALUE%\\\\%進貢稅"""
+tt_tt_factor_RegPowRecharge,"""%VALUE%\\\\%地區力量充能時間"""
+tt_tt_factor_RegPowDuration,"""%VALUE%\\\\%地區力量持續時間"""
+
+
+///////////////////////////////////////////////////////
+// override display names for some groups of units
+tt_tt_allUnits,"""所有單位"""
+tt_tt_allNaval,"""所有海上單位"""
+tt_tt_allTrade,"""所有貿易單位"""
+tt_tt_allBuildings,"""所有建築物"""
+
+// override for territory
+tt_tt_territories,"""佔領的領土"""

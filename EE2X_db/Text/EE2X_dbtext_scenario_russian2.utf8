@@ -1,0 +1,96 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_russian2_killed,"""Your leader has been killed!"""
+
+tx_r2_blank,""""""
+
+text_scen_r2_name,"""爭取時間"""
+text_scen_r2_victory,"""你獲勝了！"""
+text_scen_r2_loss,"""你戰敗了。"""
+text_scen_r2_hints,"""> 保護普魯士難民抵達華沙，不但能獲得資源，還能得到難民本身！\n\n> 立刻開始生產部隊！\n\n> 建造房屋，提高人口上限和資源採集量。\n\n> 進入薩克森或西利西亞會迫使法國召來援軍，若想突襲他們的起始領土，要準備面對更多敵軍。"""
+text_scen_r2_history,"""普魯士憂心法國對德意志眾多小邦的影響力日增，於1806年10月加入英俄的聯盟（這已是第四次反法同盟），以阻止拿破崙。但即使是善戰的普魯士，也敵不過這位法國皇帝；拿破崙在耶拿和奧爾施泰特大敗普魯士。不久拿破崙便進入柏林，普魯士退出戰爭，只剩俄國正面對抗法軍。結果是一場在波蘭的殘酷冬季戰役，迫使沙皇亞歷山大坐上和談桌。"""
+text_scen_r2_desc,"""爭取時間\n\n普魯士與波蘭。1806年10月。\n\n普魯士決定對拿破崙宣戰，但法軍很快便擊潰其軍隊，如今即將進入柏林。俄軍在奧斯特利茲慘敗後仍在重整，但若能用俄軍延緩普魯士的敗亡，就能爭取寶貴的時間，讓拿破崙坐上和談桌，達成公平的停戰。亞歷山大必須擋住法軍，直到能讓他們同意結盟。\n\n> 贏得一位英雄，向拿破崙證明俄國的戰鬥意志不容小覷。\n\n> 目前限制科技研究，市民只用來採集和建造。"""
+text_scen_r2_date,"""1806"""
+
+//Cinematic text
+tx_r2_intro1,"""普魯士決定加入對抗拿破崙的戰爭，但法軍迅速擊潰其軍隊，即將進入柏林。"""
+tx_r2_intro2,"""俄軍在奧斯特利茲慘敗後仍在重整，但若能用俄軍延緩普魯士的敗亡，就能爭取寶貴的時間；"""
+tx_r2_intro3,"""……這段時間可用來促使拿破崙坐上和談桌，達成公平的停戰。亞歷山大必須擋住法軍，直到他們同意結盟。"""
+tx_r2_win1,"""拿破崙的攻勢已被遏止，新的和約也已簽訂。俄羅斯與法國將建立新的夥伴關係，共享歐洲霸權。"""
+tx_r2_lose1,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r2_lose2,"""拿破崙的軍隊已攻入波蘭，整個俄國如今在他面前門戶洞開。"""
+
+//==OBJECTIVE TEXT== ; used in ddf
+tx_r2_make_peace,"""與拿破崙議和"""
+tx_r2_make_peace_desc,"""拿破崙的指揮官開始意識到，我方的英勇部隊眼下恐怕不好對付。向拿破崙提出條件，設法讓他簽署和約。他目前實力太強，正面交鋒無法征服他，但若提議夠優厚，或是我們能佔領他的任一起始領土（西利西亞或薩克森），他可能會同意結盟。"""
+
+tx_r2_earn_hero,"""贏得英雄"""
+tx_r2_earn_hero_desc,"""在與法軍的戰鬥中贏得一位英雄，向他們展現俄國人的戰鬥意志！這必定能讓他們坐上和談桌。以俄軍目前實力，不可能把拿破崙趕出普魯士，締約是俄國唯一的選擇。用某個單位或某類單位消滅大量敵軍，即可贏得英雄。"""
+
+
+//SECONDARY
+tx_r2_protect_prussia,"""保護普魯士難民"""
+tx_r2_protect_prussia_desc,"""只要普魯士守住柏林領土，難民就有機會向東逃亡。平安抵達華沙的普魯士難民越多，你獲得的資源就越多。"""
+tx_r2_protect_posen,"""保護普魯士補給運輸"""
+tx_r2_protect_posen_desc,"""普魯士把波森的市場當作大型補給站。他們同意將部分補給運往華沙，以換取遷移作業期間的保護。阻止拿破崙佔領波森或摧毀市場，才能從普魯士取得補給與科技。"""
+
+//LOSE
+tx_r2_defend_alexander,"""亞歷山大陣亡"""
+tx_r2_defend_alexander_desc,"""若沙皇戰死沙場，俄國將陷入大亂。"""
+tx_r2_defend_territories,"""華沙或羅茲陷落"""
+tx_r2_defend_territories_desc,"""別讓華沙或羅茲領土落入敵手。"""
+
+
+
+// end obj txt
+////
+
+//START GAME
+
+text_r2_napoleon_speaks,"""得了吧。以俄國這麼大的國家，總不會只有這點本事吧？"""
+text_r2_french_killed,"""已消滅%DEADFRENCH%個法軍單位"""
+
+//DIALOGUE BOX STUFF
+tx_r2_you_win,"""和平"""
+tx_r2_you_win_desc,"""拿破崙的攻勢已被遏止，新的和約也已簽訂。俄羅斯與法國將建立新的夥伴關係，共享歐洲霸權。"""
+tx_r2_alexander_dead,"""沙皇身亡"""
+tx_r2_alexander_dead_desc,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r2_territory_lost,"""失去一塊波蘭領土"""
+tx_r2_territory_lost_desc,"""拿破崙的軍隊已攻入波蘭，整個俄國如今在他面前門戶洞開。"""
+tx_r2_refugees,"""難民逃亡！"""
+tx_r2_refugees_desc,"""普魯士難民正逃離柏林！保護他們，直到抵達華沙！"""
+tx_r2_ref_stop,"""柏林撤離完畢"""
+tx_r2_ref_stop_desc,"""多虧你的義舉，許多柏林市民得以撤離該城！"""
+tx_r2_supplies,"""補給！"""
+tx_r2_supplies_desc,"""普魯士正從波森派出一支補給車隊給我們！"""
+tx_r2_sup_stop,"""補給已轉移"""
+tx_r2_sup_stop_desc,"""最後一支補給車隊已離開波森，普魯士已順利將補給中心撤離前線。威廉國王感謝你的協助。"""
+tx_r2_berlin,"""拿破崙入侵！"""
+tx_r2_berlin_desc,"""拿破崙正企圖進入柏林！威廉國王向我們求援！"""
+tx_r2_tech1,"""第五縱隊"""
+tx_r2_tech1_desc,"""為感謝我們的協助，普魯士人與我們分享了「第五縱隊」的知識！"""
+tx_r2_tech2,"""微積分"""
+tx_r2_tech2_desc,"""為感謝我們的協助，普魯士人與我們分享了「微積分」的知識！"""
+tx_r2_tech3,"""砲兵戰術"""
+tx_r2_tech3_desc,"""為感謝我們的協助，普魯士人與我們分享了「砲兵戰術」的知識！"""
+tx_r2_tech4,"""霰彈"""
+tx_r2_tech4_desc,"""為感謝我們的協助，普魯士人與我們分享了「霰彈」的知識！"""
+
+
+//DISPLAY NAMES
+tx_r2_Alexander,"""亞歷山大"""
+tx_r2_territoryBerlin,"""柏林"""
+tx_r2_territoryLodz,"""羅茲"""
+tx_r2_territoryWarsaw,"""華沙"""
+tx_r2_territorySaxony,"""薩克森"""
+tx_r2_territorySilesia,"""西利西亞"""
+tx_r2_territoryPosen,"""波森"""
+tx_r2_territoryWestPrussia,"""西普魯士"""
+tx_r2_territoryEastPrussia,"""東普魯士"""
+tx_r2_playerNapoleon,"""拿破崙"""
+tx_r2_playerWilhelm,"""威廉"""
+tx_r2_playerRefugee,"""難民"""
+tx_r2_playerSupplyDepot,"""補給站"""
+
+
+

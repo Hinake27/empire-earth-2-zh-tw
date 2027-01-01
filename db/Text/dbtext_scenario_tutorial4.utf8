@@ -1,0 +1,247 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_tutorial4_killed,"""Your leader has been killed!"""
+//,
+
+//=give first objective=
+tx_t4_01_welcome,"""歡迎來到地球帝國2的最後一課教學。本課將介紹特殊資源、核子武器、地區力量、空中武力和王冠系統。當世界即將陷入史上最慘烈的衝突「第二次世界大戰」之際，阿茲特克帝國和美國依然友好，就如何面對即將到來的戰爭密切磋商。不幸的是，阿茲特克最老的鄰居印加帝國局勢日益動盪，如今已由法西斯政權掌權。戰雲籠罩歐亞之際，印加軍隊持續擴張，種種跡象顯示他們即將與軸心國正式結盟。阿茲特克人能做的只有保持警戒，對印加人可能策劃的任何戰爭行為果斷回應。"""
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_02_citizen_manager,"""這張全螢幕地圖除了顯示任務目標，也是快速、輕鬆管理帝國經濟的好工具。按一下「市民管理員」按鈕，詳細查看你的整體資源採集狀況。"""
+//=citizen manager open=
+
+tx_t4_03_assign_citizens,"""這個畫面顯示整個文明的資源採集概況。右側欄位和地圖上的圖示代表各種資源。每項資源旁的數字表示有多少市民正在採集。閒置市民會附在游標上，只要左鍵按地圖上的某處資源，或按右側面板中的某類資源（例如木材），就能快速指派他們。在資源上按右鍵可撤下市民，讓他們回到閒置市民行列。"""
+
+tx_t4_04_order_construction,"""你也可以在這個畫面下令興建某些資源採集建築。例如蓋農田來收成食物，或建造油井來開採石油。石油是前面提過的特殊資源之一。特殊資源會隨著遊戲的時代推移而出現或消失。在早期時代，你可以採集錫和鐵之類的資源來協助打造軍事單位；到了後期時代，就得興建油井這類特殊建築。"""
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_05_oil_derrick,"""現在就蓋一座油井吧。你可以按這個畫面上的按鈕，把游標移到地圖上任一處石油資源，按左鍵放置。系統會派一名閒置市民去興建。蓋好後，參與施工的市民會自動進駐。油井沒有人駐守就採不出石油；駐守的市民越多，採油越快。"""
+
+//=oil derrick built=
+tx_t4_06_tech_points,"""現在你會穩定累積石油。另一種需要特殊建築才能收集的資源是科技。如果在右側面板指派市民去收集「科技點數」，他們會前往最近的大學並駐守在裡面。科技點數是研究科技、帶領文明邁向下一個時代的關鍵。準備好繼續時，按 TAB 鍵離開這個畫面。"""
+
+//=main screen widget open=
+tx_t4_07_tech_tree,"""打開科技樹，看看本時代有哪些科技可以研究。"""
+
+//=tech tree open=
+tx_t4_08_research,"""每個時代有12項科技可供研究，分成三大類，各自關係到遊戲的不同層面。軍事科技在最上面一排，主要影響軍事單位的屬性。經濟科技在中間一排，關係到資源採集和建造費用。帝國科技在最下面一排，關係到特種部隊的屬性和文明的部分整體特質。每項科技都提供特殊加成，把游標停在上面等提示出現就能查看。"""
+
+tx_t4_09_technologies,"""研究科技要花科技點數，晉升下一個時代、解鎖新科技同樣要花。在一個時代內至少要研究6項科技，才能晉升到下一個時代。目前看來你只差一項，就挑一項來研究吧。"""
+
+//=player qualifies to epoch up=
+// ? maybe just check that the player has researched any of a whole bunch of specific techs???
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_10_epoch_13,"""左鍵按畫面上方閃爍的時代顯示，晉升到時代13。"""
+
+//=epoch 13 researched=
+tx_t4_11_new_technologies,"""科技樹上時代12的科技已全部換成時代13的新科技，但你研究過的科技加成依然保留。不過，沒研究到的科技就再也拿不到了，所以何時晉升、何時繼續研究，最好仔細考慮。"""
+
+tx_t4_12_special_resources,"""採集特殊資源和研究科技都是壯大文明的好辦法，結盟也很有幫助。現在打開外交面板。"""
+
+//=diplomacy open=
+tx_t4_13_propose_alliance,"""按美國人那一列的「提議結盟」圖示。這會開啟談判桌，讓你擬定想和這位玩家簽訂的外交協議。在「條款」分頁上，可以指定條約有效期限、雙方能在彼此領土通行到什麼程度、分享多少視野，以及對採集彼此資源設下哪些限制。另外三個分頁用來決定你願意進貢多少資源、單位和領土給對方，換取他們接受結盟。"""
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_14_permissions,"""我們開個好條件給美國，請他們做我們的朋友。確認已選取「條款」分頁，把「邊境權限」設為「貿易」。這樣除了貿易單位之外，任何單位都不能進入對方領土。"""
+
+//=border perms set=
+tx_t4_15_units_tab,"""現在切到「單位」分頁，按「選取」按鈕。外交選單會收起來，但你的條約提案並沒有消失，只是在等你挑選要一併進貢的單位。選取一名市民，再按一次外交按鈕，就會看到該市民已列入協議。"""
+
+//=citizen added to proposal tribute=
+tx_t4_16_territories_tab,"""最後切到領土分頁，選取你和美國玩家接壤的那塊領土。該領土上會出現一個圖示，表示它也列入協議。把領土讓給其他玩家時，上面的所有建築也會一併移交。現在按「送出」按鈕，再按關閉按鈕離開選單。"""
+
+//=alliance proposal sent=
+tx_t4_17_diplomacy_menu,"""看來美國人心裡打的是另一種條約。再次進入外交選單，按「查看提案」看看美國人的還價。"""
+
+//=viewing proposal=
+tx_t4_18_counter_proposal,"""當某位玩家提出反提案時，只要看標成紅色的部分，就能輕鬆看出對方改了什麼。這次唯一的改動是他們提出了少量的資源要求。按「接受」照目前內容接受條約，正式締結同盟。"""
+
+//=accepted of counterproposal=
+// ! setup so that player can reject it but still possible to go ahead anyway.
+
+tx_t4_19_space_bar,"""太好了。現在把目光投向邊境。按空白鍵前往剛發出信號彈的地方，選取那裡的哨站。"""
+
+//=selected outpost=
+//=ACTUAL OBJECTIVE TEXT=
+
+tx_t4_20_picture_in_picture,"""目前，這座哨站是你和印加人邊界上唯一的防線。要盯住這座孤立的哨站，最好的辦法是使用畫面右下角的子母畫面。啟用方式：在主選單選擇「設定」，切到「影像」分頁，按「啟用子母畫面」。只要建立書籤，還能讓這個視窗一直顯示哨站。把畫面中心對準哨站，按 CTRL-F1。"""
+
+	//old
+// tx_t4_20_picture_in_picture,"""Right now, this outpost is the only thing guarding the border between you and the Incans. A great way to keep an eye on the isolated outpost is to use the Picture-in-Picture display in the lower right corner of your screen. You can have this display always show the outpost if you wish by simply making a bookmark. Center your screen over the outpost and press CTRL-F1."""
+
+//=bookmark done=
+tx_t4_21_bookmark,"""注意子母畫面下方有一個欄位亮起來了，表示1號書籤已經設定。由於目前只有這個書籤，顯示的就是它。現在你不僅能即時掌握這一帶的動靜，還能直接操作子母畫面中看到的物件，等於同時身在兩個地方！"""
+
+tx_t4_22_map_flare,"""既然美國是盟友，就該請他們協同進攻。有兩種做法。第一種是在主畫面或小地圖的某個位置放一枚地圖信號彈，盟友會盡可能派兵前往。"""
+
+tx_t4_23_place_flare,"""現在不必操作，不過要放信號彈時，可以按小地圖下方的信號彈按鈕或按 ALT-Y 備妥信號彈，再按主畫面或小地圖上想放置的位置。"""
+
+tx_t4_24_war_plans,"""第二種做法是使用戰爭計畫功能，把詳細的進攻方案送給盟友。現在按小地圖附近的雙劍交叉圖示，或按 Alt-Shift-P，開啟戰爭計畫工具。"""
+
+
+	//NEW WAR PLAN SNIPS AS OF FEBRUARY 08
+tx_t4_25_create_plan1,"""在這裡，你可以在地圖上畫出行動路線、指定目標，再送給盟友參考。"""
+tx_t4_25_create_plan2,"""現在按上面畫著彎曲箭頭的按鈕，這是路徑工具。按左鍵在地圖上設定路徑點，按右鍵結束擺放。這個工具用來表示你的單位在本計畫中要走的路線。"""
+tx_t4_25a_create_target,"""現在按「建立目標點」按鈕，再左鍵按地圖，標出本計畫的重點目標。"""
+tx_t4_26_press_button,"""現在按圓形按鈕，在地圖上畫一塊區域。按住滑鼠左鍵拖曳，就能畫出任意大小的圓形區域。這個工具用來標示需要注意的一整片範圍，而不只是單一目標。"""
+tx_t4_26a_all_items,"""目前建立的所有項目，只要屬於已接受或已送出的計畫，都會顯示在主畫面的小地圖上。"""
+tx_t4_26b_short_messages,"""不過，文字標籤只有在戰爭計畫頁面才看得到。選取這項工具，左鍵按地圖並在文字框中輸入，就能給其他玩家留短訊，或用標籤替地點命名。"""
+tx_t4_26c_select_element1,"""你也可以用「選取元素」按鈕調整目前畫好的任何東西。按下這個按鈕，點住你建立的任一元素拖曳，就能移到別處。"""
+tx_t4_26c_select_element2,"""如果只想改變方向，拖曳路徑箭頭的末端即可；想改變路線，就拖曳路徑上的任一路徑點。"""
+tx_t4_26c_select_element3,"""點住圓圈邊緣拖曳，也能調整圓圈大小。"""
+tx_t4_26d_change_colors,"""選擇另一種玩家顏色，就能改變接下來新增元素的顏色。這樣就能在同一份戰爭計畫中對多位玩家下達指示。預設情況下，所有戰爭計畫工具都使用你自己的玩家顏色。"""
+tx_t4_26e_select_USA,"""現在選擇美國玩家的顏色，按路徑按鈕，在地圖上畫出你希望盟友執行這份戰爭計畫時走的路線。"""
+tx_t4_26f_delete_plan,"""想放棄正在擬定的戰爭計畫時，隨時可以按「刪除戰爭計畫」按鈕。"""
+tx_t4_26g_receive_plan1,"""其他玩家送戰爭計畫給你時，畫面上方會出現文字訊息，右側面板上他們的名字也會亮起並閃爍。"""
+tx_t4_26g_receive_plan2,"""按一下他們的名字，對方送來的戰爭計畫就會自動顯示在螢幕上。"""
+tx_t4_26g_receive_plan3,"""如果該玩家送了不只一份戰爭計畫，可以按玩家名字旁的下拉選單，挑選要查看的那一份。"""
+tx_t4_26h_send_changes,"""收到盟友的戰爭計畫後，如果想修改再送回去，可以按「複製戰爭計畫」按鈕，做出一份能先改再回傳的版本。"""
+tx_t4_26i_finish_warplan,"""建立或修改好戰爭計畫後，按「送給盟友」按鈕就能一次快速送給所有盟友。不過，有時你未必想讓每個盟友都看到你的計畫。"""
+tx_t4_27_send_plan1,"""「送出目前的戰爭計畫」按鈕會帶你到一個面板，讓你自訂哪些玩家會收到你的戰爭計畫。"""
+tx_t4_27_send_plan2,"""現在按「送出目前計畫」按鈕，選擇美國玩家，再按「送出」。盟友會盡力配合你的請求，但別忘了，就像人類盟友一樣，電腦盟友也不一定完全照你的計畫行事。"""
+
+	//THESE MIGHT NOT EVEN BE USED
+tx_t4_27a_wipe_plan1,"""送出戰爭計畫後，如果願意，可以按「建立」按鈕擬一份全新的。目前的計畫會從畫面上清掉，但不會被刪除。"""
+tx_t4_27a_wipe_plan2,"""刪掉正在製作的計畫，或將它送出後，從你玩家名字旁的下拉選單選取舊計畫，就能回頭查看原本的計畫。現在按 TAB 鍵離開這個畫面。"""
+
+// // //=War Plans open= REPLACED FEBRUARY 07, MUCH LIKE DANIEL CONTI REPLACED XINBO.
+// tx_t4_25_create_plan,"""From here, you can draw a set of directions and specify an objective on the map and send it to an ally for their consideration. Now press the button with the crooked arrow on it. This is the Path tool. You can set waypoints on the map by left clicking and then right-clicking to end placement. This tool is used to show what path your units will take as part of this plan."""
+// tx_t4_25a_create_target,"""Now click the 'Create Target Point' button and left click on the map to indicate a focused target point for this plan."""
+// tx_t4_26_press_button,"""Now press the circle button to create an area on the map.  Hold down the left mouse button while dragging the mouse to create a circular area of any size. This tool is used to indicate an area of interest rather than just one target."""
+// tx_t4_26a_all_items,"""All of the items created so far will show up on the mini map on the main screen if they are part of a currently accepted or sent plan."""
+// tx_t4_26b_short_messages,"""However, text labels are only visible from the War Plans page.  You can add short messages to other players or name locations with labels by selecting the tool and left clicking on the map and typing in the text box."""
+// tx_t4_26c_select_element,"""You can also manipulate anything you have drawn so far by using the 'Select Element' button. Select this button and click and drag any element you have created to move it to another location. You can drag the end of the path arrow if you just want to change its direction or you can drag any waypoint on the path itself if you want to change its course. You can also resize the circle you made by clicking and dragging its edge."""
+// tx_t4_26d_change_colors,"""You can change the color of any new elements you wish to place by selecting a new player color. This way you can give orders to multiple players on the same war plan. By default all war plan tools use your own player color."""
+// tx_t4_26e_select_USA,"""Now select the USA player's color and select the path button and create a path on the map that you wish your ally to follow while executing this war plan."""
+// tx_t4_26f_delete_plan,"""Anytime you wish to discard the war plan you are currently working on, you can click the 'Delete war plan' button."""
+// tx_t4_26g_receive_plan,"""When another player sends you a war plan you will receive a text message at the top of the screen and their name will highlight and flash on the panel on the right. If you click on their name, the war plan they sent to you will automatically be displayed on your screen. If that player has sent you more than one war plan, you can click on a drop down box next to the player's name to select which one you wish to view."""
+// tx_t4_26h_send_changes,"""If you receive a war plan from an ally and you wish to send it back to him with changes, you can select the 'Copy war plan' button to make a version you can alter before sending it back."""
+// tx_t4_26i_finish_warplan,"""When you are finished creating or modifying a warplan, you can quickly send it to all of your allies at once by pressing the 'Send to allies' button. However, sometimes you may not want all of your allies to see your plans."""
+// tx_t4_27_send_plan,"""The 'Send Current War Plan' button will take you to a panel where you can customize which players will receive your war plan. Now press the 'Send the current plan' button and choose the United States player and click 'Send.'  Your ally will do his best to comply with your request, but remember, as with human allies, computer allies don't always do things the way you planned."""
+// tx_t4_27a_wipe_plan,"""Once you've sent a war plan, you can create an entirely new one if you like by clicking the 'Create' button. This will wipe your current plan off the screen, but it will not be erased. You can go back to viewing your original plan by deleting the one you're currently working on or by sending it and selecting the old one from the drop down box next to your player name. For now, let's exit this screen by pressing the TAB key."""
+
+// //=== OLD WAR PLAN TEXT (when ending on February 1st); these three sections replaced by much lengthier sections above ===
+// // tx_t4_25_create_plan,"""From here, you can draw a set of directions and specify an objective on the map and send it to an ally for their consideration. Press 'Create' to make a new war plan and then press the button with the arrow on it. Now draw an attack direction on the map by left-clicking on your ally's base on the map and then left-clicking again on the enemy's closest base. Right-clicking ends the placement of waypoints."""
+
+// // tx_t4_26_press_button,"""Now press the button with the 'X' and left-click on the map on the enemy's base again."""
+
+// // //=warplan set on enemy base=
+// // //=ACTUAL OBJECTIVE TEXT=
+// // tx_t4_27_send_plan,"""Now press the 'Send the current plan' button and choose the United States player and click 'Send' This will send a plan to your ally telling him to attack from the northwest against the specified enemy city. Your ally will do his best to comply with your request, but remember, as with human allies, computer allies don't always do things the way you planned."""
+
+//=plan sent=
+tx_t4_28_bombing_run,"""趁盟友準備執行戰爭計畫，我們來一趟轟炸行動。選取地圖上發出信號的機場。"""
+
+//=Selected Airport=
+tx_t4_29_airport,"""機場是你空中武力的中樞。你可以在這裡設定任務旗幟，決定空中單位的巡邏地點。"""
+
+tx_t4_30_add_aircraft,"""使用「加入飛機執行任務」按鈕可以決定哪些飛機出任務、哪些不出。這個按鈕預設一直開啟，所以生產出來的飛機會立刻飛往任務旗幟。"""
+
+tx_t4_31_scramble,"""最後是「緊急起飛」按鈕，它會讓所有飛機立刻升空，在機場即將落入敵手時很管用。"""
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_32_set_mission_flag,"""按「設定任務旗幟」按鈕，把旗幟放在發出信號的敵方基地上。設定好後，駐守的飛機應該就會起飛。如果沒有，在機場資訊面板中選取它們，再按「加入飛機執行任務」。空中單位的基本相剋關係是：戰鬥機剋所有空中單位，戰術轟炸機剋海上單位，轟炸機剋陸上單位。航空母艦是可在碼頭生產的海上單位，功能和機場一樣，只是不生產飛機。"""
+
+//=planes over enemy base=
+tx_t4_33_select_citizens,"""當然，從空中轟炸敵人不只飛機一途。文明到達時代13後，就能建造飛彈發射井。前往發出信號的區域，選取那裡的市民。"""
+
+//=citizens selected=
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_34_silo_button,"""在「建造軍事建築」底下選擇發射井建築，蓋在附近。"""
+
+//=built silo=
+tx_t4_35_select_silo,"""現在選取發射井。"""
+
+//=silo selected=
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_36_about_silos,"""發射井唯一的功能就是存放核子飛彈。在這裡造出一枚後，要等它發射出去，這座發射井才能再造下一枚。從發射井的行動面板選取飛彈，再在主畫面上想打擊的位置按右鍵，就能發射。造一枚核子飛彈，準備好後射向印加城市。"""
+
+//=nuked incan city=
+tx_t4_37_nuke_explosion,"""核爆發生時，毀滅性的衝擊波不僅會對廣大爆炸範圍內的一切人事物（不分敵我）造成重創，還會留下落塵效應，短時間內持續傷害該區域的單位。"""
+
+tx_t4_38_crowns_system,"""在EE2中評估自己表現的方法之一是王冠系統。王冠代表你在遊戲中的絕對表現，以及相對於其他玩家的表現。王冠共有三頂：軍事、帝國和經濟。每頂王冠對應科技樹上的一個分支，顏色也彼此呼應。任一時代內研究完某個完整分支後，就有資格爭取對應的王冠。如果你是第一個研究完整個分支的人，而且目前無人持有，王冠就會自動授予你。"""
+
+//=give player tech points=
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_39_about_crowns,"""否則，就要完成該王冠對應的成就才能奪取。例如向敵人投擲炸彈，已經讓你累積了許多爭取軍事王冠的點數。你贏得王冠後，在一段固定時間內別人都拿不走。時間到了以後，爭取進度最高的人將獲得王冠。贏得王冠可以獲得一項由你挑選的特殊力量。現在打開科技樹，研究所有軍事科技，贏得軍事王冠。"""
+
+//=won military crown=
+tx_t4_40_military_crown,"""恭喜！現在按右上角的軍事王冠圖示，從清單中選一項力量。持有王冠期間，你都能使用這項力量。時限一到，系統會評估每位玩家的資格和王冠分數，重新頒發王冠。選好力量後，回到你的城市中心。"""
+
+//=selected city center=
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_41_military_leader,"""注意這裡多了一個單位，他是軍事領袖。贏得軍事王冠讓你獲得一位軍事領袖。贏得其他王冠可以得到其他領袖。"""
+
+//=built military leader=
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_42_about_leaders,"""領袖對其他單位具有被動和主動兩種效果。被動力量會自動為領袖周圍一定範圍內的所有我方單位帶來增益，不需要你操作。主動力量則是領袖介面上的按鈕，要按下並選擇目標才會發動。現在派你的領袖去和發出信號的部隊會合。"""
+
+//=leader joined forces=
+tx_t4_43_leader_glow,"""注意領袖附近的部隊身上發出藍光，表示他們正受到正面效果。紅光則表示負面效果。"""
+
+tx_t4_44_coordinate_attack,"""現在按撇號鍵（'）進入「協同攻擊」模式。在此模式下，你下的所有移動和攻擊命令都會以圖形記錄在畫面上，而不會立即執行。這樣就能給多個編組下達不同命令，等離開戰術模式時同時執行。現在只要叫第1組、第2組和領袖移入印加城市，再按一次撇號鍵讓他們照令行動。暫時保持編隊2的選取狀態。"""
+//=vo done and control group selected=
+
+tx_t4_45_select_icon,"""點選單位資訊面板中閃爍的單位圖示。"""
+
+//=selected unit=
+// pause the game 
+tx_t4_46_different_civs,"""接著談談不同文明的特色。這是阿茲特克在時代11到15的獨特單位。他的作用就像醫護兵，遇到受傷的我方單位會自動治療。每個文明都有可建造的獨特單位，而且前期和後期各不相同。每個文明還有其他與眾不同之處，不過文明也分屬各個地區群組。例如阿茲特克和印加同屬中美洲地區，因此有一些共通點。"""
+
+tx_t4_47_regional_power,"""舉例來說，兩者擁有相同的地區力量。把游標移到閃爍的圖示上，查看這項力量的詳細說明。這是中美洲的後期力量「複製」。啟動後的一小段時間內，你的祭司轉化的任何單位，都會再產生一個一模一樣、由你指揮的單位。現在進入最後一課的重頭戲。"""
+
+tx_t4_48_target_city_center,"""確保你的單位鎖定並摧毀印加城市中心。完成後，帶幾名市民進入該領土，建立你自己的城市中心。或者直接佔領印加城市中心也行。無論哪種方式，這就是奪取領土的方法。"""
+
+//=ACTUAL OBJECTIVE TEXT=
+tx_t4_49_territories,"""地圖劃分成許多領土，點選小地圖下方的領土圖層就能看到。控制的領土越多，能蓋的城市中心和房屋就越多，可生產的部隊也隨之增加。在領土上蓋房屋還有一個好處：提高該領土內資源採集的加成。有些勝利條件取決於控制一定數量的領土或某塊特定領土，像這一關就是！拿下印加領土後，本課教學即告結束。祝你好運，盡情享受地球帝國2！"""
+
+//=human captured incan territory=
+tx_t4_50_victory,"""阿茲特克人擊敗了印加的侵略，遏止了西半球安全的最大威脅。阿茲特克文化與科技進步的未來就此確保無虞。恭喜你完成地球帝國2的全部教學！"""
+
+
+//THE TEXT BELOW IS NOT VOICE OVER
+//==SHORT OBJECTIVE TEXT==
+tx_t4_obj_citizen_manager,"""前往市民管理員"""
+tx_t4_obj_oil_derrick,"""建造一座油井"""
+tx_t4_obj_epoch_13,"""研究至時代13"""
+tx_t4_obj_permissions,"""與美國結盟"""
+tx_t4_obj_picture_in_picture,"""將哨站設為書籤"""
+tx_t4_obj_send_plan,"""送出完整的戰爭計畫"""
+tx_t4_obj_set_mission_flag,"""派轟炸機空襲印加"""
+tx_t4_obj_silo_button,"""建造發射井"""
+tx_t4_obj_about_silos,"""向印加發射洲際彈道飛彈"""
+tx_t4_obj_about_crowns,"""贏得軍事王冠"""
+tx_t4_obj_military_leader,"""建造軍事領袖"""
+tx_t4_obj_about_leaders,"""帶領袖與部隊會合"""
+tx_t4_obj_territories,"""佔領印加領土"""
+
+tx_t4_blurb_listen,"""聆聽"""
+tx_t4_blurb_txt,"""%TXT%"""
+
+tx_t4_name_human,"""阿茲特克"""
+tx_t4_name_incan,"""印加"""
+tx_t4_name_usa,"""美國"""
+tx_t4_name_inca,"""印加"""
+
+text_scen_tut4_name,"""霸權"""
+text_scen_tut4_brief,""""""
+text_scen_tut4_victory,"""你獲勝了！"""
+text_scen_tut4_loss,"""你戰敗了。"""
+text_scen_tut4_hints,"""\n\n●　贏得王冠並產生軍事領袖後，你可以走自己的路擊敗印加人，用你喜歡的方式打這場仗，但別忘了本課和其他教學中學到的東西。"""
+text_scen_tut4_history,"""美國和阿茲特克帝國的緊密情誼，讓歐亞列強無法進一步向西半球擴張。有人認為，這實際上造就的是兩大強權瓜分西半球。印加帝國當然如此主張。隨著這個曾經偉大的國家淪為三流勢力，他們在19世紀歷經了不下十餘次政權更迭。他們在南美洲的影響力消失殆盡，阿茲特克的影響力則日益壯大。好幾個邊境省分投向阿茲特克帝國，衰弱的印加人無能為力。然而到了1930年代，當大蕭條席捲全球，印加人藉法西斯主義重振昔日大國，要奪回他們聲稱被偷走的一切。在世界各地其他法西斯國家的援助下，印加人向北方鄰國投以惡毒的目光，密謀將其覆滅。"""
+text_scen_tut4_desc,"""歡迎來到最後一課教學。你將認識特殊資源、核子武器、地區力量、飛機和王冠系統。"""
+text_scen_tut4_date,"""西元1941年"""
+text_scen_tut4_pobj1,"""建造一座油井"""
+text_scen_tut4_pobj2,"""在指定地點再蓋兩座油井"""
+text_scen_tut4_pobj3,"""派間諜前往印加城市"""
+text_scen_tut4_pobj4,"""建造一架核子轟炸機"""
+text_scen_tut4_pobj5,"""建造2架戰鬥機、2架戰術轟炸機和1架轟炸機"""
+text_scen_tut4_pobj6,"""對印加人發動打擊任務：選取機場，左鍵按「打擊1」按鈕，右鍵按印加城市中心，再左鍵按機場內所有空中單位圖示，然後左鍵按「加入任務」。"""
+text_scen_tut4_pobj7,"""贏得軍事王冠"""
+text_scen_tut4_pobj8,"""使用蒐集情報能力"""
+text_scen_tut4_mil_leader,"""訓練一位軍事領袖"""
+text_scen_tut4_sobj1,"""擊敗敵人"""
+text_scen_tut4_sobj2,"""研究農用曳引機"""
+text_scen_tut4_sobj3,"""晉升到下一個時代"""
+text_scen_tut4_sobj4,"""送戰爭計畫給美國"""

@@ -1,0 +1,19 @@
+//NAME,FONTNAME,ASIAN,SIZE,S.C.SIZE,FLAGS,FONT SIZE,W_INITSET,W_MINTXSIZE,W_MAXTXSIZE,A_INITSET,A_MINTXSIZE,A_MAXTXSIZE
+
+// no outline versions,,,,,,,,,,,,
+fnt_pal_huge,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[24 30 35 40 40 48],[18 22 26 30 30 36],(SmallCaps | AntiAlias | Kern),Huge,Alnum,ts256x256,ts1024x512,None,ts256x256,ts1024x1024
+fnt_pal_huge_bold,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[24 30 35 40 40 48],[18 22 26 30 30 36],(SmallCaps | Bold | AntiAlias | Kern),Huge,Alnum,ts256x256,ts1024x512,None,ts256x256,ts1024x1024
+fnt_pal_large,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[16 21 23 26 26 32],[12 15 17 20 20 24],(SmallCaps | AntiAlias | Kern),Large,ASCII,ts256x128,ts512x512,None,ts256x128,ts1024x512
+fnt_pal_large_bold,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[16 21 23 26 26 32],[12 15 17 20 20 24],(SmallCaps | Bold | AntiAlias | Kern),Large,ASCII,ts256x128,ts512x512,None,ts256x128,ts1024x512
+fnt_pal_med,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[14 18 21 23 23 28],[0 0 0 0 0],(AntiAlias | Kern),Medium,Alnum,ts128x128,ts512x256,None,ts128x128,ts512x512
+fnt_pal_med_bold,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[14 18 21 23 23 28],[0 0 0 0 0],(Bold | AntiAlias | Kern),Medium,Alnum,ts128x128,ts512x256,None,ts128x128,ts512x512
+fnt_pal_med_sc,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[14 18 21 23 23 28],[11 14 16 18 18 21],(SmallCaps | AntiAlias | Kern),Medium,Alnum,ts128x128,ts512x256,None,ts128x128,ts512x512
+fnt_pal_small,["Arial"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[12 15 17 20 20 24],[0 0 0 0 0],(Kern),Small,ASCII,ts128x64,ts256x256,None,ts128x64,ts512x256
+fnt_pal_small_bold,["Arial"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[12 15 17 20 20 24],[0 0 0 0 0],(Bold | Kern),Small,ASCII,ts128x64,ts256x256,None,ts128x64,ts512x256
+fnt_pal_tiny,["Arial"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[9 12 13 15 15 18],[0 0 0],(Kern),Tiny,ASCII,ts64x64,ts256x128,None,ts64x64,ts256x256
+fnt_pal_tiny_bold,["Arial"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[9 12 13 15 15 18],[0 0 0],(Bold | Kern),Tiny,ASCII,ts64x64,ts256x128,None,ts64x64,ts256x256
+
+// outline versions,,,,,,,,,,,,
+fnt_pal_large_outline,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[16 21 23 26 26 32],[0 0 0 0 0],(Outline | AntiAlias | Kern),Large,Alnum,ts256x128,ts512x512,None,ts256x128,ts1024x512
+fnt_pal_large_bold_outline,["Palatino Linotype","Times New Roman"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[16 21 23 26 26 32],[0 0 0 0 0],(Outline | Bold | AntiAlias | Kern),Large,Alnum,ts256x128,ts512x512,None,ts256x128,ts1024x512
+fnt_pal_small_outline,["Arial"],["Microsoft JhengHei","PMingLiU","Arial Unicode MS"],[12 15 17 20 20 24],[0 0 0 0 0],(Outline | Kern),Small,ASCII,ts128x64,ts256x256,None,ts128x64,ts512x256

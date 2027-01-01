@@ -1,0 +1,8 @@
+﻿// NAME,TEXT
+msg_DirectX8Required, """地球帝國2需要 DirectX 8.1 或更新版本。"""
+msg_NiRendererCreateFailure,"""無法建立 Direct3D 裝置，無法繼續。"""
+msg_NoD3DAdapter,"""找不到相容 Direct3D 的顯示卡。"""
+msg_unsupportedbycard,"""找不到你的顯示卡支援的任何 Direct3D 顯示模式。"""
+msg_unsupportedbymonitor,"""找不到你的螢幕支援的任何 Direct3D 顯示模式。"""
+msg_missingtextureformat,"""你的顯示卡不支援必要的材質格式（DXTC）。"""
+msg_missingMainDirectory,"""無法開啟遊戲主目錄（請確認「我的文件」資料夾可以使用）。"""

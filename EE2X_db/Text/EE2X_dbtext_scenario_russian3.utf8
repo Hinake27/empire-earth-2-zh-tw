@@ -1,0 +1,105 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_russian3_killed,"""Your leader has been killed!"""
+
+tx_r3_blank,""""""
+
+text_scen_r3_name,"""大陸體系"""
+text_scen_r3_victory,"""你獲勝了！"""
+text_scen_r3_loss,"""你戰敗了。"""
+text_scen_r3_hints,"""> 建立海軍可能有許多好處\n\n> 利用市場交易你需要的資源。"""
+text_scen_r3_history,"""亞歷山大與拿破崙簽署的《提爾西特條約》，實質上由俄法兩國瓜分了歐洲。拿破崙同意尊重俄國奉行獨立外交政策的權利，亞歷山大則同意讓俄國加入大陸體系，也就是拿破崙試圖建立、用來對抗英國封鎖的經濟夥伴關係。當然，與世界大部分地區隔絕後，俄國自身的經濟開始受創。亞歷山大認為俄國不擴張就只能慢慢凋零。1808年，他率領國家向瑞典和芬蘭開戰。"""
+text_scen_r3_desc,"""大陸體系。\n\n 1808年\n\n 簽署《提爾西特條約》後，俄國成為拿破崙大陸體系的一員，這是一個限制極嚴、用來對抗英國封鎖的經濟夥伴關係。俄國自身的經濟很快受創，亞歷山大為了擴張俄國的國力與影響力，向瑞典和芬蘭開戰。法國同意置身事外，並尊重俄國的領土主張。\n\n> 俄國必須在瑞典組織起有效防禦之前，迅速征服芬蘭，取得其資源。"""
+text_scen_r3_date,"""1808"""
+
+
+//cinematic text
+tx_r3_intro1,"""簽署《提爾西特條約》後，俄國成為拿破崙大陸體系的一員，這是一個限制極嚴、用來對抗英國封鎖的經濟夥伴關係。"""
+tx_r3_intro2,"""俄羅斯本身的經濟很快受創。為擴張國力與影響力，亞歷山大發兵攻打瑞典和芬蘭。法國同意置身事外，並尊重俄羅斯的領土主張。"""
+tx_r3_intro3,"""俄羅斯必須趕在瑞典組織起有效防禦之前，迅速征服芬蘭、取得其資源。"""
+tx_r3_win1,"""俄羅斯在波羅的海擊敗瑞典，為沙皇贏得新的威望與領土，也將瑞典的貿易納入大陸封鎖體系。此事讓拿破崙刮目相看的程度，幾乎不亞於亞歷山大日增的軍力令他憂心的程度。"""
+tx_r3_lose1,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r3_lose2,"""聖彼得堡失守，俄國再也無法從這場屈辱的敗仗中復原。"""
+
+
+//==OBJECTIVE TEXT== ; used in ddf
+tx_r3_finland,"""征服芬蘭"""
+tx_r3_finland_desc,"""征服並守住塔瓦斯蘭和卡累利阿領土，迫使芬蘭人投降。若你擁有英雄，應以他為核心組建軍隊，以利作戰。"""
+
+tx_r3_subdue_sweden,"""降服瑞典"""
+tx_r3_subdue_sweden_desc,"""瑞典為抗議亞歷山大奪取芬蘭領土，已向俄國宣戰！征服瑞典的領土，直到它向你臣服，或用優厚的同盟收買瑞典人。"""
+
+
+//SECONDARY
+tx_r3_economic_crown,"""經濟王冠"""
+tx_r3_economic_crown_desc,"""拿破崙押下一大筆黃金，賭俄國比不上法國的經濟成就。贏得經濟王冠，讓法國皇帝掏錢！"""
+
+tx_r3_swedish_navy,"""摧毀瑞典海軍"""
+tx_r3_swedish_navy_desc,"""摧毀瑞典海軍後，英國就能把貨物走私到你的港口。必須摧毀瑞典的所有碼頭和船艦，而且你在俄國領土上至少要有一座碼頭，走私者才能前來。"""
+
+//LOSE
+tx_r3_defend_alexander,"""亞歷山大陣亡"""
+tx_r3_defend_alexander_desc,"""若沙皇戰死沙場，俄國將陷入大亂。"""
+tx_r3_defend_StPete,"""保衛聖彼得堡"""
+tx_r3_defend_StPete_desc,"""別讓聖彼得堡的城市中心被摧毀或佔領。"""
+
+
+
+// end obj txt
+////
+
+//START GAME
+
+text_r3_sweden_speaks,"""若要簽任何條約，我們在芬蘭的投資損失必須獲得賠償！"""
+
+
+//DIALOGUE BOX STUFF
+tx_r3_you_win,"""勝利"""
+tx_r3_you_win_desc,"""俄羅斯在波羅的海擊敗瑞典，為沙皇贏得新的威望與領土，也將瑞典的貿易納入大陸封鎖體系。此事讓拿破崙刮目相看的程度，幾乎不亞於亞歷山大日增的軍力令他憂心的程度。"""
+tx_r3_alexander_dead,"""沙皇身亡"""
+tx_r3_alexander_dead_desc,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r3_alexander_hurt,"""沙皇受傷了"""
+tx_r3_alexander_hurt_desc,"""沙皇在戰鬥中負傷，快把他送到安全的地方！"""
+tx_r3_lost_StPete,"""聖彼得堡失守"""
+tx_r3_lost_StPete_desc,"""聖彼得堡失守，俄國再也無法從這場屈辱的敗仗中復原。"""
+tx_r3_crown_won,"""經濟大捷！"""
+tx_r3_crown_won_desc,"""你在大陸體系中的經濟成就讓拿破崙十分滿意。他送來5,000黃金，酬謝你的合作。"""
+tx_r3_fleet_sunk,"""英國走私者。"""
+tx_r3_fleet_sunk_desc,"""瑞典艦隊已全軍覆沒，英國走私者將試著把貨物送到聖彼得堡。"""
+tx_r3_smugglers,"""走私者！"""
+tx_r3_smugglers_desc,"""英國走私者正前往聖彼得堡。"""
+tx_r3_goods,"""走私者抵達。"""
+tx_r3_goods_desc,"""走私貨物已運抵聖彼得堡！"""
+
+
+
+//DISPLAY NAMES
+tx_r3_Alexander,"""亞歷山大"""
+tx_r3_territoryPrussia,"""普魯士"""
+tx_r3_territoryLithuania,"""立陶宛"""
+tx_r3_territoryRussia,"""俄羅斯"""
+tx_r3_territoryTavastland,"""塔瓦斯蘭"""
+tx_r3_territoryKarelen,"""卡累利阿"""
+tx_r3_territoryWSCoast,"""白海海岸"""
+tx_r3_territoryGallivare,"""耶利瓦勒"""
+tx_r3_territorySundsvall,"""松茲瓦爾"""
+tx_r3_territoryStockholm,"""斯德哥爾摩"""
+tx_r3_territoryTrondheim,"""特隆赫姆"""
+tx_r3_cityVilnius,"""維爾紐斯"""
+tx_r3_cityStPetersburg,"""聖彼得堡"""
+tx_r3_cityElbing,"""埃爾賓"""
+tx_r3_cityHelsinki,"""赫爾辛基"""
+tx_r3_cityJoensuu,"""約恩蘇"""
+tx_r3_playerNapoleon,"""拿破崙"""
+tx_r3_playerNorway,"""腓特烈六世"""
+tx_r3_playerFinn,"""卡爾"""
+tx_r3_playerSwede,"""古斯塔夫四世"""
+tx_r3_civRussian,"""俄羅斯"""
+tx_r3_civFrench,"""法國"""
+tx_r3_civFinnish,"""芬蘭"""
+tx_r3_civSwedish,"""瑞典"""
+tx_r3_civNorwegian,"""挪威"""
+tx_r3_playerBrit,"""喬治三世"""
+
+
+

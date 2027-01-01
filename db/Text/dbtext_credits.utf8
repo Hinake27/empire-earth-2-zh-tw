@@ -1,0 +1,115 @@
+﻿// NAME,TEXT
+
+// Credits lines
+
+movsub_credits_blank,""" """
+
+movsub_credits_01,"""Mad Doc Software\nCore Team:\n\nAndrew Andkjar\nBen Morse\nBev Manning\nBrian Mysliwy\nCarlos B. Defior\nChris Bold\nChris Lane\nCraig Brooks\nDan Conti"""
+
+movsub_credits_02,"""Dan McClure\nDaniel Aaron Sproul\nDavid J. Fielding\nDr. Ian Lane Davis\nHaeJu Chung\nHugues St-Pierre\nJae-Suk Jo\nJason Craig Dunlop\nJohn Carbone\nJohn Cataldo\nJonathan Paton"""
+
+movsub_credits_03,"""Joseph Wyman\nJoshua Landry\nKaren Wolff\nKen Davis\nKevin Moy\nKevin Wasserman\nMark Graham\nMathew Corthell\nMatthew Persing\nMatthew Nordhaus\nMichael Tuohy"""
+
+movsub_credits_04,"""Nathan Raymond\nNick Greco\nPeter Calabria\nRex E. Bradford\nShanti Gaudreault\nShaun McDermott\nSteven W. Nadeau\nTara Teich\nThomas Murray\nXinbo Kan\nZach Mangan"""
+
+movsub_credits_05,"""...additional Mad Doc help:\n\nRaymond Monday\nRon Rosenberg\nSandy O'Toole"""
+
+movsub_credits_06,"""...with help from:\n\nAnson Tsai\nChris Forsythe\nEdmon Carreon\nEric Cordier\nJames Fleming\nMegan Hike\nMichael Swiderek\nPatrick Williams\nRick Knox\nScott Downey\nTim Jones"""
+
+movsub_credits_07,"""...with additional help from:\n\nAtGames - art\nPaul Bernstein - art\nLisa Gagnon - manual\nRick Glenn - concept art\nCarey Chico - art consulting \nBrendan Powers - voice talent\nJ. Scott Brummit - voice talent\nMick Stern Audio - audio mixing"""
+
+movsub_credits_08,"""Cameron Willard / Nemo Sound\nsound effects design\nand audio mixing\n\nRob Ross / Sound Endeavours Studio\nsound effects design\nand voice over production"""
+
+movsub_credits_09,"""Rustmonkey Studios\nintro cinematic and art\n\nOriginal Music Composed by\nMichael G. Shapiro"""
+
+movsub_credits_10,"""Mad Doc would like to especially thank...\n\nDr. J. David Davis\n(the original Mad Doctor)"""
+
+movsub_credits_11,"""Atty. Jean Carey Davis\nLeah Davis\nLila Summer\nJennifer Mysliwy\nJackson ''Mr. Bubbins'' Mysliwy\nJaime Lane and Duke\nMelina Murray\nMolly Maloney\nKatie Nicolosi\nJean, Addie, and Amelia\nWei Li, Julia Kan, Thomas Kan\nSoon Kang Chung, Hwa Soon Seo\nand Hae Kyoung Chung"""
+
+movsub_credits_12,"""Hadley and Angel\nRon Cote and Dolly Cote\nArt Wyman and Joyce Wyman\nMark Somol and Walter Somol\nRay Nadeau and Martha Nadeau\nChristine Carbone and Lisa Dixey\nJennifer Fielding and Ben Fielding\nDouglas and Kimberly McClure\nDonald and Karen McClure\nMargaret, Chris, Gwen, and Rachel\nfor their patience and support\nand Owen for his outstanding playtesting"""
+
+movsub_credits_13,"""Atty. Brian ''Boris'' Lamkin\nCharles ''Grover'' Holtzclaw\nJeff ''Bootch'' Buccellato\nHenning, Steve, Matt\nJim, Herb, Lee, Russ\nAtty. Jon Lourie\nMemere Marshall\nArthur Conner\nSteve Beinner\nJason Dorfman\nRod Nakamoto\nYoh Watanabi"""
+
+movsub_credits_14,"""Eric Hayashi\nSteve Crane\nHerb Green\nKay Tirino\nKelly Zmak\nJon Payne\nPing Cao\nAl, son of Al, son of Al\nAlfalfa and Buckwheat\nBomber and Bailey\nVSW\nEric Estrada"""
+
+movsub_credits_15,"""Sierra Entertainment\nProduction:\n\nExecutive Vice President of Worldwide Studios\nMichael Pole\n\nVice President of Production\nBret Berry"""
+
+movsub_credits_16,"""Executive Producer\nKenneth S. Rosman\n\nProducer\nJeff Barnhart\n\nAssociate Producer\nFrancis Choi\nDaniel Badilla"""
+
+movsub_credits_17,"""Marketing:\n\nPresident of NA\nPhil O' Neil\n\nVice President of Marketing\nKoren Buckner\n\nBrand Manager\nPatrick Dillon"""
+
+movsub_credits_18,"""Associate Brand Manager\nGuy Welch\n\nBrand Manager, Europe\nGuillaume Rosier\n\nPR Manager, Europe\nSimon Maflin\n\nSenior Brand Manager, Asia/Pacific\nChloe Rothwell"""
+
+movsub_credits_19,"""Public Relations:\n\nDirector of Public Relations\nAdam Kahn\n\nConsumer Research:\n\nResearch Manager\nLinda Howard\n\nResearch Analyst\nPaige Patten"""
+
+movsub_credits_20,"""Creative Services:\n\nCreative Director\nMichael Bannon\n\nCreative Manager\nBill Watt"""
+
+movsub_credits_21,"""Legal:\n\nTracy Sargent\nJames Shaw\nKevin Crook\nPam Teller"""
+
+movsub_credits_22,"""Quality Assurance:\n\nVice President of Studio Operations\nRich Robinson\n\nQA Senior Manager\nJames Galloway\n\nQA Resources Senior Manager\nMichael Gonzales"""
+
+movsub_credits_23,"""QA Manager\nMichael Caradonna\nIgor Krinitskiy\n\nQA Supervisors\nChris Richardson\nJames Pasque\n\nProject Lead\nBen Hines"""
+
+movsub_credits_24,"""QA Testers\nCore:\n\nAdam Sarasohn\nAustin Kienzle\nBlake Hill\nCasey Coleman\nChris Johnson\nGeorge Torres\nJColin Pistell"""
+
+movsub_credits_25,"""Jeremy Feig\nLoeu Heng\nMark Yao\nMicah Bevitz\nNikolas Davlantis\nPaulwei Wang\nSeth Baker\nTim Daniels"""
+
+movsub_credits_26,"""Additional:\n\nBerry Richardson\nBlake Hill\nCarl Keitz\nCarmen Miles\nChris Redinger\nDavid Dinh\nDon Carroll\nEdward Campos\nEduardo Mayor"""
+
+movsub_credits_27,"""Elisabeth Carr\nHiep Nguyen\nIchamael Johnson\nJared Yeager\nJames Pratt-Young\nJeff Hartmann\nJoey Hinzo\nJosh Singleton\nJonathan Apalit\nJustin Portesi\nKevin Hill"""
+
+movsub_credits_28,"""Kyle Korinek\nLaquintee Shown Bloodworth\nMartin Quinn\nMinh Do\nRon Hsu\nRussell-Roy Espinosa\nSheldon Swickard\nStephanie Candler\nSteven Baker\nTim Harrison"""
+
+movsub_credits_29,"""Media Productions\nat Vivendi Universal Games:\n\nSenior Director Video Services\nJames Carey\n\nAssociate Producer\nMichael Herring"""
+
+movsub_credits_30,"""Campaign/Turning Point Cinematics\n\nCinematic Director\nJames Carey\n\nScreenshot Capture\nTim Daniels\nBlake Hill\nEric Weiss\n\n2D treatment and compositing\nPbdigital - Portland\nMonkeys Unlimited - Montreal"""
+
+movsub_credits_31,"""Music Editing and Mix\nRadius 360 - LosAngeles\n\nResearch\nLee Douglass\nAmy Goldman\n\nAdditional Editorial\nDavid Aughenbaugh\n\nVUG Dublin - Localization\nKerrie Barbour\nBobby Henderson"""
+
+movsub_credits_32,"""Localization Team:\n\nMaurice Larkin\nCorina Zaha\nBill Sweeney\nDavid Fleming\nLawrence Moran\nBrendan O’Mahony\nAnnette Lee\nLaura Casanellas Luri"""
+
+movsub_credits_33,"""Jean deMerey\nFabian Sperl\nCormac O'Halhain\nStefano Di Russo\nNicolas De Turckheim\nBairbre Bent\nBorja Guillan\nDaniele De Maria\nCarlos Losada Baena\nCarol Costello"""
+
+movsub_credits_34,"""Dimitri Renardet\nErc Dolan\nRussell Perrin\nStuart Nolan\nFintan McAlinden\nHitesh Changela\nKam Sin\nStephen McCarty\nPhilippe Gendreau\nFionn O'Brien"""
+
+movsub_credits_35,"""GameSpy Credits\nArt Santos - Account Executive\nBill Dewey - Middleware SDK Engineer\nJoost Schuur - Developer Support Manager\nKay Richey - Client Services Manager\nOrlando Rojas - QA Manager\nTom Hitchcock - Project Manager"""
+
+movsub_credits_36,"""Special Thanks:\n\nAdam Grodin\nAndre Ramirez\nAmy Chen\nBarry Kehoe\nCade Myers\nCharles Yam\nCrystal Jensen\nDiana Wu\nFiona Ebbs\nFred Shean"""
+
+movsub_credits_37,"""Greg Agius\nJames Bonti\nJulie Pitt\nKelly Zmak\nPeter Cesario\nPeter Della Penna\nShari Lindolm\nTharlie Richardson\nTom Gastall\nVivian Chou\nWilliam Colby"""
+
+movsub_credits_38,"""(C) 2005 Sierra Entertainment, Inc.\nAll rights reserved.\nEmpire Earth, Sierra and the Sierra logo\nare registered trademarks or trademarks\nof Sierra Entertainment, Inc. in the U.S.\nand/or other countries.\n\nVivendi Universal Games and the\nVivendi Universal Games logo are\ntrademarks of Vivendi Universal Games, Inc."""
+
+movsub_credits_39,"""Empire Earth II uses the Mad3D (TM)\nGame Engine and MadAI (TM)\nTechnology under license\n(C) 2004-2005 Mad Doc Software, LLC.\nAll rights reserved.\nMad Doc Software, Mad Doc(R),\nthe Mad Doc flask, Mad Doc logo, Mad3D,\nand MadAI are either registered trademarks\nor trademarks of Mad Doc Software, LLC.\nAll rights reserved."""
+
+movsub_credits_40,"""Portions of this software\nare included under license.\n(C) 2005 Numerical Design, Ltd.\nAll rights reserved.\n\nEE2 contains software technology\nlicensed from GameSpy Industries, Inc.\n(C) 1999-2005 GameSpy Industries, Inc.\nGameSpy and the ''Powered by Gamespy'' design\nare trademarks of Gamespy Industries\nAll rights reserved."""
+
+movsub_credits_41,"""EE2 Uses Bink Video.\nCopyright (C) 1997-2005\nby RAD Game Tools, Inc.\n\nEE2 Uses Miles Sound System.\nCopyright (C) 1991-2005\nby RAD Game Tools, Inc."""
+
+movsub_credits_42,"""MPEG Layer-3 playback supplied with the\nMiles Sound System from RAD Game Tools, Inc.\nMPEG Layer-3 audio compression technology\nlicensed by Fraunhofer IIS\nand THOMSON multimedia.\n\nMicrosoft, Windows and DirectX are either\nregistered trademarks or trademarks of\nMicrosoft Corporation in the U.S. and/or\nother countries and are used under license\nfrom Microsoft."""
+
+movsub_credits_43,"""Pentium and the Intel Inside logo are\ntrademarks or registered trademarks of\nIntel Corporation or its subsidiaries in\nthe United States and other countries.\n\nThe NVIDIA logo and ''The Way It's Meant\nto be Played'' logo are registered\ntrademarks or trademarks of NVIDIA\nCorporation in the United States\nand/or other countries."""
+
+movsub_credits_44,"""AMD Athlon is a trademark of Advanced\nMicro Devices, Inc.\n\nThe ratings icon is a registered trademark of\nthe Entertainment Software Association.  All\nother trademarks are property of\ntheir respective owners."""
+
+movsub_credits_45,""" The secret to inner peace is..."""
+
+movsub_localization01,""""""
+
+movsub_localization02,""""""
+
+movsub_localization03,""""""
+
+movsub_localization04,""""""
+
+movsub_localization05,""""""
+
+movsub_localization06,""""""
+
+movsub_localization07,""""""
+
+movsub_localization08,""""""
+
+movsub_localization09,""""""
+
+movsub_localization10,""""""

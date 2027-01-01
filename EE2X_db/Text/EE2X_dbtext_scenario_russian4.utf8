@@ -1,0 +1,127 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_russian3_killed,"""Your leader has been killed!"""
+
+tx_r4_blank,""""""
+
+text_scen_r4_name,"""焦土"""
+text_scen_r4_victory,"""你獲勝了！"""
+text_scen_r4_loss,"""你戰敗了。"""
+text_scen_r4_hints,""">以領土換取時間，在遠離法軍推進路線的地方集結兵力。\n\n> 加強莫斯科周邊領土的防禦，盡可能拖住法軍。\n\n> 法軍對冬季作戰毫無準備。若把反攻延到12月之後，你的部隊會占有優勢。"""
+text_scen_r4_history,"""到了1812年，拿破崙已看清俄國在大陸體系中根本稱不上忠誠的夥伴。俄國港口幾乎公然與英國通商，俄軍也日益身經百戰、裝備精良。1812年6月，拿破崙超過40萬人的「大軍團」渡過涅曼河進入俄國。入侵開始了，俄國被迫以領土換取時間，一面後撤，一面集結兵力。"""
+text_scen_r4_desc,"""焦土。\n\n俄國，1812年。\n\n拿破崙對俄國幾乎不加掩飾地與英國通商大為震怒，組建了一支超過40萬人的龐大軍隊「大軍團」，入侵俄國。亞歷山大對法軍來犯並不意外，但仍無力阻擋其推進。拿破崙的軍隊迅速向莫斯科挺進，而亞歷山大決定在他們到來前實施焦土政策，不給法軍留下任何有用之物。俄國人必須一面消耗敵軍，一面壯大自身實力，準備大舉反攻。"""
+text_scen_r4_date,"""1812"""
+
+
+//cinematic text
+tx_r4_intro1,"""俄羅斯與英國幾不掩飾的貿易往來激怒了拿破崙，他組建超過40萬人的龐大軍隊「大軍團」，入侵俄羅斯。"""
+tx_r4_intro2,"""亞歷山大對法國的進攻並不意外，卻仍無力阻擋其推進。拿破崙大軍迅速朝莫斯科挺進，但亞歷山大決定實行焦土政策，讓法軍找不到任何可用之物。"""
+tx_r4_intro3,"""俄軍必須一面消耗敵軍，一面積蓄力量，準備大舉反攻。"""
+tx_r4_win1,"""法軍被打得落花流水、元氣大傷，冒著俄羅斯的嚴冬踏上返回法國的路途。"""
+tx_r4_win2,"""祖國飽受戰火摧殘，但亞歷山大明白，必須盡可能集結兵力，一路追擊法國皇帝直到巴黎，徹底終結拿破崙的野心。"""
+tx_r4_lose1,"""我們的沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r4_lose2,"""你未能保住生產設施。俄國無力再戰。"""
+
+//==OBJECTIVE TEXT== ; used in ddf
+tx_r4_bleed,"""讓法軍流血"""
+tx_r4_bleed_desc,"""讓拿破崙的軍隊傷亡500人以上，迫使他折返。\n 注意：本場戰役中，你無法建造任何新的軍事生產建築。必須守住開局時擁有的建築，盡可能讓它們不落入敵手，才有望生產出足以對抗拿破崙的兵力。"""
+tx_r4_cut_off,"""切斷補給線"""
+tx_r4_cut_off_desc,"""法軍已明顯削弱，不太可能繼續進攻。他們會設法固守已占的領土，所以我們必須切斷其補給線，把他們徹底逐出俄國。佔領西科夫諾領土，讓他們在俄國全面潰敗！"""
+
+
+//SECONDARY
+tx_r4_defend_moscow,"""保衛莫斯科"""
+tx_r4_defend_moscow_desc,"""只要你控制莫斯科城市中心，就會獲得免費援軍。"""
+tx_r4_earn_flags,"""贏得旗幟"""
+tx_r4_earn_flags_desc,"""贏得步兵、機動與機械旗幟，你的部隊就能獲得更好的裝備來對抗法軍。"""
+tx_r4_cossacks,"""哥薩克騎兵"""
+tx_r4_cossacks_desc,"""哥薩克襲擊隊已成功拖慢拿破崙的援軍與補給車隊。若能癱瘓拿破崙在西科夫諾的指揮所，應該就能讓他們陣線大亂，讓哥薩克得以加入我方作戰。\n\n派間諜破壞西科夫諾的指揮帳篷，以獲得免費的哥薩克單位。"""
+tx_r4_coss_spawn,"""哥薩克抵達"""
+tx_r4_coss_spawn_desc,"""一支哥薩克襲擊中隊穿過拿破崙的陣線，正等候你的命令！"""
+
+
+//LOSE
+tx_r4_defend_alexander,"""亞歷山大陣亡"""
+tx_r4_defend_alexander_desc,"""若沙皇戰死沙場，俄國將陷入大亂。"""
+tx_r4_defend_production,"""失去生產能力"""
+tx_r4_defend_production_desc,"""別失去主要生產中心的控制權：馬洛、西博羅金諾、莫吉廖夫和波洛茨克。任何時候只要這些全部失守，你就會戰敗。"""
+
+
+
+// end obj txt
+////
+
+//START GAME
+
+text_r4_sweden_speaks,"""若要簽任何條約，我們在芬蘭的投資損失必須獲得賠償！"""
+text_r4_french_killed,"""已消滅%DEADFRENCH%個法軍單位"""
+
+//DIALOGUE BOX STUFF
+tx_r4_you_win,"""勝利"""
+tx_r4_you_win_desc,"""法軍被打得落花流水、元氣大傷，冒著俄羅斯的嚴冬踏上返回法國的路途。祖國飽受戰火蹂躪，但亞歷山大明白，他必須盡可能集結兵力，一路追擊法國皇帝直到巴黎，徹底終結拿破崙的野心。"""
+tx_r4_alexander_dead,"""沙皇身亡"""
+tx_r4_alexander_dead_desc,"""我們的沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r4_lost_production,"""生產中心失守"""
+tx_r4_lost_production_desc,"""你未能保住生產設施。俄國無力再戰。"""
+tx_r4_troops,"""徵召兵"""
+tx_r4_troops_desc,"""徵召兵已抵達莫斯科！"""
+tx_r4_got_flags,"""裝備提升！"""
+tx_r4_got_flags_desc,"""你贏得了步兵、機動與機械旗幟，工業效率讓更好的裝備送到士兵手中。部隊現在會打得更勇猛，對敵人造成更大傷害！"""
+tx_r4_winter,"""俄羅斯寒冬"""
+tx_r4_winter_desc,"""俄羅斯的嚴冬重創了拿破崙的軍隊。他的部隊缺乏補給與援軍，又不習慣這般嚴寒，戰鬥力大打折扣。"""
+
+
+//DISPLAY NAMES
+
+//Units
+tx_r4_Alexander,"""亞歷山大"""
+
+//Territories
+tx_r4_territoryWestKovno,"""西科夫諾"""
+tx_r4_territoryEastKovno,"""東科夫諾"""
+tx_r4_territoryPolotsk,"""波洛茨克"""
+tx_r4_territoryBorisov,"""鮑里索夫"""
+tx_r4_territoryMogilev,"""莫吉廖夫"""
+tx_r4_territoryKrasnoi,"""克拉斯諾伊"""
+tx_r4_territorySmolensk,"""斯摩棱斯克"""
+tx_r4_territoryValutino,"""瓦盧季諾"""
+tx_r4_territoryGorki,"""戈爾基"""
+tx_r4_territoryEastBorodino,"""東博羅金諾"""
+tx_r4_territoryWestBorodino,"""西博羅金諾"""
+tx_r4_territoryMoscow,"""莫斯科"""
+tx_r4_territoryMalo,"""馬洛"""
+
+//Cities
+tx_r4_cityWestKovno,"""西科夫諾"""
+tx_r4_cityEastKovno,"""東科夫諾"""
+tx_r4_cityPolotsk,"""波洛茨克"""
+tx_r4_cityBorisov,"""鮑里索夫"""
+tx_r4_cityMogilev,"""莫吉廖夫"""
+tx_r4_cityKrasnoi,"""克拉斯諾伊"""
+tx_r4_citySmolensk,"""斯摩棱斯克"""
+tx_r4_cityValutino,"""瓦盧季諾"""
+tx_r4_cityGorki,"""戈爾基"""
+tx_r4_cityEastBorodino,"""東博羅金諾"""
+tx_r4_cityWestBorodino,"""西博羅金諾"""
+tx_r4_cityMoscow,"""莫斯科"""
+tx_r4_cityMalo,"""馬洛"""
+
+//Player names
+tx_r4_playerNapoleon,"""拿破崙"""
+tx_r4_playerAlexander,"""亞歷山大"""
+
+
+//Civ Names
+tx_r4_civRussian,"""俄羅斯"""
+tx_r4_civFrench,"""法國"""
+
+//RussianWinter
+tx_r4_RussianWinter,"""俄羅斯寒冬"""
+tx_r4_RussianWinter_desc,"""嚴酷的俄羅斯寒冬讓不習慣的軍隊寸步難行。法軍將有一小段時間凍得動彈不得。"""
+tt_power_RussianWinter,"""俄羅斯寒冬"""
+vtt_power_RussianWinter,"""嚴酷的俄羅斯寒冬讓不習慣的軍隊寸步難行。法軍將有一小段時間凍得動彈不得。"""
+
+
+
+
+

@@ -1,0 +1,316 @@
+﻿// NAME,TEXT
+tx_fe_messages_donotuse,""""""
+
+// mommy where does the patch come from?
+tx_fe_ee2patchSource_url,"""www.sierra.com"""
+
+// save/load messages
+tx_fe_loadscen_multmatch_title,"""警告"""
+tx_fe_loadscen_multmatch_msg,"""有多個劇本使用劇本地圖\"%MAP%\"。將載入\"%SCENARIO%\"。"""
+tx_fe_saveload_readonly_title,"""錯誤"""
+tx_fe_saveload_readonly_msg,"""檔案\"%s\"已存在且為唯讀。請變更檔案權限或指定其他檔案。"""
+tx_fe_saveload_unkerr_title,"""錯誤"""
+tx_fe_saveload_unkerr_msg,"""無法寫入檔案\"%s\"。請改用其他檔名，或檢查磁碟空間是否已滿。"""
+tx_fe_saveload_overwrite_title,"""檔案已存在！"""
+tx_fe_saveload_overwrite_msg,"""檔案\"%s\"已存在。要覆寫嗎？"""
+tx_fe_saveload_notfound_title,"""錯誤"""
+tx_fe_saveload_notfound_msg,"""找不到檔案\"%s\"。請指定其他檔案。"""
+tx_fe_saveload_obsolete_item,"""%FILENAME%（不支援的版本：%VERSION%）"""
+tx_fe_saveload_obsolete_nover,"""%FILENAME%（不支援的版本）"""
+tx_fe_saveload_obsolete_title,"""錯誤"""
+tx_fe_saveload_obsolete_msg,"""檔案\"%FILENAME%\"的版本為%VERSION%，不受支援。"""
+tx_fe_saveload_version_item,"""%FILENAME%（版本：%VERSION%）"""
+tx_fe_saveload_excluded_title,"""錯誤"""
+tx_fe_save_disabled_msg,"""無法儲存至已停用的檔案\"%s\"。"""
+tx_fe_save_hidden_msg,"""無法儲存至已排除的檔案\"%s\"。"""
+tx_fe_load_disabled_msg,"""無法載入已停用的檔案\"%s\"。"""
+tx_fe_load_hidden_msg,"""無法載入已排除的檔案\"%s\"。"""
+tx_fe_load_badfile_title,"""檔案損毀！"""
+tx_fe_load_badfile_msg,"""無法載入損毀的檔案\"%s\"。"""
+tx_fe_saveload_badname_title, """名稱無效"""
+tx_fe_saveload_badname_msg,"""名稱\"%NAME%\"無效。\n 檔名不可包含下列任何字元：\n\\\\ / : * ? \\'' \\< \\> |"""
+tx_fe_saveload_badname_latin1,"""名稱\"%NAME%\"無效。\n 檔名只能使用 Latin-1 字元集的字元。"""
+tx_fe_saveload_badname_msg2,"""名稱\"%NAME%\"無效。\n 必須輸入檔名。"""
+
+// gamespy login messages
+tx_gs_badnick_title,"""暱稱無效"""
+tx_gs_badnick_msg,"""暱稱\"%NICK%\"無效。\n1.)可用字元：A-Z、a-z、0-9、\"#\$\\\\%&\'()*+,-./:;\\<=\\>?@[]^_`{|}~\n2.)第一個字元不可為下列任一者：+、@、#、:、0-9\n3.)長度必須為3到32個字元。\n4.)不可使用空格。"""
+tx_gs_bademail_title,"""電子郵件無效"""
+tx_gs_bademail_msg,"""電子郵件\"%EMAIL%\"無效\n請提供有效的電子郵件地址。"""
+tx_gs_passmismatch_title,"""密碼不符"""
+tx_gs_passmismatch_msg,"""密碼不相符。請注意密碼有區分大小寫。"""
+tx_gs_patchavailable_title,"""有可用的修正檔！"""
+tx_gs_patchavailable_msg,"""有修正檔可將版本%CurrentVersion%升級至%PatchedVersion%。\n按「是」立即從 <color blue>%PatchURL%</color> 下載。\n按「否」繼續。\n"""
+tx_gs_patchignore_msg,"""不要再提醒我"""
+tx_gs_patchmandatory_title,"""必須安裝修正檔！"""
+tx_gs_patchmandatory_msg,"""必須安裝修正檔，才能將版本%CurrentVersion%升級至%PatchedVersion%。\n安裝後才能使用 GameSpy 進行線上遊戲。\n按「是」立即從 <color blue>%PatchURL%</color> 下載。\n按「否」返回多人遊戲選單。\n"""
+tx_gs_loginwait_title,"""登入中"""
+tx_gs_loginwait_msg,"""正在登入……"""
+tx_gs_loginfail_title,"""登入失敗"""
+tx_gs_loginfail_disconnectmsg,"""因連線失敗而無法登入。請確認網際網路連線正常後再試一次。"""
+tx_gs_loginfail_invaccountmsg,"""登入失敗。請確認電子郵件、暱稱與密碼是否正確。"""
+tx_gs_loginfail_inusemsg,"""登入失敗，因為已有人（可能是你自己）使用電子郵件\"%EMAIL%\"與暱稱\"%NICK%\"登入。"""
+tx_gs_loginfail_presserverrmsg,"""伺服器錯誤，無法取得帳號資料。請再試一次。"""
+tx_gs_loginfail_badtitlemsg,"""登入失敗。你的地球帝國2版本可能過舊。若要進行網際網路多人遊戲，請從%WEBSITE%下載並安裝最新的修正檔。"""
+tx_gs_loginfail_miscmsg,"""登入失敗。原因不明。"""
+tx_gs_cantConnect_title,"""錯誤"""
+tx_gs_cantConnect_msg,"""無法連線到 GameSpy。請確認網際網路連線正常。"""
+tx_gs_disconnected_title,"""錯誤"""
+tx_gs_disconnected_msg,"""與 GameSpy 的連線已中斷。請確認網際網路連線正常，然後重新登入。"""
+
+// gamespy game creation messages
+tx_gs_disallowed_char_title,"""遊戲名稱無效"""
+tx_gs_disallowed_char,"""遊戲名稱 \%GAME\% 無效。\n遊戲名稱不可包含 ` 字元。"""
+
+// gamespy profile creation messages
+tx_gs_createwait_title,"""建立個人檔案"""
+tx_gs_createwait_msg,"""正在建立個人檔案……"""
+tx_gs_createsuccess_title,"""個人檔案已建立"""
+tx_gs_createsuccess_msg,"""已成功為電子郵件\"%EMAIL%\"與暱稱\"%NICK%\"建立個人檔案\"%PROFILE%\"。"""
+tx_gs_createfail_title,"""錯誤"""
+tx_gs_createfail_cantConnect,"""無法連線到 GameSpy。請確認網際網路連線正常後再試一次。"""
+tx_gs_createfail_disconnect,"""與 GameSpy 的連線中斷。請確認網際網路連線正常後再試一次。"""
+tx_gs_createfail_badpassmsg,"""電子郵件\"%EMAIL%\"已有帳號，且輸入的密碼不符。"""
+tx_gs_createfail_nickinusemsg,"""電子郵件帳號\"%EMAIL%\"已有名為\"%PROFILE%\"的個人檔案。"""
+tx_gs_createfail_miscmsg,"""無法建立新的個人檔案。"""
+
+// gamespy lobby messages
+tx_gs_playerjoinroom,"""%NICK%進入了房間。"""
+tx_gs_playerleaveroom,"""%NICK%離開了房間。"""
+tx_gs_privatechat_title,"""與%NICK%聊天："""
+tx_gs_removebuddy_title,"""移除好友%NICK%"""
+tx_gs_removebuddy_msg,"""確定要將%NICK%從好友名單中移除嗎？"""
+tx_gs_badVersion_title,"""警告"""
+tx_gs_badVersion_msg,"""偵測到你的地球帝國2版本過舊。若要進行網際網路多人遊戲，請從%WEBSITE%下載並安裝最新的修正檔。"""
+
+// gamespy lobby 1.2 commands
+tx_gs_whisper_1,"""w"""
+tx_gs_whisper_2,"""whisper"""
+tx_gs_whisper_3,"""t"""
+tx_gs_whisper_4,"""tell"""
+tx_gs_reply_1,"""r"""
+tx_gs_reply_2,"""reply"""
+tx_gs_ignore_1,"""i"""
+tx_gs_ignore_2,"""ignore"""
+tx_gs_help_1,"""?"""
+tx_gs_help_2,"""help"""
+tx_gs_clear_1,"""clr"""
+tx_gs_clear_2,"""clear"""
+tx_gs_away_1,"""away"""
+tx_gs_away_2,"""afk"""
+tx_gs_invite,"""invite"""
+tx_gs_kick,"""kick"""
+tx_gs_team,"""team"""
+
+///////////////////////////////
+// gamespy lobby 1.2 messages
+
+tx_gs_getignorelist_empty,"""<color gs_sysMsg>你沒有忽略任何人。\n</color>"""
+tx_gs_getignorelist_nonempty,"""<color gs_sysMsg>目前忽略中：%NICKS%。\n</color>"""
+tx_gs_help,"""<color gs_sysMsg>聊天指令：\n  /w \\<player\\> \\<msg\\> - 傳送密語給玩家\n  /r \\<msg\\> - 回覆訊息\n  /team \\<msg\\> - 只傳送訊息給隊友\n  /i \\<player\\> - 忽略玩家\n  /clr - 清除聊天紀錄\n  /away - 將狀態設為離開\n  /afk - 同 /away\n多人遊戲主機指令：\n  /invite \\<player\\> 邀請玩家加入遊戲\n  /kick \\<player\\> 將玩家踢出遊戲。\n</color>"""
+tx_gs_help_node,"""<color gs_sysMsg>聊天指令：\n  /w \\<player\\> \\<msg\\> - 傳送密語給玩家\n  /r \\<msg\\> - 回覆訊息\n  /team \\<msg\\> - 只傳送訊息給隊友\n  /i \\<player\\> - 忽略玩家\n  /clr - 清除聊天紀錄\n  /away - 將狀態設為離開\n  /afk - 同 /away。\n</color>"""
+tx_gs_help_lan,"""<color gs_sysMsg>聊天指令：\n  /w \\<player\\> \\<msg\\> - 傳送密語給玩家\n  /r \\<msg\\> - 回覆訊息\n  /team \\<msg\\> - 只傳送訊息給隊友\n  /clr - 清除聊天紀錄\n多人遊戲主機指令：\n  /kick \\<player\\> 將玩家踢出遊戲。\n</color>"""
+tx_gs_help_lan_node,"""<color gs_sysMsg>聊天指令：\n  /w \\<player\\> \\<msg\\> - 傳送密語給玩家\n  /r \\<msg\\> - 回覆訊息\n  /team \\<msg\\> - 只傳送訊息給隊友\n  /clr - 清除聊天紀錄。\n</color>"""
+tx_gs_err_unrecognized,"""<color gs_errMsg>無法辨識指令。輸入 /help 可查看指令清單。\n</color>"""
+tx_gs_err_unavailable,"""<color gs_errMsg>此畫面無法使用該指令。\n</color>"""
+tx_gs_err_hostonly,"""<color gs_errMsg>只有本場遊戲的主機可以使用該指令。\n</color>"""
+tx_gs_reply_failed,"""<color gs_errMsg>沒有人傳密語給你。\n</color>"""
+tx_gs_whisper_not_found,"""<color gs_errMsg>在房間或好友名單中找不到%NAME%。\n</color>"""
+tx_gs_whisper_offline,"""<color gs_errMsg>無法傳送訊息：%NAME%目前離線。\n</color>"""
+tx_gs_invite_not_found,"""<color gs_errMsg>在房間或好友名單中找不到%NAME%。\n</color>"""
+tx_gs_invite_offline,"""<color gs_errMsg>無法傳送邀請：%NAME%目前離線。\n</color>"""
+tx_gs_went_afk,"""<color gs_sysMsg>你目前為暫離狀態\n</color>"""
+tx_gs_returned_from_afk,"""<color gs_sysMsg>你已解除暫離狀態\n</color>"""
+tx_gs_afk_message,"""<color gs_sysMsg>%PLAYER%暫時離開座位\n</color>"""
+tx_gs_afk_playing_message,"""<color gs_sysMsg>%PLAYER%正在一場已開始的遊戲中\n</color>"""
+tx_gs_invite_msg,"""<color gs_inviteMsg>%nick%邀請你加入遊戲%name%。要<link game %group% %publicip% %privateip% %queryport% %name%>接受</link>還是<link game_decline %nick%>拒絕</link>？\n</color>"""
+tx_gs_invite_msg_arcade,"""加入我的遊戲：[%ARCADE_LINK%]"""
+tx_gs_invite_decline,"""<color gs_sysMsg>%PLAYER%拒絕了你的遊戲邀請。\n</color>"""
+tx_gs_invite_playing,"""<color gs_sysMsg>%PLAYER%無法加入本場遊戲——已在另一場遊戲中。\n</color>"""
+//tx_gs_addbuddy_accepted,"""You authorized %NICK% to add you as a friend.\n"""
+//tx_gs_addbuddy_declined,"""You declined to let %NICK% add you as a friend.\n"""
+
+// location strings
+tx_gs_locate_failed_ver,"""<color gs_errMsg>無法找到%NICK%，因為對方使用舊版本。\n</color>"""
+tx_gs_locate_failed_other,"""<color gs_errMsg>無法找到%NICK%。\n</color>"""
+tx_gs_locate_offline,"""<color gs_sysMsg>%NICK%目前離線。\n</color>"""
+tx_gs_locate_online,"""<color gs_sysMsg>%NICK%在線上"""
+tx_gs_locate_grouproomthis,"""，位於這個聊天室"""
+tx_gs_locate_othergame,"""，但沒有在玩%APPNAME%"""
+tx_gs_locate_othergamenamed,"""，但正在玩%APPNAME%"""
+tx_gs_locate_game_defaultName,"""未命名的遊戲"""
+tx_gs_locate_game_inprocess,"""，正在加入遊戲"""
+tx_gs_locate_end,"""。\n</color>"""
+tx_gs_locate_grprm_nolink,"""，位於聊天室"""
+tx_gs_locate_grprmnmd_nolink,"""，位於房間%NAME%"""
+tx_gs_locate_game_nolink,"""，位於遊戲%name%"""
+
+// @NOTE never change or localize any <link > tags.
+tx_gs_locate_grouproom,"""，位於<link group_%NICK% %ID%>聊天室</link>"""
+tx_gs_locate_grouproomnamed,"""，位於房間<link group_%NICK% %ID%>%NAME%</link>"""
+tx_gs_locate_game,"""，位於遊戲<link game %group% %publicip% %privateip% %queryport% %name%>%name%</link>"""
+tx_gs_locate_game_started,"""，位於已開始的遊戲中"""
+
+tx_gs_addbuddy_msg,"""<color gs_addBuddyMsg>%NICK%想將你加入好友名單。要<link buddy_authorize %ID%>接受</link>還是<link buddy_refuse %ID%>拒絕</link>？\n</color>"""
+tx_gs_kick_failed,"""<color gs_errMsg>無法踢出%NICK%：該玩家不在本場遊戲中。\n</color>"""
+tx_gs_kick_failed_host,"""<color gs_errMsg>你不能把自己踢出遊戲。\n</color>"""
+tx_gs_alert_ignore,"""<color gs_sysMsg>你現在忽略%NAME%。\n</color>"""
+tx_gs_alert_unignore,"""<color gs_sysMsg>你已不再忽略%NAME%。\n</color>"""
+tx_gs_player_list_ignored,""" <icon spr_fe_mp_gs_ignored 24x24 tooltip=tt_fe_gs_ignored />"""
+tx_gs_player_list_ingame,""" <icon spr_fe_mp_gs_ingame 24 x 24 tooltip=tt_fe_gs_ingame />"""
+
+// multiplayer command-line launch messages
+tx_gs_arcade_initFail_msg,"""無法重新連線到 GameSpy。"""
+tx_gs_arcade_loginFail_msg,"""無法重新連線到 GameSpy。"""
+tx_gs_arcade_disconnect_msg,"""與 GameSpy 的連線中斷。"""
+tx_gs_arcadeProfIDFail_msg,"""無法取得電子郵件\"%EMAIL%\"與暱稱\"%NICK%\"的 GameSpy 個人檔案。"""
+
+// multiplayer messages
+tx_mp_joining_title,"""加入中"""
+tx_mp_joining_msg,"""正在加入遊戲\"%GAME%\"……"""
+tx_mp_joiningNAT_msg,"""直接連線失敗。正在嘗試 NAT 穿透……"""
+tx_mp_joiningIP_msg,"""正在加入 IP %IP%的遊戲……"""
+tx_mp_cantjoin_title,"""錯誤！"""
+tx_mp_cantjoin_msg,"""無法加入遊戲\"%GAME%\"。可能是防火牆或連線失敗所致，也可能遊戲已開始、已取消，或位置已滿。"""
+tx_mp_cantjoinIP_msg,"""無法加入 IP %IP%的遊戲。IP 位址可能無效，也可能遊戲已開始、已取消，或位置已滿。"""
+tx_mp_cantjoin_slots_msg,"""沒有空位，無法加入遊戲\"%GAME%\"。"""
+tx_mp_cantjoinIP_slots_msg,"""沒有空位，無法加入 IP %IP%的遊戲。"""
+tx_mp_cantjoin_CRC_msg,"""無法加入遊戲\"%GAME%\"。"""
+tx_mp_cantjoinIP_CRC_msg,"""無法加入 IP %IP%的遊戲。"""
+tx_mp_cantjoin_launched_msg,"""遊戲已經開始，無法加入遊戲\"%GAME%\"。"""
+tx_mp_cantjoinIP_launched_msg,"""遊戲已經開始，無法加入 IP %IP%的遊戲。"""
+tx_mp_cantjoin_nameInUse_msg,"""無法加入遊戲\"%GAME%\"，因為玩家名稱\"%PLAYER%\"已有人使用。請選擇其他名稱。"""
+tx_mp_cantjoinIP_nameInUse_msg,"""無法加入 IP %IP%的遊戲，因為玩家名稱\"%PLAYER%\"已有人使用。請選擇其他名稱。"""
+tx_mp_cantjoin_password_msg,"""無法加入遊戲\"%GAME%\"：密碼錯誤。"""
+
+// cd key error messages for the host
+tx_mp_cantjoin_cdkeyH_msg,"""無法建立遊戲。你的 CD 金鑰無效或正在使用中。要重新輸入嗎？"""
+tx_mp_cantjoin_cdkeyH_inv_msg,"""無法建立遊戲。你的 CD 金鑰無效。要重新輸入嗎？"""
+tx_mp_cantjoin_cdkeyH_use_msg,"""無法建立遊戲。你的 CD 金鑰正在使用中。要重新輸入嗎？"""
+tx_mp_cantjoin_cdkeyH_dis_msg,"""無法建立遊戲。你的 CD 金鑰已被停用。請聯絡客服。"""
+
+// generic cant join game error message for client
+tx_mp_cantjoinG_key_msg,"""無法加入遊戲\"%GAME%\"。你的 CD 金鑰無效或正在使用中。要重新輸入嗎？"""
+tx_mp_cantjoinIP_key_msg,"""無法加入 IP \"%IP%\"的遊戲。你的 CD 金鑰無效或正在使用中。要重新輸入嗎？"""
+// invalid cd key error message for client
+tx_mp_cantjoinG_key_inv_msg,"""無法加入遊戲\"%GAME%\"。你的 CD 金鑰無效。要重新輸入嗎？"""
+tx_mp_cantjoinIP_key_inv_msg,"""無法加入 IP \"%IP%\"的遊戲。你的 CD 金鑰無效。要重新輸入嗎？"""
+// disabled cd key error message for client
+tx_mp_cantjoinG_key_dis_msg,"""無法加入遊戲\"%GAME%\"。你的 CD 金鑰已被停用。請聯絡客服。"""
+tx_mp_cantjoinIP_key_dis_msg,"""無法加入 IP \"%IP%\"的遊戲。你的 CD 金鑰已被停用。請聯絡客服。"""
+// cd key already in use error message for client.
+tx_mp_cantjoinG_key_use_msg,"""無法加入遊戲\"%GAME%\"。你的 CD 金鑰正在使用中。要重新輸入嗎？"""
+tx_mp_cantjoinIP_key_use_msg,"""無法加入 IP \"%IP%\"的遊戲。你的 CD 金鑰正在使用中。要重新輸入嗎？"""
+
+// cd key error messages used when booted from game
+tx_mp_booted_cdkey_inv_msg,"""你已被踢出遊戲：你的 CD 金鑰無效。"""
+tx_mp_booted_cdkey_dis_msg,"""你已被踢出遊戲：你的 CD 金鑰已被停用。請聯絡客服。"""
+tx_mp_booted_cdkey_use_msg,"""你已被踢出遊戲：你的 CD 金鑰正在使用中。"""
+tx_mp_booted_cdkey_gen_msg,"""你已被踢出遊戲：你的 CD 金鑰正在使用中或無效。"""
+
+tx_mp_join_ok,"""按兩下即可加入！"""
+tx_mp_incompatible_host,"""主機的安裝內容不相容："""
+tx_mp_bad_version,"""主機版本%HOSTVERSION%與本機版本%LOCALVERSION%不同。"""
+tx_mp_bad_exe,"""執行檔不同。"""
+tx_mp_bad_ai,"""AI 檔案（AIP 和／或指令碼）不同。"""
+tx_mp_bad_config,"""組態檔案不同。"""
+tx_mp_bad_database,"""資料庫檔案不同。"""
+tx_mp_bad_models,"""模型不同。"""
+tx_mp_mismatch_writeable_title,"""檔案不相容"""
+tx_mp_mismatch_writeable_msg,"""你已有名為%FILE%的檔案，但與主機的版本不相容。要覆寫嗎？若不覆寫，就無法進行這場遊戲。"""
+tx_mp_mismatch_readonly_title,"""檔案不相容"""
+tx_mp_mismatch_readonly_msg,"""你已有名為%FILE%的檔案，與主機的版本不相容，且為唯讀。你無法進行這場遊戲。"""
+tx_mp_fileclient_error_title,"""磁碟錯誤"""
+tx_mp_fileclient_error_msg,"""寫入檔案%FILE%時發生錯誤（磁碟可能已滿）。你無法進行這場遊戲。"""
+tx_mp_boot_slotClose_title,"""被主機踢出"""
+tx_mp_boot_slotClose_msg,"""主機關閉了你的位置，你已被踢出！"""
+tx_mp_savNotEnoughPlyrs_title,"""錯誤！"""
+tx_mp_savNotEnoughPlyrs_msg,"""存檔遊戲\"%FILENAME%\"沒有至少2個真人玩家位置。"""
+tx_mp_scenNotEnoughPlyrs_msg,"""劇本\"%FILENAME%\"沒有至少2個真人玩家位置。"""
+
+// mp chat
+tx_mp_chat_format,"""%PLAYER%：%MESSAGE%\n"""
+tx_mp_chat_format_unknown,"""不明：%MESSAGE%\n"""
+tx_mp_chat_format_private,"""<color gs_chatPrivate>%PLAYER%：%MESSAGE%\n</color>"""
+tx_mp_chat_format_unknown_priv,"""<color gs_chatPrivate>不明：%MESSAGE%\n</color>"""
+tx_mp_chat_format_team,"""<color gs_chatTeam>%PLAYER%：%MESSAGE%\n</color>"""
+tx_mp_chat_format_unknown_team,"""<color gs_chatTeam>不明：%MESSAGE%\n</color>"""
+tx_gs_outgoing_whisper,"""<color gs_chatPrivate>%FROM%（給%NICK%）：%MESSAGE%\n</color>"""
+
+// skirmish messages
+tx_fe_map_numexceeded_title, """警告"""
+tx_fe_map_numexceeded_msg,"""%MAP%無法支援所選的玩家人數。地圖類型已改為隨機。"""
+
+// host ready in MP game message
+tx_fe_mp_hostready,"""<color red>主機正在等待開始遊戲。請確認你已將自己標記為準備完成。\n</color>"""
+
+// /w player not found in MP game message
+tx_fe_mp_whisper_not_found,"""<color gs_errMsg>玩家%NAME%不在本場遊戲中。\n</color>"""
+
+// quickstart messages
+tx_fe_qs_cancelled_t,"""部隊選擇已取消"""
+tx_fe_qs_cancelled_msg,"""主機已將起始部隊改為基本配置。"""
+tx_fe_qs_nodeCantChoose_t,"""部隊選擇已取消"""
+tx_fe_qs_nodeCantChoose_msg,"""你已不是合作隊伍中的第一位玩家，因此無法選擇部隊。"""
+tx_fe_qs_hostChng_armySize_t,"""軍隊規模已變更"""
+tx_fe_qs_hostChng_armySize_msg,"""主機已將起始部隊的軍隊規模改為%ARMYSIZE%；你的起始部隊將隨之調整。"""
+tx_fe_qs_hostChng_geo_t,"""地圖地形已變更"""
+tx_fe_qs_hostChng_geo_msg,"""主機已變更地圖地形；你的起始部隊將隨之調整。"""
+tx_fe_qs_hostChng_epoch_t,"""起始時代已變更"""
+tx_fe_qs_hostChng_epoch_msg,"""主機已將你的起始時代改為%EPOCH%；你的起始部隊將隨之調整。"""
+
+// game pace messages
+tx_fe_gamepace_badfile_title,"""錯誤"""
+tx_fe_gamepace_badfile_msg,"""遊戲步調檔案\"%FILE%\"不是有效的遊戲步調檔案。"""
+
+// user messages
+tx_fe_user_delete_title,"""警告"""
+tx_fe_user_delete_msg,"""確定要刪除使用者%USER%嗎？"""
+
+// unsupported dx version installed
+//tx_fe_dx_version_title,"""Empire Earth II : Error"""
+//tx_fe_dx_version_msg,"""Current DirectX version installed is not supported, please update your drivers."""
+tx_fe_dx_d3daccel_dis_title,"""地球帝國2：錯誤"""
+tx_fe_dx_d3daccel_dis_msg,"""無法初始化繪圖引擎。請確認已啟用 Direct3D 加速。"""
+
+// enter cd key panel
+tx_fe_cdkey_invalid,"""錯誤"""
+tx_fe_cdkey_invalid_msg,"""你輸入的 CD 金鑰無效。請完全依照印刷內容輸入。"""
+
+// firewall warning
+tx_fe_firewall_title,"""警告"""
+tx_fe_firewall_msg,"""建立網際網路遊戲前，請執行下列步驟，確保其他玩家能順利加入你的遊戲：\n\n1) 如果你的電腦執行軟體防火牆（例如 Windows 防火牆），請設定為允許地球帝國2作為伺服器，並接收 26000 埠的未經要求 UDP 流量。\n2) 如果你有執行 NAT（網路位址轉譯）的硬體裝置，例如「家用閘道器」、「家用路由器」或「家用防火牆」，你可能需要將它設定為把 26000 埠收到的未經要求 UDP 流量，轉送到你電腦的 26000 埠。"""
+tx_fe_firewall_ignore,"""不要再警告我"""
+
+// ESRB warning
+tx_fe_esrb_title,"""警告"""
+tx_fe_esrb_ignore,"""不要再警告我"""
+
+// slow computer warning
+tx_fe_slowcomputer_title,"""警告"""
+tx_fe_slowcomputer_msg,"""許多因素會影響線上遊戲效能。請確認硬體都安裝了最新的驅動程式。人口上限、玩家人數、地圖大小與畫質等設定也會影響遊戲運作。如果遇到問題，請嘗試調低遊戲設定以提升效能。"""
+tx_fe_slowcomputer_ignore,"""不要再警告我"""
+
+// ask about profanity filter
+tx_fe_profanity_title,"""新功能！"""
+tx_fe_profanity_msg,"""最新修正檔新增了適用於所有多人遊戲聊天的不雅字詞過濾器。你可以在設定畫面的「遊戲」分頁開啟或關閉。要現在啟用嗎？"""
+
+// profanity filter data error
+tx_fe_profanity_invalid,"""無法載入不雅字詞過濾資料，或資料已損毀。"""
+
+// hotkey remapping
+tx_editHK_conf_sameMap,"""按鍵\"%KEY%\"已在同一按鍵配置中綁定到另一個事件（\"%EVENT%\"）。不允許此衝突。要清除另一個按鍵綁定嗎？"""
+tx_editHK_conf_sameMap_noRemap,"""按鍵\"%KEY%\"已在同一按鍵配置中綁定到另一個事件（\"%EVENT%\"）。不允許此衝突，且另一個按鍵綁定無法重新指定。"""
+tx_editHK_conf_otherMap,"""按鍵\"%KEY%\"已在重疊的按鍵配置（\"%KEYMAP%\"）中綁定到另一個事件（\"%EVENT%\"）。允許此衝突，但可能導致非預期的行為。要清除另一個按鍵綁定嗎？"""
+tx_editHK_conf_otherMap_noRemap,"""按鍵\"%KEY%\"已在重疊的按鍵配置（\"%KEYMAP%\"）中綁定到另一個事件（\"%EVENT%\"）。另一個按鍵綁定無法重新指定。允許此衝突，但可能導致非預期的行為。"""
+
+// quit-to-main-screen warning
+tx_quitMainScreen_title,"""警告"""
+tx_quitMainScreen_msg,"""確定要返回主選單嗎？"""
+tx_quitToArcade_msg,"""確定要返回 GameSpy Arcade 嗎？"""
+
+// demo messages
+tx_fe_mpdemo_nomap,"""找不到多人遊戲試玩版地圖\"%MAP%\"。你將無法建立多人遊戲。"""
+
+// Editor warning
+tx_fe_editorwarning,"""Sierra 與 Mad Doc Software 對地球帝國2地圖編輯器不提供任何保固或支援。使用本編輯器可能導致程式出現非預期的行為。"""

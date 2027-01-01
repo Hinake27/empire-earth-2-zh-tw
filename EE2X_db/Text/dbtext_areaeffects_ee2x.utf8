@@ -1,0 +1,88 @@
+﻿// NAME,TEXT
+
+text_rarea_manyatta_name,"""戰士的馬尼亞塔村寨"""
+text_rarea_manyatta_desc,"""此奇觀建成後，每分鐘生產一個輕步兵單位，且每次有20%的機率改為生產所屬文明的獨特單位。"""
+text_rarea_djenne_name,"""傑內市場"""
+text_rarea_djenne_desc,"""傑內市場建成後，「任何」玩家的市場貿易路線成功時，擁有者都能獲得一（1）單位黃金。世界上任何貿易單位每完成一次貿易，市場擁有者的黃金存量就增加1。"""
+
+text_farea_navalpower_name,"""海軍力量"""
+text_farea_navalpower_desc,"""在所選碼頭建造軍艦更快、更便宜。"""
+text_farea_airpower_name,"""空中力量"""
+text_farea_airpower_desc,"""在所選機場或機庫建造空中單位與直升機更快、更便宜。"""
+text_farea_infpower_name,"""步兵力量"""
+text_farea_infpower_desc,"""在所選兵營建造步兵單位更快、更便宜。"""
+text_farea_mobilepower_name,"""機動力量"""
+text_farea_mobilepower_desc,"""在所選馬廄或製造廠建造騎兵與坦克更快、更便宜。"""
+text_farea_machinepower_name,"""機械力量"""
+text_farea_machinepower_desc,"""在所選工坊或工廠建造火砲單位更快、更便宜。"""
+text_farea_cultpower_name,"""文化力量"""
+text_farea_cultpower_desc,"""在所選大學，科技點數累積更快，間諜生產更快、更便宜。"""
+text_farea_relpower_name,"""宗教力量"""
+text_farea_relpower_desc,"""在所選神廟，科技點數累積更快，祭司生產更快、更便宜。"""
+text_farea_finpower_name,"""金融力量"""
+text_farea_finpower_desc,"""在所選市場或碼頭，貿易路線卸貨量增為三倍，貿易單位生產更快、更便宜。"""
+
+// HERO AREA EFFECTS
+text_harea_parmy_name,"""英雄主力軍團加成"""
+text_harea_parmy_desc,"""提升英雄軍隊中單位的生命值與攻擊力。"""
+text_harea_sarmy_name,"""英雄副軍團加成"""
+text_harea_sarmy_desc,"""支援軍隊中與英雄同類別的單位。"""
+
+// Supreme military leader text
+text_carea_sl_mil_name, """至尊戰略家"""
+text_carea_sl_mil_desc, """至尊戰略家駐守要塞時，能給你所有單位小幅傷害加成；上戰場時，則能給附近部隊大幅加成。"""
+text_carea_sl_mil_fervor_name,"""至尊狂熱"""
+vtt_carea_sl_mil_fervor,"""至尊狂熱為至尊領袖周圍的單位提供傷害加成。"""
+
+// Supreme economic leader text
+text_carea_sl_eco_name, """至尊經濟家"""
+text_carea_sl_eco_desc, """至尊經濟家駐守要塞時，能給你所有市民小幅採集加成；在野外時，則能給附近採集者大幅加成。"""
+text_carea_sl_eco_gather_name,"""至尊採集"""
+vtt_carea_sl_eco_gather,"""至尊採集為至尊領袖周圍的市民提供採集加成。"""
+
+// Supreme imperial leader text
+text_carea_sl_imp_name, """至尊帝國家"""
+text_carea_sl_imp_desc, """至尊帝國家駐守要塞時，能給你所有祭司與間諜小幅的射程／視野／充能加成；上戰場時，則能大幅提升附近祭司／間諜的充能速度，並使單位免疫轉化。"""
+text_carea_sl_imp_recharge_name,"""至尊充能"""
+vtt_carea_sl_imp_recharge,"""祭司與間諜充能速度提高。"""
+text_carea_sl_imp_LOSRange_name,"""至尊祭司"""
+text_carea_sl_imp_LOSRange,"""此單位因至尊帝國家而提高視野與轉化距離。"""
+text_carea_sl_imp_loyalty_name,"""至尊忠誠"""
+vtt_carea_sl_imp_loyalty,"""至尊帝國家在場，使此單位免疫轉化。"""
+
+// Native tribes powers text
+text_NTarea_fertility_name,"""豐饒多產"""
+text_NTarea_fertility_desc,"""所有城市提供更高的人口上限"""
+text_NTarea_faith_name,"""信仰"""
+text_NTarea_faith_desc,"""地區力量充能速度大幅提高"""
+text_NTarea_migration_name,"""遷徙"""
+text_NTarea_migration_desc,"""在外國／無主領土建造的懲罰大幅減輕"""
+text_NTarea_herbs_name,"""草藥醫術"""
+text_NTarea_herbs_desc,"""單位駐守時治療速度大幅提高"""
+text_NTarea_traders_name,"""行商"""
+text_NTarea_traders_desc,"""貿易時間大幅縮短"""
+text_NTarea_adobe_name,"""土坯建築"""
+text_NTarea_adobe_desc,"""可免費建造城牆，塔樓升級時間縮短"""
+text_NTarea_determination_name,"""決心"""
+text_NTarea_determination_desc,"""科技研究速度大幅提高"""
+text_NTarea_warriorSpirit_name,"""戰士精神"""
+text_NTarea_warriorSpirit_desc,"""所有步兵單位生產速度大幅提高"""
+text_NTarea_scouts_name,"""斥候"""
+text_NTarea_scouts_desc,"""所有機動單位的視野大幅提升"""
+text_NTarea_community_name,"""社群"""
+text_NTarea_community_desc,"""房屋提供的資源卸貨加成加倍"""
+
+// REGIONAL AREA EFFECTS,
+text_rarea_sotribe_name,"""部落之魂"""
+text_rarea_sotribe_desc,"""你的單位在你控制的領土內獲得士氣與狂熱加成，如同每個領土都擁有上限數量的房屋。"""
+text_rarea_bvoudon_name,"""惡咒巫毒"""
+text_rarea_bvoudon_desc,"""此力量生效期間，你領土內的敵方單位會受到傷害"""
+vtt_rarea_bvoudon_unitinfo,"""此領土中有惡咒巫毒作祟，此單位正在受到傷害。"""
+text_rarea_ttrance_name,"""戰士之心"""
+text_rarea_ttrance_desc,"""啟動此力量時，任何玩家所屬軍隊中的所有單位，都會獲得等同於身處城市治療半徑內的治療。受影響的單位治療期間，生命條會閃爍。"""
+
+// MISCELLANEOUS
+text_marea_foodbonus_name,"""食物卸貨加成"""
+text_marea_foodbonus_desc,"""當你的市民在此建築物卸下食物時，你會額外獲得10%。"""
+tt_marea_resistance,"""抵抗"""
+vtt_marea_resistance,"""此單位對下列玩家的所有單位擁有攻防加成："""

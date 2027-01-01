@@ -1,0 +1,128 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_e1_killed,"""Your leader has been killed."""
+//,
+text_scenario_e1_shot0,"""西元前2183年，埃及——偉大的法老尼斐爾卡拉漫長的一生即將走到盡頭。"""
+text_scenario_e1_shot1,"""90年來，凱麥特王國一直屹立於文明之巔，深受眾神眷顧。在法老漫長的統治期間，科學與文化大有進展。"""
+text_scenario_e1_shot2,"""然而儘管功業彪炳，動亂的種子也已播下。法老心念轉向前往來世的旅程，於是設立地方總督代為治理百姓。"""
+text_scenario_e1_shot3,"""作為最後的虔敬之舉，他要為尼羅河諸神建造兩座宏偉的紀念碑。在雄偉宮殿的高牆之內，尼斐爾卡拉與大建築師們共同籌劃營建。"""
+text_scenario_e1_shot4,"""紀念碑必須彰顯他在位期間的一切功績。\n它們將禮讚天空之神荷魯斯，以及氾濫之神庫努姆。"""
+text_scenario_e1_shot5,"""但要建造這些壯麗工程，必須採集大量石材和黃金，而礦場已被作亂的盜匪佔據。"""
+//
+text_scenario_e1_shot6,"""黑日盜匪蹂躪了你的採礦工地，殺害了那裡的工人。"""
+text_scenario_e1_shot7,"""紀念碑再也無法如期完工。你輸了。"""
+text_scenario_e1_shot8,"""宏偉的紀念碑將禁得起時間考驗，世世代代宣告尼斐爾卡拉確是最偉大的法老。"""
+text_scenario_e1_shot9,"""尼斐爾卡拉法老交付你建造的宏偉紀念碑未能如期完工。"""
+text_scenario_e1_shot10,"""凱麥特王國蒙受奇恥大辱。你輸了。"""
+//,
+text_scenario_e1_open1,"""記得善用陣型取得優勢，並運用肯薩的集結之力治療部隊。\n嚴防埋伏與突襲。"""
+text_scenario_e1_open2,"""嚴防埋伏與突襲。"""
+//,
+text_scenario_e1_dead1,"""肯薩陣亡了！偉大的法老啊，大難臨頭了，我們的英雄已倒下，沒有他的指引，偉大工程無法完成！"""
+//,
+text_scenario_e1_egypt1,"""仁慈的法老會在我們需要時補充新兵，他們將定期抵達。留意他們不時行軍進入我們的城鎮。"""
+text_scenario_e1_egypt2,"""肯薩，王宮衛隊的士兵已抵達。善用他們。"""
+text_scenario_e1_banditsgone,"""黑日盜匪村落已被摧毀。\n為表彰此功，尼斐爾卡拉法老在我們的庫藏中增添了1500黃金與1500食物。"""
+//,
+text_scenario_e1_mine1,"""偉大的法老要完成紀念碑、禮敬眾神，我們就必須從盜匪魔掌中解救採礦營地。"""
+text_scenario_e1_mine2,"""我們已剿滅峽谷中的盜匪，解放了採礦營地。"""
+// text_scenario_e1_mine3,"""Direct the workers to quickly construct the caravan and let us begin transporting the materials to the build site the Pharaoh has selected. We must transport all of the resources and the Obelisk to the site safely to complete this objective. (construction of the 'caravan' will depend on whether or not we can implement a packable unit that will transport the materials needed to give the proper illusion that the player is constructing a huge monument. If it turns out that we cannot get a unit for this purpose, the current implementation will suffice.)"""
+// text_scenario_e1_mine4,"""Bandits continue to threaten the miners.  Take care to protect your people."""
+text_scenario_e1_workersdead,"""他們殺了一些礦工！要他們血債血償！"""
+text_scenario_e1_newworkers,"""為犒賞我們的努力，法老開恩賜下這批工人，協助建造宏偉紀念碑。"""
+//,
+text_scenario_e1_trader1,"""這位努比亞商人願意傳授貿易知識。但要學到他的祕訣，他要求我們進貢一大筆黃金。要付給他這筆錢、冒著趕不上採集期限的風險嗎？還是照原本的步調繼續幹活？"""
+text_scenario_e1_trader2,"""高明的選擇，肯薩。現在我們可以用較充裕的資源，換購短缺的黃金或石材了。"""
+//,
+text_scenario_e1_ambushers,"""小心！盜匪想包抄我們！"""
+//,
+// text_scenario_e1_timer1,"""Stone & Gold - Collect Resources"""
+text_scenario_e1_timer2,"""建造獻給眾神的紀念碑"""
+//,
+text_scenario_e1_heroheal,"""肯薩的生命值岌岌可危！快讓他撤到安全處！"""
+//,
+text_scenario_e1_monument1,"""建造獻給荷魯斯和庫努姆的宏偉紀念碑－\n\n我們已備齊開始建造宏偉紀念碑所需的資源。指揮工人迅速前往指定區域，展開這項偉業。（本階段玩家必須在2個指定地點建造哨站。）"""
+text_scenario_e1_monument2,"""獻給荷魯斯的紀念碑已經動工。"""
+text_scenario_e1_monument3,"""獻給庫努姆的紀念碑已經動工。"""
+text_scenario_e1_monument4,"""獻給荷魯斯的紀念碑已經完工。"""
+text_scenario_e1_monument5,"""獻給庫努姆的紀念碑已經完工。"""
+//,
+//ISIS: CUT
+// text_scenario_e1_statue1,"""We have collected the 1250 Gold and 750 Stone to construct the Statue to Isis. \nTo further honor the gods, our great Pharaoh wishes to build a statue in close proximity to the Monuments of Horus and Khnum. (to fulfill this objective, build an Outpost in the Al Minya territory where the two monuments are to be built)"""
+// text_scenario_e1_statue2,"""We have started the work on the Statue of Isis."""
+// text_scenario_e1_statue3,"""We have completed the Statue of Isis."""
+//,
+text_scenario_e1_name1,"""監工"""
+text_scenario_e1_name2,"""製磚匠"""
+text_scenario_e1_name3,"""杜姆亞特採礦營地"""
+tx_e1_name_mining_center,"""杜姆亞特採礦中心"""
+text_scenario_e1_name4,"""拜哈里耶綠洲"""
+text_scenario_e1_name5,"""王宮衛隊"""
+text_scenario_e1_name6,"""監工官邸"""
+text_scenario_e1_name7,"""努比亞商人"""
+text_scenario_e1_name8,"""埃及"""
+text_scenario_e1_name9,"""黑日盜匪"""
+text_scenario_e1_name10,"""採礦營地"""
+text_scenario_e1_name11,"""努比亞"""
+text_scenario_e1_name12,"""底比斯"""
+text_scenario_e1_name13,"""尼斐爾卡拉法老"""
+text_scenario_e1_name14,"""法老的工人"""
+
+	//@TODO: make this nicer
+
+tx_eg_monument_khnum_name,"""庫努姆紀念碑"""
+tx_eg_monument_khnum_verbose,"""庫努姆紀念碑\n\n尼羅河自庫努姆神流出，為埃及帶來生機。庫努姆又稱「神聖陶匠」，以河中陶土捏塑孩童，並創造了其他所有神祇。"""
+
+tx_eg_monument_horus_name,"""荷魯斯紀念碑"""
+tx_eg_monument_horus_verbose,"""荷魯斯紀念碑\n\n天空之神，一眼為日，一眼為月。"""
+//,
+// text_scenario_e1_verbose4,"""Collect 3000 Gold to pay for the construction of the Great Monument to Horus and Khnum."""
+// text_scenario_e1_verbose5,"""Collect 2000 Stone to construct the Great Monuments to Horus and Khnum."""
+// text_scenario_e1_verbose8,"""Collect an additional 1250 Gold and 750 Stone and use these resources to construct a Statue to Isis.(== @PH@ PLACEHOLDER ART FOR MONUMENT TO GOD ISIS ==to fulfill this objective, build an Outpost in the Al Minya territory where the two monuments are to be built)"""
+text_scenario_e1_verbose11,"""肯薩必須活著見證紀念碑建成。"""
+// text_scenario_e1_verbose12,"""Gather 3000 Gold and 2000 Stone - Failure to gather the necessary resources to build the monuments in time will result in a loss."""
+text_scenario_e1_verbose13,"""若未能如期建成紀念碑，即告落敗。"""
+//,
+tx_e1_heros_are_cool,"""你的單位可以累積經驗。若某單位在戰鬥中殺敵夠多，就可能成為英雄！"""
+
+
+//CAMP
+text_scen_e1_name,"""尼斐爾卡拉與古王國"""
+text_scen_e1_brief,""""""
+text_scen_e1_victory,"""你獲勝了！"""
+text_scen_e1_loss,"""你戰敗了。"""
+text_scen_e1_hints,""" >  善用肯薩的集結之力，它可能扭轉戰局！\n\n >  用斥候探明前方地形。\n\n >  贏得經濟王冠並選擇採石，有助於採集建造紀念碑所需的石材。\n\n > 完成的次要目標越多，下一關可選的援軍就越多。"""
+text_scen_e1_history,"""尼斐爾卡拉的治世陷入停滯。在法老90年的統治期間，各方面大有進展。然而政局不穩，地方總督代為治理百姓，偉大的法老則在華麗的宮殿中籌劃他最輝煌的功業。"""
+text_scen_e1_desc,"""劇本說明：\n\n西元前2183年，埃及。\n\n尼斐爾卡拉法老在位全盛之時，決定建造數座紀念碑以禮敬眾神。他命最忠心的僕人，即王宮衛隊及其將軍肯薩，取得完成此舉所需的材料。\n\n >  解救拜哈里耶綠洲附近的杜姆亞特採礦營地。擊敗任何擋路者。"""
+text_scen_e1_date,"""西元前2183年"""
+text_scen_e1_pobj1,"""解放杜姆亞特採礦營地"""
+text_scenario_e1_verbose1,"""從盜匪威脅中解救杜姆亞特採礦營地\n\n率部穿越杜姆亞特谷地，解救受困於採礦營地的平民。剿滅杜姆亞特的所有盜匪，奪回採礦營地的控制權。"""
+text_scen_e1_pobj2,"""保護礦場"""
+text_scenario_e1_verbose2,"""保護採礦營地：在採集到開始建造法老紀念碑所需的數量之前，別讓盜匪劫掠金礦和採石場。"""
+text_scen_e1_pobj3,"""維持礦場人力"""
+text_scenario_e1_verbose3,"""尼斐爾卡拉法老要求杜姆亞特採礦中心持續運作。\n\n > 保護杜姆亞特採礦中心（要塞）"""
+// text_scen_e1_pobj4,"""Gather 3000 Gold"""
+// text_scen_e1_pobj5,"""Gather 2000 Stone"""
+text_scen_e1_pobj6,"""建造荷魯斯宏偉紀念碑"""
+text_scenario_e1_verbose6,"""尼斐爾卡拉法老需在辭世前禮敬眾神。\n\n > 建造荷魯斯宏偉紀念碑。"""
+text_scen_e1_pobj7,"""建造庫努姆宏偉紀念碑"""
+text_scenario_e1_verbose7,"""尼斐爾卡拉法老需在辭世前禮敬眾神。\n\n > 建造庫努姆宏偉紀念碑。"""
+// text_scen_e1_sobj1,"""Build the Statue of Isis"""
+text_scen_e1_sobj2,"""以黃金換取市場科技"""
+text_scenario_e1_verbose9,"""這位努比亞商人或許願意傳授貿易知識。但要學到他的祕訣，他要求我們付一大筆黃金。\n\n > 向努比亞人進貢700黃金以解鎖市場。"""
+text_scen_e1_sobj3,"""剿滅黑日"""
+text_scenario_e1_verbose10,"""剿滅附近的黑日盜匪，便能確保紀念碑在太平中建成。尼斐爾卡拉法老下令，事成之後將賞賜大筆財物資助我們的大業。\n\n > 摧毀盜匪營地。\n（消滅馬特魯領土中所有黑日建築與部隊。）"""
+text_scen_e1_lobj1,"""肯薩必須存活"""
+// text_scen_e1_lobj2,"""Stone & Gold"""
+text_scen_e1_lobj3,"""必須如期建成紀念碑"""
+
+tx_e1_combined_objective_title,"""建造獻給眾神的紀念碑"""
+tx_e1_combined_objective,"""礦場重歸埃及合法掌控，尼斐爾卡拉法老甚為欣悅。現在趕在尼斐爾卡拉辭世之前，建造獻給眾神的貢物。\n\n > 建造荷魯斯宏偉紀念碑\n > 建造庫努姆宏偉紀念碑"""
+tx_e1_miner_blurb,"""礦工：%COUNT%"""
+
+
+	//FOR ALL EGYPT CAMPAIGNS:
+tx_utn_cmpgnKemsa_sname,"""戰役肯薩領袖"""
+tx_e1_kemsa_display,"""肯薩"""
+tx_e1_kemsa_display_p,"""肯薩"""
+tx_e1_kemsa_vtt,"""肯薩是尼斐爾卡拉法老選定的繼承人。他作戰勇猛，也激勵部隊奮勇殺敵。"""

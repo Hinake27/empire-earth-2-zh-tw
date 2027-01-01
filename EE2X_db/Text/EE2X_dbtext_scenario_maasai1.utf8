@@ -1,0 +1,143 @@
+﻿// Campaign Info, used for all Maasai Scenarios
+text_camp_maasai_name,"""馬賽"""
+text_camp_maasai_desc,"""馬賽人是驕傲而剽悍的民族，主要居住在肯亞西部。他們是半游牧的牧民，實行自治，在難以想像的壓力下存續至今。然而最大的挑戰還在前頭。牛隻賴以為生的牧地正不斷流失，不是被拿去大規模商業種植小麥或作其他耕作，就是劃為野生動物保育區。邊界和土地限制日益嚴格，他們在國內自由遷徙的能力正迅速喪失。現代學校和都市發展影響著年輕一代，在部落內部造成衝突。更嚴格的治安管制削弱了戰士在部落爭鬥和劫掠牛隻中的角色，也奪走了長老的權力。他們能否繼續保有自己的認同，仍有待觀察。"""
+text_maasai_blank,""""""
+text_scen_massai_victory,"""你勝利了"""
+text_scen_massai_loss,"""你輸了"""
+tx_maasai_Truck,"""貝林礦卡車"""
+vtt_maasai_Truck,"""滿載貝林礦的卡車，可在特殊市場出口。"""
+
+// city, territory and player names and civs for all maasai
+// Player name/civs
+txt_maasai_name,"""馬賽"""
+txt_maasai_burkeneji,"""布爾克內吉"""
+txt_maasai_kwafi,"""克瓦菲"""
+txt_maasai_sambura,"""桑布魯"""
+txt_maasai_kalenjin,"""卡倫金"""
+txt_maasai_omega,"""環球公司"""
+txt_maasai_alpha,"""萊斯科技"""
+txt_maasai_beta,"""貝塔公司"""
+txt_maasai_delta,"""三角洲公司"""
+
+// Cities
+txt_maasai_magadi,"""馬加迪"""
+txt_maasai_nairobi,"""奈洛比"""
+txt_maasai_mombasa,"""蒙巴薩"""
+txt_maasai_kisumu,"""基蘇木"""
+txt_maasai_eldoret,"""埃爾多雷特"""
+txt_maasai_kisii,"""基西"""
+txt_maasai_kitale,"""基塔萊"""
+txt_maasai_maralai,"""馬拉拉爾"""
+txt_maasai_meru,"""梅魯"""
+txt_maasai_machakos,"""馬查科斯"""
+txt_maasai_lamu,"""拉穆"""
+txt_maasai_malindi,"""馬林迪"""
+txt_maasai_garissa,"""加里薩"""
+txt_maasai_wajir,"""瓦吉爾"""
+txt_maasai_marsabit,"""馬薩比特"""
+txt_maasai_lodwar,"""洛德瓦爾"""
+txt_maasai_embu,"""恩布"""
+txt_maasai_nakuru,"""納庫魯"""
+txt_maasai_nanyuki,"""納紐基"""
+txt_maasai_thika,"""錫卡"""
+txt_maasai_nyeri,"""涅里"""
+txt_maasai_voi,"""沃伊"""
+txt_maasai_namanga,"""納曼加"""
+txt_maasai_oloitokitok,"""洛伊托基托克"""
+txt_maasai_narok,"""納羅克"""
+txt_maasai_kericho,"""凱里喬"""
+txt_maasai_kapsabe,"""卡普薩貝特"""
+txt_maasai_tambach,"""坦巴赫"""
+txt_maasai_taveta,"""塔維塔"""
+txt_maasai_kwale,"""夸萊"""
+txt_maasai_njoro,"""恩喬羅"""
+txt_maasai_naivasha,"""奈瓦沙"""
+txt_maasai_londiam,"""隆迪亞尼"""
+txt_maasai_isiolo,"""伊西奧洛"""
+txt_maasai_moyale,"""莫亞萊"""
+txt_maasai_mande,"""曼德"""
+txt_maasai_lokitaung,"""洛基陶恩"""
+txt_maasai_kilili,"""基利利"""
+txt_maasai_garsen,"""加爾森"""
+txt_maasai_kitui,"""基圖伊"""
+txt_maasai_kelem,"""凱萊姆"""
+txt_maasai_bokhol,"""博霍爾平原"""
+txt_maasai_musoma,"""穆索馬"""
+txt_maasai_mwanza,"""姆萬扎"""
+txt_maasai_nyanza,"""尼安薩"""
+
+// Territories
+
+// Names of units
+text_maasai_hero_name,"""巴里迪．哈塔里．尼亞馬""" // Beer Danger Meat in Swahili
+text_maasai_hero_desc,"""巴里迪．哈塔里．尼亞馬能號召周圍部隊集結，本身也是驍勇的戰士。巴里迪必須存活，任務才能成功！""" 
+text_maasai_hero_hurt,"""巴里迪受傷了，快讓他撤到安全處！"""
+text_maasai_chief_name,"""達克塔里．邦德．尼亞馬""" // Doctor Valley Meat in Swahili
+text_maasai_chief_desc,"""達克塔里．邦德．尼亞馬是鼓舞人心的領袖，還擁有轉化敵人、祝福己方部隊的能力。達克塔里必須存活，任務才能成功！"""
+text_maasai_chief_hurt,"""達克塔里受傷了，快讓他撤到安全處！"""
+text_maasai_warlord_name,"""凱肖．姆維齊""" // Tomorrow Thief in Swahili
+text_maasai_lion_name,"""獅子"""
+
+// Scenario Info
+text_scen_m1_name,"""成年禮"""
+text_scen_m1_hints,"""仔細留意巴里迪．哈塔里．尼亞馬和達克塔里．邦德．尼亞馬。他們若陣亡，任務就會失敗。\n\n經常存檔。\n\n > 完成的次要目標越多，下一關可選的援軍就越多。"""
+//tx_fe_prog_EE2X_Maasai1,"""A pack of lions has been slaughtering the village's herd of cattle. Baridi Hatari Nyama, son of the Chief, must lead a small group of young men in a rite of passage. They must eliminate the threat of the lions and discover why they are suddenly causing so much trouble."""
+tx_fe_prog_EE2X_Maasai1,"""一群獅子不斷獵殺村莊的牛群。酋長之子巴里迪．哈塔里．尼亞馬必須帶領一小隊年輕人完成成年禮。他們必須剷除獅子的威脅，並查明牠們為何突然如此作亂。"""
+text_scen_m1_date,"""2037年夏"""
+
+// Objectives
+//text_scen_m1_pobj1,"""Investigate the Lions (Placeholder Tigers used)"""
+text_scen_m1_pobj1,"""調查獅群"""
+//text_scen_m1_pobj1_description,"""Take your units and discover why the lions are very aggressive."""
+text_scen_m1_pobj1_description,"""獅群近來開始攻擊我們的牛群和族人。搜索並查明獅子為何如此兇猛。"""
+text_scen_m1_pobj2,"""保衛馬加迪！"""
+text_scen_m1_pobj2_description,"""布爾克內吉部隊正朝城鎮殺來！保護它！\n\n所有馬賽部隊與建築現在由你控制。"""
+text_scen_m1_pobj3,"""查明布爾克內吉為何進攻"""
+text_scen_m1_pobj3_description,"""我們不知道布爾克內吉為何攻擊我們，但必須查清楚。調查布爾克內吉的所有基地。動武！"""
+
+text_scen_m1_sobj1,"""保衛克瓦菲城市"""
+text_scen_m1_sobj1_description,"""布爾克內吉正在攻擊我們的鄰居兼多年盟友克瓦菲人！協助防守他們的基地！"""
+
+text_scen_m1_pobj4,"""剿滅環球公司保全部隊"""
+text_scen_m1_pobj4_description,"""跟布爾克內吉並肩作戰的是環球公司的保全部隊！看來他們在訓練、補給布爾克內吉來攻打我們。但為什麼？剿滅此地區環球公司的所有軍事單位。奪取部分布爾克內吉領土或許能讓這件事容易些。"""
+
+text_scen_m1_CapFort_short,"""攻佔環球公司要塞"""
+text_scen_m1_CapFort_desc,"""環球公司在這種地方蓋要塞做什麼？他們又為何發動攻擊？\n\n剷除環球公司要塞。（攻佔它或許能揭開公司祕密。）"""
+
+text_scen_m1_KillFort_short,"""剷除環球公司要塞"""
+text_scen_m1_KillFort_desc,"""環球公司在這種地方蓋要塞做什麼？他們又為何發動攻擊？\n\n剷除環球公司要塞。（攻佔它或許能揭開公司祕密。）"""
+
+text_scen_m1_dobj1,"""保護巴里迪．哈塔里．尼亞馬"""
+text_scen_m1_dobj1_description,"""若巴里迪．哈塔里．尼亞馬身亡，你就會落敗。"""
+text_scen_m1_dobj2,"""保護酋長達克塔里．邦德．尼亞馬"""
+text_scen_m1_dobj2_description,"""若達克塔里．邦德．尼亞馬身亡，你就會落敗。"""
+text_scen_m1_dobj3,"""保護你的城市中心"""
+text_scen_m1_dobj3_description,"""若你的城市中心被摧毀，你就會落敗。"""
+
+// Mission text
+text_m1_destroy_burkeneji_base,"""看來是這些布爾克內吉人在煽動獅子攻擊我們的族人！消滅他們！"""
+text_m1_reinforcments,"""援軍已抵達要塞。"""
+text_m1_helicopter,"""環球公司部隊的首領正搭直升機逃走！"""
+//text_m1_build_infantry,"""With the help of Kwafi, you may now build infantry."""
+text_m1_artillery,"""克瓦菲人提供火砲，協助你對抗環球公司。"""
+
+tx_m1_captured_fort,"""你攻下了要塞！"""
+tx_m1_lose_Baridi,"""巴里迪死了！"""
+tx_m1_lose_Baridi_desc,"""巴里迪．哈塔里．尼亞馬一死，馬賽人很快就被征服。"""
+tx_m1_lose_Daktari,"""達克塔里死了！"""
+tx_m1_lose_Daktari_desc,"""失去酋長的英明領導，馬賽人被逐出家園。"""
+
+
+// Narration
+// Intro cinematic will use above tx_fe_prog_EE2X_Maasai1
+// Text for lose cinematic for hero death for all scenarios
+text_maasai_cin_lose_hero,"""巴里迪．哈塔里．尼亞馬一死，馬賽人很快就被征服。""" 
+// Text for lose cinematic for chief death for first 3 scenarios
+text_maasai_cin_lose_chief,"""失去酋長的英明領導，馬賽人被逐出家園。"""
+// Text for lose cinematic (city destroyed) for this scenario
+text_m1_cin_city,"""馬賽村莊被毀，馬賽人被逐出家園。"""
+// Text for win cinematic
+text_m1_cin_win,"""布爾克內吉部落與環球公司近日無端入侵，已被擊退，但他們必定捲土重來……"""
+
+
+

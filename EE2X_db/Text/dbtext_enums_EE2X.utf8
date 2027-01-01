@@ -1,0 +1,33 @@
+﻿// enum text for EE2X
+tx_enum_donotuse_EE2X,"""@BUG"""
+
+// team state enum
+tx_enum_eTeamState_0,"""普通"""
+tx_enum_eTeamState_1,"""固定隊伍"""
+tx_enum_eTeamState_2,"""唯一生還者"""
+tx_enum_eTeamState_3,"""效忠誓約"""
+
+// native tribes amount
+tx_enum_eNativeTribesAmount_0,"""無"""
+tx_enum_eNativeTribesAmount_1,"""少量"""
+tx_enum_eNativeTribesAmount_2,"""大量"""
+
+// native tribes exact amount
+tx_enum_eNativeTribesExactAmt_0,"""?"""
+tx_enum_eNativeTribesExactAmt_1,"""1"""
+tx_enum_eNativeTribesExactAmt_2,"""2"""
+tx_enum_eNativeTribesExactAmt_3,"""3"""
+tx_enum_eNativeTribesExactAmt_4,"""4"""
+tx_enum_eNativeTribesExactAmt_5,"""5"""
+
+// graphic lighting detail,
+tx_enum_eGraphicLightDetail_0,"""低"""
+tx_enum_eGraphicLightDetail_1,"""中等"""
+tx_enum_eGraphicLightDetail_2,"""高"""
+
+// custom quickstart filters
+tx_enum_eCustomQSFilter_0,"""陸地"""
+tx_enum_eCustomQSFilter_1,"""海軍"""
+tx_enum_eCustomQSFilter_2,"""空中"""
+tx_enum_eCustomQSFilter_3,"""全部"""
+

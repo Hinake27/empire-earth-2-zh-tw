@@ -1,0 +1,73 @@
+﻿// NAME,TEXT
+tx_utn_donotuse_EE2X,"""零號項目－請勿使用"""
+
+// RESOURCES
+tx_utn_ResourceEg1_name,"""亡故先祖"""
+tx_utn_ResourceEg1_sname,"""亡故先祖"""
+tx_utn_ResourceMaasai_name,"""貝林礦"""
+tx_utn_ResourceMaasai_sname,"""戰役－貝林礦"""
+tx_utn_HarvesterMaasai_name,"""貝林礦開採機"""
+tx_utn_HarvesterMaasai_sname,"""戰役－貝林礦開採機"""
+
+// HEROES!,
+tx_utn_hero_modify_name,"""英雄%NAME%"""
+
+// UNIQUE UNITS
+tx_utn_UUZulu1_name,"""伊克瓦戰士"""
+tx_utn_UUZulu1_pname,"""伊克瓦戰士"""
+tx_utn_UUZulu1_sname,"""獨特單位－祖魯伊克瓦戰士"""
+tx_utn_UUZulu2_name,"""因揚加戰士"""
+tx_utn_UUZulu2_pname,"""因揚加戰士"""
+tx_utn_UUZulu2_sname,"""獨特單位－祖魯因揚加戰士"""
+tx_utn_UUZulu3_name,"""祖魯軍團之角"""
+tx_utn_UUZulu3_pname,"""祖魯軍團之角"""
+tx_utn_UUZulu3_sname,"""獨特單位－祖魯軍團之角"""
+
+tx_utn_UUMaasai1_name,"""莫拉尼戰士"""
+tx_utn_UUMaasai1_pname,"""莫拉尼戰士"""
+tx_utn_UUMaasai1_sname,"""獨特單位－莫拉尼戰士"""
+tx_utn_UUMaasai2_name,"""萊朋"""
+tx_utn_UUMaasai2_pname,"""萊朋"""
+tx_utn_UUMaasai2_sname,"""獨特單位－萊朋祭司"""
+tx_utn_UUMaasai3_name,"""西里特重型轟炸機"""
+tx_utn_UUMaasai3_pname,"""西里特重型轟炸機"""
+tx_utn_UUMaasai3_sname,"""獨特單位－西里特重型轟炸機"""
+
+tx_utn_UURussian1_name,"""瓦良格戰士"""
+tx_utn_UURussian1_pname,"""瓦良格戰士"""
+tx_utn_UURussian1_sname,"""獨特單位－瓦良格戰士"""
+tx_utn_UURussian2_name,"""獨角獸榴彈砲"""
+tx_utn_UURussian2_pname,"""獨角獸榴彈砲"""
+tx_utn_UURussian2_sname,"""獨特單位－獨角獸榴彈砲"""
+tx_utn_UURussian3_name,"""T-90S砲射飛彈戰車"""
+tx_utn_UURussian3_pname,"""T-90S砲射飛彈戰車"""
+tx_utn_UURussian3_sname,"""獨特單位－T-90S砲射飛彈戰車"""
+
+tx_utn_UUFrench1_name,"""曼格諾投石機"""
+tx_utn_UUFrench1_pname,"""曼格諾投石機"""
+tx_utn_UUFrench1_sname,"""獨特單位－曼格諾投石機"""
+tx_utn_UUFrench2_name,"""胸甲騎兵"""
+tx_utn_UUFrench2_pname,"""胸甲騎兵"""
+tx_utn_UUFrench2_sname,"""獨特單位－胸甲騎兵"""
+tx_utn_UUFrench3_name,"""飆風匿蹤戰鬥機"""
+tx_utn_UUFrench3_pname,"""飆風匿蹤戰鬥機"""
+tx_utn_UUFrench3_sname,"""獨特單位－飆風匿蹤戰鬥機"""
+
+// WONDERS
+tx_utn_WonderAf1_name,"""戰士的馬尼亞塔村寨"""
+tx_utn_WonderAf6_name,"""傑內市場"""
+tx_utn_WonderAf11_name,"""桑科雷學院"""
+
+// LION
+tx_utn_lion_name,"""獅子"""
+tx_utn_DeadLion_name,"""獅子（死亡）"""
+
+// PHAROAH'S TOMB
+tx_utn_PharoahsTomb_name,"""法老陵墓"""
+
+tx_utn_RussianCampaignBuilding,"""%NAME%"""
+
+// @TEST
+tx_utn_test1_modify_name,"""乳牛%NAME%"""
+tx_utn_test2_modify_name,"""大象%NAME%"""
+

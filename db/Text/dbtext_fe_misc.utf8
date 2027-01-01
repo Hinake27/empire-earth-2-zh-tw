@@ -1,0 +1,187 @@
+﻿// NAME,TEXT
+tx_fe_misc_donotuse,""""""
+
+tx_fe_mp_gamename_custom,"""%s 的遊戲"""
+tx_fe_mp_gamename_default,"""多人遊戲"""
+tx_fe_mp_hostname,"""%s（主機）"""
+tx_fe_mp_teamname,"""%s 的隊伍"""
+
+// default player names
+tx_fe_playername_1,"""玩家1"""
+tx_fe_playername_2,"""玩家2"""
+tx_fe_playername_3,"""玩家3"""
+tx_fe_playername_4,"""玩家4"""
+tx_fe_playername_5,"""玩家5"""
+tx_fe_playername_6,"""玩家6"""
+tx_fe_playername_7,"""玩家7"""
+tx_fe_playername_8,"""玩家8"""
+tx_fe_playername_9,"""玩家9"""
+tx_fe_playername_10,"""玩家10"""
+
+// default computer player names
+tx_fe_mp_playername_computer,"""電腦玩家%d"""
+tx_fe_playername_computer_1,"""電腦玩家1"""
+tx_fe_playername_computer_2,"""電腦玩家2"""
+tx_fe_playername_computer_3,"""電腦玩家3"""
+tx_fe_playername_computer_4,"""電腦玩家4"""
+tx_fe_playername_computer_5,"""電腦玩家5"""
+tx_fe_playername_computer_6,"""電腦玩家6"""
+tx_fe_playername_computer_7,"""電腦玩家7"""
+tx_fe_playername_computer_8,"""電腦玩家8"""
+tx_fe_playername_computer_9,"""電腦玩家9"""
+tx_fe_playername_computer_10,"""電腦玩家10"""
+
+// map sizes
+tx_mapsize_forEnum,"""%SIZE%"""
+//tx_mapsize_forEnum,"""%SIZE% (%WIDTH%x%HEIGHT%)"""
+tx_mapsize_tiny,"""極小"""
+tx_mapsize_small,"""小型"""
+tx_mapsize_medium,"""中等"""
+tx_mapsize_large,"""大型"""
+tx_mapsize_huge,"""巨大"""
+tx_mapsize_gigantic,"""超巨大"""
+
+
+// GAME INFO CHANGE MESSAGES
+
+// vcond
+tx_fe_chng_vc,"""<color red>遊戲類型已改為%VALUE%</color>\n"""
+tx_fe_chng_vc_soleSurv_on,"""<color red>已啟用唯一倖存者</color>\n"""
+tx_fe_chng_vc_soleSurv_off,"""<color red>已停用唯一倖存者</color>\n"""
+tx_fe_chng_vc_CrownsTime,"""<color red>王冠時間已改為%VALUE%分鐘</color>\n"""
+tx_fe_chng_vc_Capitols,"""<color red>首都時間已改為%VALUE%分鐘</color>\n"""
+tx_fe_chng_vc_AlliedCapitols,"""<color red>盟友首都時間已改為%VALUE%分鐘</color>\n"""
+tx_fe_chng_vc_KingOfTheHill,"""<color red>山丘之王時間已改為%VALUE%分鐘</color>\n"""
+tx_fe_chng_vc_CrownsNumber,"""<color red>所需王冠數量已改為%VALUE%</color>\n"""
+tx_fe_chng_vc_HotSpots,"""<color red>熱點數量已改為%VALUE%</color>\n"""
+tx_fe_chng_vc_TerritoryControl,"""<color red>所需領土已改為%VALUE%\\\\%</color>\n"""
+
+// player settings
+tx_fe_chng_player_type,"""<color red>%PLAYER%的類型已改為%VALUE%</color>\n"""
+tx_fe_chng_player_difficulty,"""<color red>%PLAYER%的難度已改為%VALUE%</color>\n"""
+tx_fe_chng_player_team,"""<color red>%PLAYER%的隊伍已改為%VALUE%</color>\n"""
+tx_fe_chng_player_civ,"""<color red>%PLAYER%的文明已改為%VALUE%</color>\n"""
+tx_fe_chng_player_civ_qs,"""<color red>變更文明可能會改變起始部隊</color>\n"""
+tx_fe_chng_player_color,"""<color red>%PLAYER%的顏色已改為%VALUE%</color>\n"""
+tx_fe_chng_player_epoch,"""<color red>%PLAYER%的起始時代已改為%VALUE%</color>\n"""
+tx_fe_chng_player_epoch_qs,"""<color red>變更時代可能會改變起始部隊</color>\n"""
+tx_fe_chng_player_handicap,"""<color red>%PLAYER%的強弱調整已改為%VALUE%</color>\n"""
+
+// game settings
+tx_fe_chng_game_speed,"""<color red>遊戲速度已改為%VALUE%</color>\n"""
+tx_fe_chng_game_lockSpeed,"""<color red>遊戲速度已鎖定</color>\n"""
+tx_fe_chng_game_unlockSpeed,"""<color red>遊戲速度已解除鎖定</color>\n"""
+tx_fe_chng_game_enCheats,"""<color red>已啟用密技</color>\n"""
+tx_fe_chng_game_disCheats,"""<color red>已停用密技</color>\n"""
+tx_fe_chng_game_enCeaseFire,"""<color red>已啟用開局停戰</color>\n"""
+tx_fe_chng_game_disCeaseFire,"""<color red>已停用開局停戰</color>\n"""
+tx_fe_chng_game_ceaseFireTime,"""<color red>開局停戰時間設為%VALUE%</color>\n"""
+tx_fe_chng_game_maxPop,"""<color red>最大人口已改為%VALUE%</color>\n"""
+tx_fe_chng_game_popRedist_on,"""<color red>已啟用人口重新分配</color>\n"""
+tx_fe_chng_game_popRedist_off,"""<color red>已停用人口重新分配</color>\n"""
+tx_fe_chng_game_cityPopCap,"""<color red>每座城市中心的人口上限已改為%VALUE%</color>\n"""
+tx_fe_chng_game_startEpoch,"""<color red>起始時代已改為%VALUE%</color>\n"""
+tx_fe_chng_game_endEpoch,"""<color red>結束時代已改為%VALUE%</color>\n"""
+tx_fe_chng_game_epoch_qs,"""<color red>變更時代可能會改變起始部隊</color>\n"""
+tx_fe_chng_game_res,"""<color red>起始資源已改為%VALUE%</color>\n"""
+tx_fe_chng_game_mapReveal,"""<color red>地圖揭露程度已改為%VALUE%</color>\n"""
+tx_fe_chng_game_destroyPlyr,"""<color red>玩家移除模式已改為%VALUE%</color>\n"""
+tx_fe_chng_game_destroyPlyrDiff,"""<color red>接手已移除玩家的 AI 難度已改為%VALUE%</color>\n"""
+tx_fe_chng_game_unbTreatOn,"""<color red>條約已改為不可撕毀</color>\n"""
+tx_fe_chng_game_unbTreatOff,"""<color red>條約已改為可撕毀</color>\n"""
+tx_fe_chng_game_lockTeamOn,"""<color red>已啟用固定隊伍</color>\n"""
+tx_fe_chng_game_lockTeamOff,"""<color red>已停用固定隊伍</color>\n"""
+tx_fe_chng_game_coopTeamOn,"""<color red>已啟用合作隊伍</color>\n"""
+tx_fe_chng_game_coopTeamOff,"""<color red>已停用合作隊伍</color>\n"""
+tx_fe_chng_game_teamPlaceOn,"""<color red>已啟用隊伍配置</color>\n"""
+tx_fe_chng_game_teamPlaceOff,"""<color red>已停用隊伍配置</color>\n"""
+tx_fe_chng_game_HcapLock,"""<color red>強弱調整設定只能由主機變更</color>\n"""
+tx_fe_chng_game_HcapUnLock,"""<color red>所有人都可以變更強弱調整設定</color>\n"""
+tx_fe_chng_tourn_mode,"""<color red>遊戲步調已改為%VALUE%</color>\n"""
+tx_fe_chng_game_numCits,"""<color red>起始市民數量已改為%VALUE%</color>\n"""
+tx_fe_chng_qstart_enable,"""<color red>起始部隊已改為快速開始</color>\n"""
+tx_fe_chng_qstart_disable,"""<color red>起始部隊已改為基本配置</color>\n"""
+tx_fe_chng_qstart_armySize,"""<color red>快速開始軍隊規模已改為%VALUE%</color>\n"""
+tx_fe_chng_qstart_armySize_2,"""<color red>變更軍隊規模會改變起始部隊</color>\n"""
+
+// tournament mode settings
+tx_fe_chng_game_bldTimeProdMod,"""<color red>可生產單位的建造速度加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_bldTimeConMod,"""<color red>可建造單位的建造速度加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_hitPointMod,"""<color red>生命值加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_resGatherMod,"""<color red>資源採集速率加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_buildCostMod,"""<color red>建造成本加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_epochUpMod,"""<color red>時代升級成本加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_techGatherMod,"""<color red>科技點數採集速率加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_captResistMod,"""<color red>抗佔領加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_convResistMod,"""<color red>抗轉化加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_techRsrchMod,"""<color red>科技研發時間加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_moveSpdMod,"""<color red>移動速度加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_damageMod,"""<color red>傷害加成已改為%VALUE%</color>\n"""
+tx_fe_chng_game_immobileMod,"""<color red>固定防禦加成已改為%VALUE%</color>\n"""
+
+// map settings
+tx_fe_chng_map_size,"""<color red>地圖大小已改為%VALUE%</color>\n"""
+tx_fe_chng_map_climate,"""<color red>地圖氣候已改為%VALUE%</color>\n"""
+tx_fe_chng_map_geography,"""<color red>地圖地形已改為%VALUE%</color>\n"""
+tx_fe_chng_map_geo_qs,"""<color red>變更地圖地形可能會改變起始部隊</color>\n"""
+tx_fe_chng_map_rivers,"""<color red>地圖河流程度已改為%VALUE%</color>\n"""
+tx_fe_chng_map_elevation,"""<color red>地圖高低起伏已改為%VALUE%</color>\n"""
+tx_fe_chng_map_forestation,"""<color red>地圖森林覆蓋已改為%VALUE%</color>\n"""
+tx_fe_chng_map_reslayout,"""<color red>資源分布已改為%VALUE%</color>\n"""
+tx_fe_chng_map_random,"""<color red>地圖類型已改為隨機</color>\n"""
+tx_fe_chng_map_custom,"""<color red>地圖類型已改為自訂</color>\n"""
+tx_fe_chng_map_filename,"""<color red>地圖檔名已改為%VALUE%</color>\n"""
+
+// environment settings
+tx_fe_chng_env_enSeasons,"""<color red>已啟用季節循環</color>\n"""
+tx_fe_chng_env_disSeasons,"""<color red>已停用季節循環</color>\n"""
+tx_fe_chng_env_enWeather,"""<color red>已啟用天氣</color>\n"""
+tx_fe_chng_env_disWeather,"""<color red>已停用天氣</color>\n"""
+tx_fe_chng_env_enWind,"""<color red>已啟用風</color>\n"""
+tx_fe_chng_env_disWind,"""<color red>已停用風</color>\n"""
+tx_fe_chng_env_minPerSeason,"""<color red>每季分鐘數已改為%VALUE%</color>\n"""
+tx_fe_chng_env_startSeason,"""<color red>起始季節已改為%VALUE%</color>\n"""
+tx_fe_chng_env_timeOfDay,"""<color red>時段已改為%VALUE%</color>\n"""
+
+// named audio samples (settings screen)
+tx_audio_v_cit_f_ack_02_me,"""市民"""
+tx_audio_fx_thunder_crack,"""雷聲"""
+tx_audio_fx_mortar_fire,"""迫擊砲"""
+tx_audio_cannon_firing1,"""大砲"""
+tx_audio_Sword_medium,"""刀劍"""
+tx_audio_Laser_firing,"""雷射"""
+tx_audio_fx_exp_01,"""爆炸"""
+
+// Miscellanoues
+tx_trunc_trailer,"""..."""
+
+tx_default_username,"""預設使用者"""
+
+
+// profanity filter masking chars
+tx_profanity_mask_chars,"""!@#$&*"""
+
+// profanity filter word-delimiting chars
+// (for those words which should only be filtered if they are not part
+// of a bigger word - like ASS)
+tx_profanity_word_delims,""" .!?,;:/|[]{}()@¡¿"""
+
+// @TEST these are just for testing
+//tx_profanity_nonascii_test1,"""tést"""
+//tx_profanity_nonascii_test2,"""Tést"""
+//tx_profanity_nonascii_test3,"""ÆÇÈçtéstÆ¶§¥"""
+//tx_profanity_nonascii_test4,"""ÆÇÈçtéstÆ¶§¥tést¥¥"""
+//tx_profanity_nonascii_test5,"""hönk"""
+//tx_profanity_nonascii_test6,"""§§§hönk§§§"""
+//tx_profanity_nonascii_test7,"""§§§ hönk§§§"""
+//tx_profanity_nonascii_test8,"""§§§hönk §§§"""
+//tx_profanity_nonascii_test9,"""§§§ hönk §§§"""
+//tx_profanity_nonascii_test10,"""§§§¿hönk¿§§§"""
+
+
+////////////////////////////////////////////////
+// DEMO URLs
+// @NOTE Percent (%) symbols should be escaped with two backslashes for URLs
+// @EXAMPLE "\\%"
+tx_fe_demo_url_ee2,"""http://store.vugames.com/product.asp?product\\%5Fid=645784"""
+tx_fe_demo_url_sierra,"""http://www.sierra.com"""

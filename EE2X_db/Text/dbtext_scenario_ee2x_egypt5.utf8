@@ -1,0 +1,104 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_e5_killed,"""Your leader has been killed."""
+//,
+text_scenario_e5_shot0,"""埃及，西元前2152年。赫拉克利奧波利斯被圍攻了！"""
+text_scenario_e5_shot1,"""底比斯的統治者帕米烏已厭倦等待法老交出凱麥特的統治權，\n他的軍隊正朝此進發，要以武力奪取王國。"""
+text_scenario_e5_shot2,"""人們趕在帕米烏大軍抵達前湧入城牆之內，\n圍聚在神廟四周，哭喊著祈求眾神拯救。"""
+text_scenario_e5_shot3,"""天選之人肯薩必須集結王國僅存的些許兵力，期望足以擊退帕米烏的第一波攻勢。"""
+text_scenario_e5_shot4,"""因為他明白，底比斯軍隊訓練精良、規模龐大……\n這第一波進攻不過是個開端。"""
+text_scenario_e5_shot5,"""凱麥特素稱黑土之國……而此刻正是它最黑暗的時刻。"""
+//
+text_scenario_e5_open1,"""我們必須守住城牆，否則底比斯人會像蝗蟲一樣蜂擁而入。\n若有城牆段落倒塌，要盡快重建，也別忘了派部隊駐守塔樓，增加火力。"""
+//,
+//,
+text_scenario_e5_timer1,"""保衛城市！"""
+//,
+text_scenario_e5_statue1,"""我們已備齊建造歐西里斯雕像所需的資源。找一處防護周全的地點，動工建造雕像。留意，底比斯人會設法阻止我們贏得歐西里斯的眷顧。"""
+//,
+text_scenario_e5_beachraid1,"""他們從海上攻打蓋勒尤比了！把他們打回去，打回去！"""
+text_scenario_e5_beachraid2,"""我們必須嚴守各路戰線，肯薩。記住，底比斯人和他們的盟友會尋找我們防線上的任何破綻。"""
+text_scenario_e5_docksgone,"""我們已摧毀底比斯的碼頭，肅清了紅海上的敵人。"""
+//,
+//,
+text_scenario_e5_baraka1,"""巴拉卡人傳來消息，表示同情我們的處境。背信的底比斯人掠奪了他們礦場的黃金，用來資助對我們的征戰，巴拉卡人願意與我們聯手討回公道。"""
+text_scenario_e5_baraka2,"""只要我們向巴拉卡人進貢5000黃金與30名重騎兵，他們就讓我們使用其軍事建築。"""
+text_scenario_e5_baraka3,"""我們已取得巴拉卡軍事建築的使用權，現在可以從此地發動攻勢了。"""
+//,
+text_scenario_e5_win1,"""勝利！我們摧毀了底比斯的堡壘和他們貪婪的領袖。歐西里斯賜予了我們眷顧！\n如今凱麥特大地或許能再度繁榮昌盛。"""
+//,
+text_scenario_e5_monument1,"""大金字塔已經動工。"""
+text_scenario_e5_name0,"""肯薩"""
+text_scenario_e5_name1,"""赫拉克利奧波利斯"""
+text_scenario_e5_name2,"""大金字塔"""
+text_scenario_e5_name3,"""底比斯"""
+text_scenario_e5_name4,"""底比斯設防城市"""
+text_scenario_e5_name5,"""底比斯議事廳"""
+text_scenario_e5_name6,"""敵方堡壘"""
+text_scenario_e5_name7,"""歐西里斯大神廟"""
+text_scenario_e5_name8,"""埃及部族聖所"""
+text_scenario_e5_name9,"""傭兵堡壘"""
+text_scenario_e5_name10,"""帕米烏"""
+text_scenario_e5_name11,"""大金字塔"""
+text_scenario_e5_name12,"""伊塞特諾芙蕾特女王"""
+
+tx_e5_name_nubian,"""努比亞人"""
+
+tx_eg_monument_osiris_name,"""歐西里斯雕像"""
+tx_eg_monument_osiris_verbose,"""歐西里斯雕像"""
+
+// text_scenario_e5_commandry1,"""Kemsa, we have a visitor! Queen Isetnofret of the Nubians has arrived with her retainers and seeks an audience with Great Pharaoh. \nShe claims that the Thebans have overrun her settlement and wishes us to aid her by taking revenge on them. \nIn return she will grant us the use of her settlement as a forward Commandry. \nThis is a great oppurtunity to establish a military presence deep into Theban territroy"""
+// text_scenario_e5_commandry2,"""In order to aid the Queen in seeking her revenge, fortify the Nubian settlement with three Outposts, and then have Kemsa visit himself."""
+//,
+text_scenario_e5_verbose6,"""與巴拉卡部族結盟，取得其軍事建築的控制權，以便從底比斯防線後方發動攻擊。要贏得他們的信任，需向他們進貢5000黃金與2000木材。"""
+// text_scenario_e5_verbose6,"""Tribute resources and units to the Baraka tribe to gain control of their military buildings so that we may launch attacks behind the Thebans main defenses. To gain their trust we must tribute them 5000 gold and 30 Heavy Cavalry. (to simulate tribute of the Cavalry, tribute 2000 Wood until the script command to check for tributed units is implemented)"""
+// text_scenario_e5_verbose7,"""Construct 10 War Engines to batter down the thick walls of the Theban City."""
+// text_scenario_e5_verbose8,"""By eliminating any enemy presence on the Red Sea, we will be free to harvest its abundant fish to help feed our starving people."""
+text_scenario_e5_verbose10,"""肯薩必須活下來。若英雄戰死沙場，本劇本即告失敗。"""
+text_scenario_e5_verbose11,"""赫拉克利奧波利斯的城市中心必須屹立不搖。若它陷落，本劇本即告失敗。"""
+
+
+
+//CAMP
+text_scen_e5_name,"""荷魯斯崛起"""
+text_scen_e5_brief,""""""
+text_scen_e5_victory,"""你獲勝了！"""
+text_scen_e5_loss,"""你戰敗了。"""
+text_scen_e5_hints,"""●　專心防守赫拉克利奧波利斯。即使最初幾波攻勢過後，底比斯軍隊與傭兵仍會構成威脅。\n\n●　盡可能封鎖進攻路線，讓赫拉克利奧波利斯更容易防守。\n\n●別相信任何人。底比斯人已證明，真正站在埃及這邊的人寥寥無幾。"""
+text_scen_e5_history,"""在尼斐爾卡拉整個在位期間，州長的權勢不斷壯大。在位末期，尼斐爾卡拉任命了第二位維齊爾協助治理埃及，駐守底比斯，統治下埃及。尼斐爾卡拉在位極久，很可能也招致不滿，並打亂了正常的繼承順序。此外，這段時期對外關係瓦解，使埃及古王國的問題雪上加霜。尼斐爾卡拉死後究竟由誰繼位，至今不明。"""
+text_scen_e5_desc,"""劇本簡介：\n\n埃及，西元前2164年至西元前2152年。歐西里斯顯然已拋棄赫拉克利奧波利斯王國的子民。近30年來，尼羅河只肯施捨一小部分滋養生命的淤泥沃土。周邊各國有如禿鷹般在王國上空盤旋，等著老水牛力竭倒下。如今消息傳來，南方的底比斯王國覬覦這片土地。多年來他們不斷提出條件與懇求，聲稱歐西里斯仍活在他們之中，唯有他們能讓尼羅河漲水漫岸，讓帝王谷重現蓬勃生機。若不向他們納貢，他們就要揮軍攻城，據為己有。看來戰爭已無可避免。英雄肯薩必須再次帶領人民，憑藉武力與機智謀略贏得勝利。"""
+text_scen_e5_date,"""西元前2152年"""
+
+text_scen_e5_pobj1,"""剷除底比斯統治者"""
+text_scenario_e5_verbose1,"""要讓這場對底比斯的戰爭順利收場，必須剷除他們的暴君帕米烏。\n他坐鎮底比斯城內發號施令，突破首都的防禦把他找出來。"""
+
+text_scen_e5_pobj2,"""撐過赫拉克利奧波利斯圍城戰"""
+text_scenario_e5_verbose2,"""斥候回報，底比斯人正準備對赫拉克利奧波利斯發動一波波攻勢！守住赫拉克利奧波利斯，抵擋底比斯人的猛攻。"""
+
+text_scen_e5_pobj3,"""摧毀底比斯人的堡壘"""
+text_scenario_e5_verbose3,"""底比斯人建立了數座前進軍事堡壘，可從那裡對城市發動攻擊。摧毀其中兩座前進基地，就能瓦解他們的士氣。"""
+
+text_scen_e5_pobj4,"""摧毀傭兵堡壘"""
+text_scenario_e5_verbose4,"""為了阻止底比斯人召喚傭兵援助，找出並摧毀赫拉克利奧波利斯與底比斯首都之間的所有傭兵建築物。"""
+
+
+text_scen_e5_pobj5,"""與努比亞人建立基地"""
+text_scenario_e5_verbose5,"""帶肯薩前往努比亞聚落，並建造三座哨站加強防禦，我們就能更快對底比斯城發動攻擊。帶肯薩到聚落，在該領土建造三座哨站，正式向努比亞人伸出援手。"""
+
+// text_scen_e5_pobj6,"""Gain Help from Baraka"""
+text_scenario_e5_commandry1,"""肯薩，有訪客！努比亞的伊塞特諾芙蕾特女王帶著隨從抵達，想晉見偉大的法老。\n她聲稱底比斯人佔領了她的聚落，希望我們替她復仇。\n作為回報，她願讓我們以她的聚落作為前進指揮所。\n這是在底比斯領土腹地建立軍事據點的大好機會。\n\n > 為協助女王復仇，請建造三座哨站鞏固努比亞聚落，再讓肯薩親自前往。"""
+text_scenario_e5_commandry3,"""是陷阱！背信的努比亞人已與底比斯人勾結，意圖引誘肯薩和我們的部隊落入埋伏！"""
+
+// text_scen_e5_sobj1,"""Construct 10 War Engines"""
+// text_scen_e5_sobj2,"""Rule the Waves"""
+
+text_scen_e5_sobj3,"""建造歐西里斯紀念碑"""
+text_scenario_e5_verbose9,"""我們必須重新贏得歐西里斯的眷顧。\n\n > 建造一座宏偉的歐西里斯紀念碑，讓世人都知道誰才是真正受眾神眷顧之人。"""
+
+text_scen_e5_lobj1,"""肯薩必須存活"""
+text_scen_e5_lobj2,"""首都必須倖存"""
+
+
+
+tx_e5_reinforce_title,"""援軍！"""
+tx_e5_reinforce_desc,"""援軍抵達了！"""

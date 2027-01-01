@@ -1,0 +1,41 @@
+﻿// NAME,TEXT
+tx_fe_messages_EE2X_donotuse,"""@BUG"""
+
+// host ready in MP game message
+tx_fe_choose_forces,"""<color red>必須先選擇部隊才能繼續。\n</color>"""
+
+
+////////////////////////////////
+// Custom Civ editor messages
+
+tx_cciv_overwrite_title,"""警告"""
+tx_cciv_overwrite_msg,"""名為\"%CIVNAME%\"的自訂文明已存在。要覆寫嗎？"""
+tx_cciv_builtInName_title,"""錯誤"""
+tx_cciv_builtInName_msg,"""\"%CIVNAME%\"是內建文明的名稱。請選擇其他名稱。"""
+tx_cciv_invalidName_title,"""錯誤"""
+tx_cciv_invalidName_msg,"""\"%CIVNAME%\"不是有效的自訂文明名稱。請選擇其他名稱。"""
+
+tx_cciv_noRegion_title,"""錯誤"""
+tx_cciv_noRegion_msg,"""你尚未為文明選擇地區。必須先選擇地區才能儲存。要隨機選擇地區嗎？"""
+
+tx_cciv_noUniqueUnits_title,"""錯誤"""
+tx_cciv_noUniqueUnits_msg,"""你尚未為文明選齊獨特單位。必須為每個時代區間各選一個獨特單位才能儲存。要隨機選擇獨特單位嗎？"""
+
+tx_cciv_noCivAttr_title,"""警告"""
+tx_cciv_noCivAttr_msg,"""你尚未為文明選齊文明特性。要隨機選擇文明特性嗎？你可以選「否」，保留目前的選擇並繼續儲存。"""
+
+tx_cciv_noTechs_title,"""警告"""
+tx_cciv_noTechs_oneEpoch_msg,"""你尚未為文明在時代%EPOCHLIST%選齊自動研發科技。要隨機選擇自動研發科技嗎？你可以選「否」，保留目前的選擇並繼續儲存。"""
+tx_cciv_noTechs_multEpochs_msg,"""你尚未為文明在時代%EPOCHLIST%選齊自動研發科技。要隨機選擇自動研發科技嗎？你可以選「否」，保留目前的選擇並繼續儲存。"""
+tx_cciv_epochlist_comma,""", """
+
+tx_fe_cciv_readonly_title,"""錯誤"""
+tx_fe_cciv_readonly_msg,"""檔案\"%FILENAME%\"已存在且為唯讀。無法儲存自訂文明\"%CIVNAME%\"。"""
+
+////////////////////////////////
+// Custom Forces editor messages
+
+tx_fe_cforces_notsaved,"""此部隊已有變更。要儲存變更嗎？"""
+
+// For starting a quickstart game
+tx_fe_qs_mustchooseforces,"""<color red>必須先選擇部隊，才能開始快速開始遊戲</color>\n"""

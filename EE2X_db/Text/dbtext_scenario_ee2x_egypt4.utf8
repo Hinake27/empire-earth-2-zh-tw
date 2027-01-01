@@ -1,0 +1,127 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_e4_killed,"""Your leader has been killed."""
+//,
+//FORMERLY IN CAMPSCEN
+text_scen_e4_name,"""歐西里斯之怒"""
+text_scen_e4_brief,""""""
+text_scen_e4_victory,"""你獲勝了！"""
+text_scen_e4_loss,"""你戰敗了。"""
+text_scen_e4_hints,"""●　摧毀敵人擁有的任何先進科技。我們或許能加以研究並仿造。\n\n●　維持城市周圍的防禦。黑日狡詐多端，可能從任何方向進攻。\n\n > 完成的次要目標越多，下一關可選擇的援軍就越多。"""
+text_scen_e4_history,"""埃及古王國的衰落大約始於尼斐爾卡拉在位期間。由國王任命、代表埃及各地區的州長，權勢與影響力日增，開始接掌埃及的實際統治權。尼斐爾卡拉的母親本身就是一位州長之女。"""
+text_scen_e4_desc,"""劇本簡介：\n\n埃及，西元前2164年。\n\n歐西里斯的詛咒仍未解除，尼羅河遲遲不肯帶來足夠的肥沃黑土，讓人民耕作餬口。王國雖被迫向貪婪的鄰邦購糧，穀倉存糧依然嚴重不足。黑日又一次如瘟疫般席捲大地。盜匪部族與底比斯人結盟，孤注一擲，企圖推翻王國。\n\n人民再度呼喚英雄肯薩，抵禦黑日及其兇殘盟友的可怕猛攻。"""
+text_scen_e4_date,"""西元前2164年"""
+
+text_scen_e4_pobj1,"""摧毀黑日基地"""
+text_scenario_e4_verbose1,"""摧毀黑日首都\n\n只要摧毀黑日首都，我們就不再受兇暴的黑日部族威脅。"""
+
+text_scen_e4_pobj2,"""消滅涅墨西斯"""
+text_scenario_e4_verbose2,"""涅墨西斯\n剷除盜匪首領，終結盜匪之患。"""
+
+// text_scen_e4_pobj3,"""Destroy Bandit Fortifications"""
+
+text_scen_e4_pobj4,"""摧毀底比斯哨站"""
+text_scenario_e4_verbose4,"""原來如此！現在我們知道黑日背後的金主是誰了！\n\n我們冷酷無情的鄰居底比斯人一直供應黑日武器與盔甲，足以讓他們重建潰散的軍隊，再次向我們挑戰。\n要切斷黑日這條重要的補給線，就摧毀所有底比斯建築物。"""
+
+text_scen_e4_pobj5,"""控制綠洲"""
+text_scenario_e4_verbose5,"""傳說塞赫姆綠洲具有強大的療癒之力，清涼甘甜的泉水能讓軍隊重振精神。\n\n > 佔領綠洲領土。"""
+
+text_scen_e4_pobj6,"""重建大金字塔"""
+text_scenario_e4_verbose6,""" > 重建大金字塔。\n\n我們必須彌補黑日造成的破壞。建造一座新金字塔取代舊塔，讓我們得以再次榮耀荷魯斯，配得上祂的眷顧。\n"""
+
+text_scen_e4_pobj7,"""建造大型戰爭機械"""
+// text_scen_e4_sobj1,"""Collect 3000 Gold, Stone and Tin"""
+
+text_scen_e4_sobj2,"""摧毀鱷魚"""
+text_scenario_e4_verbose9,"""強大的鱷魚！黑日研發出一具巨大的毀滅機械：鱷魚！它能輕易撕裂我們的防線。我們必須摧毀這具攻城器械。\n\n > 摧毀鱷魚！"""
+text_scenario_e4_verbose8,"""鱷魚已經摧毀，我們的工坊可以依照它的設計打造自己的戰爭機械了。"""
+text_scenario_e4_verbose7,"""為了安撫歐西里斯、平息祂的怒火，建造一具向祂致敬的戰爭機械，派它去碾碎黑日。讓他們被自己的武器嚇得四散奔逃。"""
+
+tx_e4_obj_hard_fort_title,"""攻破強化要塞"""
+tx_e4_obj_hard_fort_verbose,"""黑日建造了我們攻不破的強化要塞！不過，依照鱷魚設計打造的戰爭機械應該能將其摧毀！\n\n > 摧毀黑日的鱷魚\n\n > 依照原始設計為埃及打造一具鱷魚\n\n > 用鱷魚攻破黑日首都比特利斯的強化要塞"""
+tx_e4_obj_hard_fort_done,"""你已攻破強化要塞！"""
+
+text_scen_e4_lobj1,"""肯薩必須存活"""
+text_scenario_e4_verbose10,"""肯薩必須活下來。\n\肯薩必須活著見證黑日被擊敗。"""
+
+text_scen_e4_lobj2,"""保護赫拉克利奧波利斯"""
+text_scenario_e4_verbose11,"""赫拉克利奧波利斯必須屹立不搖。\n\n若主城赫拉克利奧波利斯淪陷，本劇本即告失敗。"""
+
+tx_e4_name_blacksun_capitol,"""黑日首都"""
+tx_e4_name_oasis,"""綠洲"""
+tx_e4_oasis_gained,"""埃及已取得珍貴綠洲的控制權，附近的傷兵將持續恢復生命值。"""
+tx_e4_oasis_lost,"""埃及失去了綠洲的控制權。"""
+
+
+	//totally cut
+// text_scenario_e4_verbose3,"""Destroy the fortified Bandit city"""
+// text_scenario_e4_verbose3,"""Destroy the Bandit Fortifications - \nThere are four sets of fortifications to destroy. Burn them to the ground."""
+
+
+
+	//NORMAL//
+
+text_scenario_e4_shot0,"""埃及，西元前2164年。歐西里斯的怒火依舊指向凱麥特王國，尼羅河拒絕漫過堤岸。"""
+text_scenario_e4_shot1,"""王國被迫向貪婪的鄰邦購糧，看來尼羅河的眾神真的拋棄了法老和他的王國。"""
+text_scenario_e4_shot2,"""盜匪部族如沙漠的烈日一般，再度於東方崛起，高舉黑日旗幟，威脅人民的生命與生計。"""
+text_scenario_e4_shot3,"""阿赫－凱特的孫子涅墨西斯聲稱索貝克神在異象中賜福於他，他糾集了黑日盜匪，正大舉進攻。"""
+text_scenario_e4_shot4,"""有了巴拉卡部族相助，英雄肯薩或許能擊退盜匪及其兇殘盟友的猛攻。"""
+text_scenario_e4_shot5,"""派一支部隊去守衛赫拉克利奧波利斯的城門。"""
+text_scenario_e4_shot10,"""黑日已經覆滅。現在，是時候向凱麥特人民真正的威脅開戰了。底比斯王國必須滅亡！"""
+//
+text_scenario_e4_open1,"""派一支部隊去守衛赫拉克利奧波利斯的城門。"""
+text_scenario_e4_open2,"""黑日已在我們的海岸登陸！趁他們破壞資源生產之前，把他們趕走！"""
+//,
+//,
+text_scenario_e4_bandit1,"""我們必須擊退這些兇殘的匪徒，否則他們會攻陷整座城市！"""
+text_scenario_e4_bandit2,"""黑日正在攻擊赫拉克利奧波利斯的城門！"""
+text_scenario_e4_bandit3,"""黑日企圖摧毀大金字塔！我們必須阻止這種褻瀆行徑！"""
+text_scenario_e4_bandit4,"""黑日正在拆毀神廟！"""
+//,
+text_scenario_e4_cobrahint1,"""那具機械似乎勢不可擋，但只要我們能用步兵包圍它，把它牽制得夠久，或許就能用投石機、弓箭手之類的遠程單位將它摧毀。"""
+text_scenario_e4_cobrahint2,"""它來了！別讓那頭巨獸突破城市防線，城市中心一旦陷落，就全完了！"""
+//,
+text_scenario_e4_citysiege1,"""城牆快要崩塌了！我們必須守住城市防線！"""
+text_scenario_e4_citysiege2,"""赫拉克利奧波利斯城被圍攻了！我們必須守住城市中心！"""
+//,
+text_scenario_e4_heroheal,"""肯薩的生命值岌岌可危！快讓他撤到安全處！"""
+//,
+text_scenario_e4_pyramid1,"""我們已開始重建大金字塔。"""
+text_scenario_e4_pyramid2,"""大金字塔的建造工程已完成一半。"""
+text_scenario_e4_pyramid3,"""大金字塔的建造工程已完成四分之三。"""
+text_scenario_e4_pyramid4,"""大金字塔竣工了！但我們必須提高警覺，以防黑日再次企圖拆毀它。在紀念建物周圍部署守衛加以保護。"""
+//
+text_scenario_e4_name1,"""涅墨西斯"""
+text_scenario_e4_name2,"""赫拉克利奧波利斯"""
+text_scenario_e4_name3,"""黑日首都"""
+text_scenario_e4_name4,"""大金字塔"""
+text_scenario_e4_name5,"""底比斯要塞"""
+text_scenario_e4_name6,"""托特神廟"""
+text_scenario_e4_name7,"""底比斯使節"""
+text_scenario_e4_name8,"""肯薩"""
+text_scenario_e4_name10,"""坦寧：鱷魚"""
+text_scenario_e4_name11,"""埃及"""
+text_scenario_e4_name12,"""黑日盜匪"""
+text_scenario_e4_name13,"""巴拉卡"""
+text_scenario_e4_name14,"""利比亞人"""
+text_scenario_e4_name15,"""底比斯"""
+text_scenario_e4_name16,"""傭兵"""
+
+
+//
+tx_eg_monument_pyramid_name,"""大金字塔"""
+tx_eg_monument_pyramid_verbose,"""大金字塔\n\n尼斐爾卡拉的宏偉陵墓。墓中刻滿金字塔文的經句，是守護死者的咒語。尼斐爾卡拉的大金字塔有數百條經句，遠多於其他任何一處。"""
+
+tx_eg_crocodile_name,"""鱷魚"""
+tx_eg_crocodile_verbose,"""鱷魚\n\n由黑日建築師設計的巨型攻城槌。"""
+tx_eg_crocodile_name_scen,"""戰役－鱷魚，埃及"""
+
+tx_eg_EgyptFortress_name,"""強化要塞"""
+// tx_eg_EgyptFortress_sname,"""Hardened Fortress"""
+tx_eg_EgyptFortress_verbose,"""強化要塞\n\n經過強化、能抵禦一般攻擊的巨型要塞。只有鱷魚能破壞這座堅固的堡壘！"""
+tx_eg_EgyptFortress_scen,"""戰役－強化要塞，埃及"""
+//,
+
+
+tx_e4_spotted,"""發現涅墨西斯"""
+tx_e4_spotted_desc,"""我們找到涅墨西斯了！"""

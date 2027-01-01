@@ -1,0 +1,360 @@
+﻿// NAME,TEXT
+msg_ingame_donotuse,"""零號項目－請勿使用"""
+
+// Building Capture chat messages,
+// 'You have captured a <building type> from <player name>.',
+msg_ingame_capture_self,"""你從%PLAYER%手中佔領了一座%BUILDING%。"""
+// <player name> has captured a <building type> from you.',
+msg_ingame_capture_other,"""%PLAYER%從你手中佔領了一座%BUILDING%。"""
+
+// 'You have captured the hill from <player name>.',
+msg_ingame_capture_KOTH_self,"""你從%PLAYER%手中奪下了山丘。"""
+// player captured hill from the world (first capture)
+msg_ingame_capture_KOTH_w_self,"""你佔領了山丘。"""
+// <player name> has captured the hill from you.',
+msg_ingame_capture_KOTH_other,"""%PLAYER%從你手中奪走了山丘。"""
+// '<player name> has captured the hill.' -- broadcast to all 3rd parties
+msg_ingame_capture_KOTH_others,"""%PLAYER%佔領了山丘。"""
+
+
+//
+// special capture messages for [allied] capitols victory condition
+// these message names follow this format msg_ingame_<capturer>_capitol_<msg-reader>
+// where capturer and msg-reader are [self | ally | enemy]
+// notice that only as subset of combinations are necessary to keep players "adequately" up to date.
+//
+// ---- player captures own capitol from enemy ----
+msg_ingame_self_capitol_self,"""你從%ENEMY%手中收復了首都！"""
+msg_ingame_self_capitol_enemy,"""%PLAYER%從你手中收復了首都！"""
+// ---- player captures ally's capitol from enemy ----
+msg_ingame_ally_capitol_self,"""你從%ENEMY%手中奪下一座首都，並交還給盟友%ALLY%！"""
+msg_ingame_ally_capitol_ally,"""%PLAYER%從%ENEMY%手中收復你的首都，並交還給你！"""
+msg_ingame_ally_capitol_enemy,"""%PLAYER%從你手中奪下一座首都，並交還給盟友%ALLY%！"""
+// ---- player captures enemy's capitol ----
+msg_ingame_enemy_capitol_self,"""你佔領了%ENEMY%的首都！"""
+msg_ingame_enemy_capitol_enemy,"""%PLAYER%佔領了你的首都！你有%MINUTES%分鐘的時間奪回，否則就會落敗！"""
+
+
+// 'We have seized valuable resources from <player name>.';
+msg_ingame_capture_loot_robber, """我們從%PLAYER%手中奪取了珍貴的資源。"""
+// 'One of our buildings has been captured and looted by <player name>.'
+msg_ingame_capture_loot_victim, """我們的一座建築遭%PLAYER%佔領並洗劫。"""
+msg_ingame_capture_tech_robber,"""我們從%PLAYER%手中奪取了科技。"""
+// 'The enemy is capturing one of our buildings, loyalty there has faded to X%'
+msg_ingame_capture_progress, """敵人正在佔領我們的%BUILDING%，忠誠度已降至%LOYALTY%\\\\%"""
+msg_ingame_capture_KOTH_prog, """敵人正從你手中搶奪山丘，忠誠度已降至%LOYALTY%\\\\%"""
+
+// you are under attack messages,
+msg_ingame_under_attack,"""你遭到攻擊！"""
+
+// you have been defeated message
+msg_ingame_you_defeated,"""你被擊敗了！"""
+
+// player has been defeated message
+msg_ingame_player_defeated,"""%PLAYER%已被擊敗！"""
+
+// autosave
+msg_ig_autosave_notify,"""正在自動儲存。"""
+msg_ig_mpsave_saving_msg,"""正在將遊戲儲存到%FILE%。"""
+//msg_ig_mpsave_title,"""Save Game"""
+//msg_ig_mpsave_overwrite_msg,"""Host is saving the game.  Would you also like to save the game?  If you do, it will overwrite a save file already present in your multiplayer save folder."""
+//msg_ig_mpsave_overwrite_msg,"""%PLAYER% has saved the game to %FILE%.  Would you also like to save the game?  This will overwrite a save file already present in your multi-player save folder."""
+//msg_ig_mpsave_nooverwrite_msg,"""Host is saving the game.  Would you also like to save the game?"""
+//msg_ig_mpsave_nooverwrite_msg,"""%PLAYER% has saved the game to %FILE%.  Would you also like to save the game?"""
+
+// sole-survivor messages
+
+// message for when there are only two un-allied players left in the game
+msg_ingame_sole_survivor_na,"""遊戲中只剩下你和%PLAYER%了。擊潰%PLAYER%，就能成為勝利者！"""
+
+// for maximal localization factor, we enumerate every number of allies that can be left in the game... ugh.
+// message for when there's 1 other allied player left in the game
+msg_ingame_sole_survivor1,"""遊戲中只剩下你和%P1%了。你們的同盟將在%N%秒後終止。擊潰%P1%，就能成為勝利者！"""
+// message for when there's 2 other allied player left in the game
+msg_ingame_sole_survivor2,"""遊戲中只剩下你、%P1%和%P2%了。你們的同盟將在%N%秒後終止。擊潰%P1%和%P2%，就能成為勝利者！"""
+msg_ingame_sole_survivor3,"""遊戲中只剩下你、%P1%、%P2%和%P3%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%和%P3%，就能成為勝利者！"""
+msg_ingame_sole_survivor4,"""遊戲中只剩下你、%P1%、%P2%、%P3%和%P4%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%和%P4%，就能成為勝利者！"""
+msg_ingame_sole_survivor5,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%和%P5%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%和%P5%，就能成為勝利者！"""
+msg_ingame_sole_survivor6,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%和%P6%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%和%P6%，就能成為勝利者！"""
+msg_ingame_sole_survivor7,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%和%P7%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%和%P7%，就能成為勝利者！"""
+msg_ingame_sole_survivor8,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%和%P8%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%和%P8%，就能成為勝利者！"""
+msg_ingame_sole_survivor9,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%和%P9%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%和%P9%，就能成為勝利者！"""
+msg_ingame_sole_survivor10,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%和%P10%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%和%P10%，就能成為勝利者！"""
+msg_ingame_sole_survivor11,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%和%P11%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%和%P11%，就能成為勝利者！"""
+msg_ingame_sole_survivor12,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%和%P12%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%和%P12%，就能成為勝利者！"""
+msg_ingame_sole_survivor13,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%和%P13%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%和%P13%，就能成為勝利者！"""
+msg_ingame_sole_survivor14,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%、%P13%和%P14%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%、%P13%和%P14%，就能成為勝利者！"""
+msg_ingame_sole_survivor15,"""遊戲中只剩下你、%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%、%P13%、%P14%和%P15%了。你們的同盟將在%N%秒後終止。擊潰%P1%、%P2%、%P3%、%P4%、%P5%、%P6%、%P7%、%P8%、%P9%、%P10%、%P11%、%P12%、%P13%、%P14%和%P15%，就能成為勝利者！"""
+
+msg_ingame_countdown,"""同盟將在%TIME%秒後解散！"""
+
+// Immigration crown power messages,
+// '<n> immigrants have arrived in <city>.'
+msg_ingame_immigration,"""%NUMBER%名移民抵達了%CITY%。"""
+
+// AI surrender messages,
+// <computer name> wants to surrender to you.  Do you accept?,
+tx_ai_surrender_msg,"""想向你投降。你接受嗎？"""
+
+// tech-tree messages,
+msg_ig_techtree_rescomplete,"""%RESEARCH%研究完成"""
+msg_ig_techtree_impcomplete,"""%UPGRADENAME%%UNITNAME%升級完成"""
+msg_ig_techtree_resbegun,"""%RESEARCH%研究開始"""
+msg_ig_techtree_impbegun,"""開始%UPGRADENAME%%UNITNAME%升級"""
+msg_ig_tt_rescantstart_nohost,"""沒有%UNIT%，無法開始研究%RESEARCH%"""
+msg_ig_tt_rescantstart_notech,"""科技點數不足，無法開始研究%RESEARCH%"""
+msg_ig_tt_rescantstart_epAdv,"""正在晉升至%EPOCHNAME%（時代%EPOCHSYM%），無法開始研究%RESEARCH%"""
+msg_ig_tt_rescantstart_epAdvQ,"""晉升至%EPOCHNAME%（時代%EPOCHSYM%）已排入佇列，無法開始研究%RESEARCH%"""
+msg_ig_tt_impcantstart_nores,"""資源不足，無法升級為%UPGRADENAME%%UNITNAME%"""
+msg_ig_tt_cantstart_nores,"""資源不足（%RESOURCELIST%），無法生產%UNIT%"""
+msg_ig_tt_cantupgr_nores,"""資源不足（%RESOURCELIST%），無法升級為%UNIT%"""
+msg_ig_tt_cantupgr_terrlimit,"""受領土建築數量限制，無法升級為%UNIT%"""
+msg_ig_tt_cantstart_comma,""", """
+msg_ig_tt_cantstart_nomoney,"""資源不足"""
+msg_ig_techtree_rescancelled,"""%RESEARCH%研究已取消"""
+msg_ig_techtree_impcancelled,"""%UPGRADENAME%%UNITNAME%升級已取消"""
+msg_ig_techtree_advBegin,"""開始晉升至%EPOCHNAME%（時代%EPOCHSYM%）"""
+msg_ig_techtree_advCancel,"""已取消晉升至%EPOCHNAME%（時代%EPOCHSYM%）"""
+msg_ig_techtree_advSelf,"""你已進入%EPOCHNAME%（時代%EPOCHSYM%）"""
+msg_ig_techtree_advOther,"""%PLAYER%已進入%EPOCHNAME%（時代%EPOCHSYM%）"""
+msg_ig_techtree_advSelf_final,"""你已進入%EPOCHNAME%（時代%EPOCHSYM%），這是本場遊戲的最後一個時代"""
+msg_ig_techtree_advOther_final,"""%PLAYER%已進入%EPOCHNAME%（時代%EPOCHSYM%），這是本場遊戲的最後一個時代"""
+msg_ig_techtree_canadvance,"""你已符合晉升至%EPOCHNAME%（時代%EPOCHSYM%）的資格"""
+msg_ig_techtree_breakthrough, """你獲得科學突破，發現了%RESEARCH%"""
+
+//Wonder related Messages
+msg_ig_wonder_started,"""%PLAYER%開始建造%WONDER%"""
+msg_ig_wonder_created,"""%PLAYER%建成了%WONDER%"""
+msg_ig_wonder_destroyed,"""%WONDER%已被摧毀！"""
+msg_ig_wonder_captured,"""%PLAYER%取得了%WONDER%的控制權"""
+
+
+// diplomacy messages,
+msg_ig_dip_proposal_to,"""已向%PLAYER%提出結盟"""
+msg_ig_dip_proposal_from,"""%PLAYER%提議結盟！"""
+msg_ig_dip_proposal_locked,"""無法與%PLAYER%結盟－外交狀態已鎖定。"""
+msg_ig_dip_proposal_to_allies,"""你與%PLAYER%已經是盟友"""
+msg_ig_dip_proposal_to_exists,"""必須先處理先前的提議，才能送出這項結盟邀請。"""
+msg_ig_dip_proposal_to_ret,"""已撤回你向%PLAYER%提出的結盟提議。"""
+msg_ig_dip_proposal_from_ret,"""%PLAYER%撤回了結盟邀請。"""
+msg_ig_dip_proposal_expired,"""該結盟提議已過期。"""
+msg_ig_dip_proposal_to_rej,"""%PLAYER%拒絕了你的結盟提議！"""
+msg_ig_dip_proposal_from_rej,"""你回絕了%PLAYER%！"""
+msg_ig_dip_proposal_rej_exp,"""反正該結盟提議也已過期。"""
+msg_ig_dip_proposal_to_acc,"""%PLAYER%接受了你的結盟提議！"""
+msg_ig_dip_proposal_from_acc,"""你與%PLAYER%締結了同盟！"""
+msg_ig_dip_tribute_failed,"""無法交換進貢物資。"""
+msg_ig_dip_proposal_to_counter,"""已向%PLAYER%提出反提議。"""
+msg_ig_dip_prop_from_counter,"""%PLAYER%對你的結盟提議提出了反提議！"""
+msg_ig_dip_state_changed,"""%PLAYER%現在對你的態度為%STATE%！"""
+msg_ig_dip_state_locked,"""你的外交狀態已鎖定－無法這麼做。"""
+msg_ig_dip_tribute_afford,"""你負擔不起這筆進貢！"""
+msg_ig_dip_cf_already,"""你與%PLAYER%已經結盟或停火。"""
+msg_ig_dip_cf_succ_from,"""你已向%PLAYER%提議停火。"""
+msg_ig_dip_cf_succ_to,"""%PLAYER%向你提議停火！"""
+msg_ig_dip_cf_retract_gone,"""向%PLAYER%提出的停火提議早已遭到拒絕。"""
+msg_ig_dip_cf_retract_from,"""你撤回了向%PLAYER%提出的停火提議。"""
+msg_ig_dip_cf_retract_to,"""%PLAYER%撤回了停火提議。"""
+msg_ig_dip_cf_reject_gone,"""%PLAYER%的停火提議早已撤回。"""
+msg_ig_dip_cf_reject_from,"""%PLAYER%拒絕了你的停火請求！"""
+msg_ig_dip_cf_reject_to,"""你拒絕與%PLAYER%停火！"""
+msg_ig_dip_cf_acc_gone,"""%PLAYER%的停火提議早已撤回。"""
+msg_ig_dip_cf_acc_from,"""%PLAYER%接受了你的停火請求！"""
+msg_ig_dip_cf_acc_to,"""你與%PLAYER%達成停火！"""
+msg_ig_dip_borderbad,"""因邊境權限無效，與%PLAYER%的同盟已取消。請將所有受限單位撤出對方領土，或在提議結盟時將邊境權限設為完全開放。"""
+msg_ig_dip_proposal_not_allowed,"""目前的狀態不允許提議結盟。"""
+msg_ig_dip_lost_terr,"""你已失去最後一塊領土，所有同盟就此作廢。"""
+msg_ig_dip_ally_lost_terr,"""%PLAYER%已沒有任何領土，你與其同盟已取消。"""
+msg_ig_dip_trib_hostile,"""你正在向敵對玩家進貢，確定是本意嗎？"""
+
+// These work like so:  there are AMT and RES pairs, where AMT gets substituted with an amount and RES gets substituted
+// with the name of a resource.  so %AMT1% %RES1% will come out to something like "500 Gold".
+msg_ig_dip_tribute_sent1,"""你已成功向%PLAYER%進貢%AMT1% %RES1%。"""
+msg_ig_dip_tribute_rcvd1,"""你收到%PLAYER%進貢的%AMT1% %RES1%。"""
+msg_ig_dip_tribute_sent2,"""你已成功向%PLAYER%進貢%AMT1% %RES1%和%AMT2% %RES2%。"""
+msg_ig_dip_tribute_rcvd2,"""你收到%PLAYER%進貢的%AMT1% %RES1%和%AMT2% %RES2%。"""
+msg_ig_dip_tribute_sent3,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%和%AMT3% %RES3%。"""
+msg_ig_dip_tribute_rcvd3,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%和%AMT3% %RES3%。"""
+msg_ig_dip_tribute_sent4,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%和%AMT4% %RES4%。"""
+msg_ig_dip_tribute_rcvd4,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%和%AMT4% %RES4%。"""
+msg_ig_dip_tribute_sent5,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%和%AMT5% %RES5%。"""
+msg_ig_dip_tribute_rcvd5,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%和%AMT5% %RES5%。"""
+msg_ig_dip_tribute_sent6,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%和%AMT6% %RES6%。"""
+msg_ig_dip_tribute_rcvd6,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%和%AMT6% %RES6%。"""
+msg_ig_dip_tribute_sent7,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%、%AMT6% %RES6%和%AMT7% %RES7%。"""
+msg_ig_dip_tribute_rcvd7,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%、%AMT6% %RES6%和%AMT7% %RES7%。"""
+msg_ig_dip_tribute_sent8,"""你已成功向%PLAYER%進貢%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%、%AMT6% %RES6%、%AMT7% %RES7%和%AMT8% %RES8%。"""
+msg_ig_dip_tribute_rcvd8,"""你收到%PLAYER%進貢的%AMT1% %RES1%、%AMT2% %RES2%、%AMT3% %RES3%、%AMT4% %RES4%、%AMT5% %RES5%、%AMT6% %RES6%、%AMT7% %RES7%和%AMT8% %RES8%。"""
+
+// for sending N units where N >= 0
+msg_ig_dip_tribute_unit_sent,"""你已將%REQ%個單位中的%AMT%個交給%PLAYER%。"""
+// for receiving only one unit
+msg_ig_dip_tribute_unit_rcvd1,"""你收到%PLAYER%送來的%AMT%個單位。"""
+// receiving more than one unit
+msg_ig_dip_tribute_unit_rcvd2,"""你收到%PLAYER%送來的%AMT%個單位。"""
+
+// for receiving or sending only one unit
+msg_ig_dip_tribute_terr_sent1,"""你已成功將%AMT%塊領土交給%PLAYER%。"""
+msg_ig_dip_tribute_terr_rcvd1,"""你收到%PLAYER%送來的%AMT%塊領土。"""
+// sending receiving more than one unit
+msg_ig_dip_tribute_terr_sent2,"""你已成功將%AMT%塊領土交給%PLAYER%。"""
+msg_ig_dip_tribute_terr_rcvd2,"""你收到%PLAYER%送來的%AMT%塊領土。"""
+
+msg_ig_dip_tribute_unit_rmvd,"""你選的部分單位已列為另一項提議的進貢內容，因此未納入。"""
+
+msg_ig_dip_state_hostile,"""敵對"""
+msg_ig_dip_state_neutral,"""中立"""
+msg_ig_dip_alliance_expired,"""你與%s 的同盟已到期。"""
+msg_ig_dip_ceasefire_expired,"""你與%s 的停火已到期。"""
+msg_ig_dip_proposal_to_expired,"""你向%s 提出的提議已過期。"""
+msg_ig_dip_proposal_from_exp,"""%s 的提議已過期。"""
+msg_ig_dip_surrender_player,"""%PLAYER%已向%OPPONENT%投降"""
+msg_ig_dip_surrender_offer,"""%PLAYER%表示願意向你投降。你接受嗎？"""
+msg_ig_dip_surrender,"""啊！你打敗我了。請接受我的投降。"""
+msg_ig_dip_baphdesc,"""恐懼的根源。"""
+msg_ig_dip_baphname,"""巴風特"""
+msg_ig_dip_tribute_amount,"""%TRIBUTE% %RESOURCE%"""
+msg_ig_dip_declare_war,"""確定要向%s 宣戰嗎？"""
+msg_ig_dip_ceasefire_broke1,"""你撕毀了與%VICTIM%的停火協定！好大的膽子！"""
+msg_ig_dip_ceasefire_broke2,"""%EVIL%撕毀了與你的停火協定！欺人太甚！"""
+msg_ig_dip_ceasefire_broke3,"""%EVIL%撕毀了與%VICTIM%的停火協定！太沒品了！"""
+
+// actions restricted due to initial global cease fire
+// @NOTE attackGround also used for nuke and EMP
+msg_ig_ceaseFire_attackGround,"""最初停火期間無法攻擊。"""
+msg_ig_ceaseFire_powerDisabled,"""最初停火期間，%POWER%無法使用。"""
+
+// territory messages,
+msg_ig_terr_taken,"""%PLAYER%奪得了%TERRITORY%的控制權"""
+msg_ig_terr_lost,"""%PLAYER%從我們手中奪走了%TERRITORY%的控制權！"""
+
+// population messages,
+msg_ig_pop_limit,"""受人口上限限制，%BUILDING%無法生產%UNIT%。"""
+
+// cycle select and center messages
+msg_ig_sel_none,"""沒有可用的%UNITS%。"""
+msg_ig_sel_idle_none,"""沒有閒置的%UNITS%。"""
+msg_ig_sel_screen_none,"""畫面上沒有%UNITS%。"""
+msg_ig_sel_idle_screen_none,"""畫面上沒有閒置的%UNITS%。"""
+msg_ig_sel_militaryUnits,"""軍事單位"""
+msg_ig_sel_leader_none,"""你沒有可用的領袖。"""
+
+// crown messages
+msg_ig_crown_youlost,"""你失去了%CROWN%王冠！"""
+msg_ig_crown_playerlost,"""%PLAYER%失去了%CROWN%王冠！"""
+msg_ig_crown_youwon,"""你贏得了%CROWN%王冠！按王冠圖示選擇你的能力。"""
+msg_ig_crown_playerwon,"""%PLAYER%贏得了%CROWN%王冠！"""
+msg_ig_crown_youcontinue,"""你保住了%CROWN%王冠！按王冠圖示選擇你的能力。"""
+msg_ig_crown_playercontinue,"""%PLAYER%保住了%CROWN%王冠！"""
+
+// warplan messages
+msg_ig_warplan_sent,"""戰爭計畫已於%TIME%送出"""
+msg_ig_warplan_received,"""%TIME%收到%PLAYER%的戰爭計畫。"""
+msg_ig_warplan_deleted,"""%PLAYER%已讓%TIME%送出的戰爭計畫失效"""
+msg_ig_warplan_deleted_cur,"""已讓%TIME%送出的戰爭計畫失效"""
+msg_ig_warplan_accepted,"""%PLAYERSEND%接受了%PLAYER%於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_accepted_fromcur,"""%PLAYERSEND%接受了你於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_accepted_cur,"""已接受%PLAYER%於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_rejected,"""%PLAYERSEND%拒絕了%PLAYER%於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_rejected_fromcur,"""%PLAYERSEND%拒絕了你於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_rejected_cur,"""已拒絕%PLAYER%於%TIME%送出的戰爭計畫"""
+msg_ig_warplan_allaccept,"""所有玩家都接受了%PLAYER%於%TIME%送出的戰爭計畫！"""
+msg_ig_warplan_allaccept_cur,"""所有玩家都接受了你於%TIME%送出的戰爭計畫！"""
+msg_ig_warplan_allrespond,"""所有玩家都已回覆%PLAYER%於%TIME%送出的戰爭計畫，但並非全部接受！"""
+msg_ig_warplan_allrespond_cur,"""所有玩家都已回覆你於%TIME%送出的戰爭計畫，但並非全部接受！"""
+msg_ig_warplan_toolarge,"""戰爭計畫過大。請移除部分元素。"""
+
+// cheat messages
+msg_ig_cheat_disabled_multi,"""多人遊戲中無法使用此作弊碼"""
+msg_ig_cheat_disabled_single,"""單人遊戲中無法使用此作弊碼"""
+msg_ig_cheat_disabled_campaign,"""戰役模式中無法使用此作弊碼"""
+msg_ig_cheat_disabled_skirmish,"""遭遇戰中無法使用此作弊碼"""
+msg_ig_cheat_descnotfound,"""找不到作弊碼說明"""
+
+// game speed messages
+msg_ig_gamespeed,"""遊戲速度已變更為%SPEED%\\\\%"""
+
+// capture screen shot message
+msg_ig_capturescreen,"""正在將畫面擷取至檔案：\n%s"""
+
+// user music messages
+msg_ig_usermusic_enable,"""已啟用使用者音樂控制。按%KEY%開啟。"""
+msg_ig_usermusic_play,"""正在播放%s"""
+msg_ig_usermusic_badDir,"""指定的目錄無效。請指定有效的路徑，且該目錄或其子目錄中須包含.mp3檔案。"""
+
+
+// VICTORY CONDITION MESSAGES
+
+// king of the hill
+msg_ig_kingofthehill,"""%s 現在是山丘之王。"""
+msg_ig_capitol_countdown,"""首都倒數：%d"""
+
+// hot spots
+msg_ig_hotspots_hdr,"""已揭露熱點：%HS_REVEALED%/%HS_TOTAL%\n"""
+msg_ig_hotspots_player,"""%HOTSPOTS%"""
+msg_ig_hotspots_revealed,"""一處熱點已揭露！"""
+
+// resignation messages
+msg_ig_player_resigned_title, """玩家投降"""
+msg_ig_player_resigned, """%NAME%投降了！"""
+msg_ig_player_resigned_createai, """%NAME%投降了！已建立電腦玩家接管其剩餘單位。"""
+
+
+// network messages
+// These are the seven possible REASON strings that may appear within 
+// msg_ig_network_node_discon and msg_ig_network_host_discon
+msg_ig_nw_discon_booted,"""遭主機踢出"""
+msg_ig_nw_discon_nodequit,"""玩家退出"""
+msg_ig_nw_discon_timeout,"""封包逾時"""
+msg_ig_nw_discon_heartbeat,"""沒有心跳訊號"""
+msg_ig_nw_discon_crash,"""當機"""
+msg_ig_nw_discon_abnormal,"""連線階段異常終止"""
+msg_ig_nw_discon_unknown,"""不明原因"""
+msg_ig_nw_discon_hostquit,"""主機退出"""
+msg_ig_nw_discon_cdkey_gen,"""CD金鑰無效或已被使用"""
+msg_ig_nw_discon_cdkey_inv,"""CD金鑰無效"""
+msg_ig_nw_discon_cdkey_use,"""CD金鑰已被使用"""
+msg_ig_nw_discon_cdkey_dis,"""CD金鑰已停用"""
+msg_ig_nw_migrating_host,"""正在轉移主機"""
+msg_ig_nw_host_migration,"""與主機（%OLDHOST%）的連線中斷：%REASON%。\n正在將主機轉移給%NEWHOST%。"""
+msg_ig_nw_migrated_host,"""主機轉移完成"""
+msg_ig_nw_host_migrated,"""與主機（%OLDHOST%）的連線中斷：%REASON%。\n已完成轉移至新主機（%NEWHOST%）。"""
+msg_ig_nw_oos_title,"""不同步！"""
+msg_ig_nw_oos_text,"""節點%NODE%（%NAME%）在第%GAMETICK%拍失去同步（時間：%GAMETIME%）。"""
+msg_ig_network_node_discon,"""節點%INDEX%（%NAME%）已中斷連線。原因：%REASON%"""
+msg_ig_network_saveexists,"""存檔[%s]已存在，但內容不同；是否覆寫？若不覆寫，你將無法加入此遊戲，並會返回大廳。"""
+msg_ig_network_waiting_short,"""正在等候%NAME%"""
+msg_ig_network_waiting_long,"""已等候%NAME%%TIME%秒"""
+// this gets put in the waiting messages when waiting for multiple players, as in 'Waiting for Bob, Elizabeth and Susan'
+msg_ig_network_waiting_and, """和"""
+msg_ig_network_dumpingstate,"""正在將世界狀態傾印至WorldStateDump.log"""
+msg_ig_network_migrate_host,"""正在將主機轉移給%NEWHOST%"""
+
+// Maximum waypoint message
+msg_ig_max_waypoints,"""此路徑的路徑點已達上限，無法再放置。"""
+
+// Player defeated
+msg_ig_player_eliminated,"""%PLAYER%已遭淘汰！"""
+
+// Sometimes, you can't delete units
+msg_ig_nodelete_one,"""無法刪除此單位。"""
+msg_ig_nodelete_all,"""無法刪除所選單位。"""
+msg_ig_nodelete_some,"""部分所選單位無法刪除。"""
+
+// Give players messages when leaders take damage
+// When this message is used in English, it should look like: "Your Imperial Leader has fallen to 50 percent health."
+// CROWNTYPE could be Imperial, Military, or Economic as localized elsewhere
+msg_ig_leaderdamage,"""你的%CROWNTYPE%領袖生命值已降至百分之%HEALTHPERCENT%。"""
+msg_ig_leaderneardeath,"""你的%CROWNTYPE%領袖瀕臨死亡！"""
+
+// Give players a message when they earn a leader with a crown
+msg_ig_leaderwon,"""你獲得了一位領袖。"""
+
+// msg for player that tried to save, but doesn't have enough space on their hdd
+msg_ig_save_hddfull,"""遊戲未儲存。硬碟可用空間不足。"""
+
+
+// revert to unrated gamespy game
+// because the host booted some dudes during load
+msg_ig_gs_revertToUnrated_node,"""主機踢出了一名以上的玩家，本場遊戲改為非積分賽。"""
+msg_ig_gs_revertToUnrated_host,"""你踢出了一名以上的玩家，本場遊戲改為非積分賽。"""

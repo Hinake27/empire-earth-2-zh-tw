@@ -1,0 +1,131 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean8_killed,"""Your leader has been killed!"""
+
+tx_k8_blank,""""""
+
+// 8,
+text_scen_k8_name,"""朝鮮半島統一"""
+text_scen_k8_brief,"""終於！整個朝鮮半島重新統一為一個國家。但仍有一朵烏雲籠罩著這片土地：中國。中國的勢力一次又一次打亂檀君統一民族的願景。百姓要真正獨立，就必須將中國永遠逐出半島。"""
+text_scen_k8_victory,"""你獲勝了！"""
+text_scen_k8_loss,"""你戰敗了。"""
+text_scen_k8_hints,"""●　你必須提防地圖各處的反攻。小心行事，保存實力。\n\n●　必要時可能得放棄某座城鎮、集中兵力，但失去資源和人口會很傷。\n\n●　盡量攻佔鄰近的城市，以維持補給線、對中國保持統一戰線。\n\n●　攻佔哈桑的大學以取得火藥，可能帶來天差地別的戰果。"""
+text_scen_k8_history,"""新羅的崛起，讓該地區的人民數百年來首次統一成一個主權國家。韓國人民成熟、自信而勇敢，將中國勢力永遠逐出的時刻已經到來。"""
+text_scen_k8_desc,"""終於！整個朝鮮半島重新統一為一個國家。但仍有一朵烏雲籠罩著這片土地：中國。中國的勢力一次又一次打亂檀君統一民族的願景。百姓要真正獨立，就必須將中國永遠逐出半島。\n\n征服十塊領土或摧毀瀋陽的城市中心，稱霸此地區"""
+text_scen_k8_date,"""西元676年"""
+
+text_scen_k8_pobj1,"""攻佔或摧毀位於陝西的敵國都城瀋陽，或－"""
+text_scen_k8_pobj2,"""控制十塊領土"""
+text_scen_k8_pobj3,"""中國控制十塊領土"""
+text_scen_k8_pobj4,"""失去平壤城"""
+text_scen_k8_pobj5,"""金庾信陣亡"""
+
+text_scen_k8_destroy_docks,"""摧毀中國的碼頭，阻止他們從海上進攻"""
+text_scen_k8_capture_for_tech,"""攻佔任一所中國大學以取得中國的火藥祕方（可進入第VII時代）"""
+
+//CINEMATICS
+//  tx_k8_cine_intro0,"""Korea, 676 A.D."""
+//  tx_k8_cine_intro1,"""With Korea united, a conflict with China is inevitable."""
+//  tx_k8_cine_intro2,"""While the Chinese army stands ready to take the riches of the Korean penninsula..."""
+//  tx_k8_cine_intro3,"""The united Korean army stands ready to repel them."""
+
+tx_k8_cine_leader_dead_1,"""金庾信戰死了！沒有他，此戰必敗！"""
+tx_k8_cine_city_dead_1,"""中國軍隊已壓垮剛統一不久的朝鮮。"""
+tx_k8_cine_city_dead_2,"""真正的統一，只能待他日了。"""
+
+tx_k8_cine_win_1,"""朝鮮飽受戰爭、入侵與革命之苦。"""
+tx_k8_cine_win_2,"""世世代代的人民辛勞隱忍，"""
+tx_k8_cine_win_3,"""如今這些苦難終於畫下句點。"""
+tx_k8_cine_win_4,"""他們作為一個團結的民族挺立於世。"""
+tx_k8_cine_win_5,"""數百年前，偉大的檀君曾懷抱這樣的願景。"""
+tx_k8_cine_win_6,"""如今，願景終於成真。"""
+
+
+//LOSE//
+tx_k8_china_overwhelms_player,"""中國大軍已壓垮朝鮮！一切都完了！"""
+//tx_k8_the_enemy_captured_three,"""The enemy captured three of your settlements! You have lost!"""
+//tx_k8_the_enemy_destroyed_two,"""The enemy destroyed two of your settlements! You have lost!"""
+//  tx_k8_king_munmu_is_dead_you,"""Kim Yu-Sin is dead! You have lost!"""
+tx_k8_your_capital_has_fallen,"""你的都城淪陷了！你輸了！"""
+
+//WIN//
+//  tx_k8_you_have_captured_four,"""You have conquered ten territories! Your victory is assured!"""
+//  tx_k8_you_have_captured_the,"""You have conquered Shenyang! You have triumphed!"""
+
+
+//MISC//
+
+//tx_k8_player_captured"""You have captured %LOCATION%!"""
+//tx_k8_china_captured,"""China captured %LOCATION%"""
+
+
+tx_k8_china_count_update,"""中國現在控制%COUNT%塊領土！"""
+tx_k8_player_count_update,"""你現在控制%COUNT%塊領土！"""
+
+//tx_k8_lost_city,"""You have lost %CITY%!"""
+//tx_k8_korean_city_liberated,"""Korean Settlement 2 has been liberated!"""
+//tx_k8_korean_city_fallen,"""Korean Settlement 2 has fallen!"""
+
+//  tx_k8_captured_2,"""You have captured Chinese Settlement 2!"""
+//  tx_k8_chinese_settlement_2_has,"""Chinese Settlement 2 has been retaken!"""
+//  tx_k8_captured_3,"""You have captured Chinese Settlement 3!"""
+//  tx_k8_chinese_settlement_3_has,"""Chinese Settlement 3 has been retaken!"""
+//  tx_k8_captured_4,"""You have captured Chinese Settlement 4!"""
+//  tx_k8_chinese_settlement_4_has,"""Chinese Settlement 4 has been retaken!"""
+//  tx_k8__captured_5,"""You have captured Chinese Settlement 5!"""
+//  tx_k8_chinese_settlement_5_has,"""Chinese Settlement 5 has been retaken!"""
+//  tx_k8_captured_6,"""You have captured Chinese Settlement 6!"""
+//  tx_k8_chinese_settlement_6_has,"""Chinese Settlement 6 has been retaken!"""
+
+
+//  tx_k8_lost_2,"""You have lost Korean Settlement 2!"""
+//  tx_k8_korean_settlement_2_lib,"""Korean Settlement 2 has been liberated!"""
+//  tx_k8_korean_settlement_2_has,"""Korean Settlement 2 has fallen!"""
+//  tx_k8_lost_3,"""You have lost Korean Settlement 3!"""
+//  tx_k8_korean_settlement_3_lib,"""Korean Settlement 3 has been liberated!"""
+//  tx_k8_korean_settlement_3_has,"""Korean Settlement 3 has fallen!"""
+//  tx_k8_lost_4,"""You have lost Korean Settlement 4!"""
+//  tx_k8_korean_settlement_4_lib,"""Korean Settlement 4 has been liberated!"""
+//  tx_k8_korean_settlement_4_has,"""Korean Settlement 4 has fallen!"""
+
+tx_k8_cityname_china_1,"""瀋陽"""
+tx_k8_cityname_china_2,"""丹東"""
+tx_k8_cityname_china_3,"""集安"""
+tx_k8_cityname_china_4,"""八道江"""
+tx_k8_cityname_china_5,"""元山"""
+tx_k8_cityname_china_6,"""哈桑"""
+
+tx_k8_cityname_korea_1,"""平壤"""
+tx_k8_cityname_korea_2,"""新義州"""
+tx_k8_cityname_korea_3,"""惠山"""
+tx_k8_cityname_korea_4,"""吉州"""
+
+tx_k8_china_has_no_docks,"""你已摧毀中國所有碼頭！他們再也無法從海上攻擊你了！"""
+tx_k8_captured_university,"""你攻佔了哈桑大學，奪得中國的技術！\n火藥的祕密如今為你敞開！"""
+
+//display names
+tx_k8_city_name_shenyang,"""瀋陽"""
+tx_k8_city_name_dandong,"""丹東"""
+tx_k8_city_name_jian,"""集安"""
+tx_k8_city_name_badaojiang,"""八道江"""
+tx_k8_city_name_wonsan,"""元山"""
+tx_k8_city_name_khasan,"""哈桑"""
+
+tx_k8_city_name_pyongyang,"""平壤"""
+tx_k8_city_name_sinuiju,"""新義州"""
+tx_k8_city_name_hyesan,"""惠山"""
+tx_k8_city_name_kimchaek,"""吉州"""
+
+tx_k8_university_name,"""哈桑大學"""
+
+tx_k8_territory_alpha,"""平安北道"""
+tx_k8_territory_bravo,"""咸鏡北道"""
+
+tx_k8_name_munmu,"""金庾信"""
+
+tx_k8_name_human,"""韓國"""
+tx_k8_name_china,"""中國"""
+
+tx_k8_blurb_control_count,"""%PLAYER%擁有的領土：%COUNT%"""
+tx_k8_blurb_wounded,"""%LEADER%受傷了！"""
+

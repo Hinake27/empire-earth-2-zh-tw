@@ -1,0 +1,592 @@
+﻿// NAME,TEXT
+// Scenario editor tooltips,
+se_widgets_donotuse,"""零號項目－請勿使用"""
+
+tx_se_cancel,"""取消"""
+
+se_shot_keys_focus_unitPrompt,"""請指定單位名稱："""
+se_shot_keys_focus_areaPrompt,"""請指定區域名稱："""
+se_cinematic_new_text,"""新增……"""
+se_player_ai_none_text,"""無"""
+
+// column headings for object list,
+se_objects_col0,"""玩家"""
+se_objects_col1,"""名稱"""
+se_objects_col2,"""單位類型"""
+se_objects_col3,"""群組"""
+se_objects_col4,"""時代"""
+se_objects_col5,"""相剋"""
+se_objects_col6,"""位置"""
+se_objects_col7,"""角度"""
+
+// column headings for territories list,
+se_territories_col0,"""ID"""
+se_territories_col1,"""領土名稱"""
+se_territories_col2,"""所屬玩家"""
+
+// Title and titlebar,
+tx_se_title,"""地球帝國2 地圖編輯器"""
+tx_se_titlebar_mouse,"""滑鼠：%X%, %Y%, %Z%"""
+
+// File menu,
+tx_se_file_title,"""檔案"""
+tx_se_file_new,"""新增……"""
+tx_se_file_resize,"""調整大小……"""
+tx_se_file_open,"""開啟……"""
+tx_se_file_openmap,"""開啟地圖……"""
+tx_se_file_importdem,"""匯入 DEM……"""
+tx_se_file_close,"""關閉"""
+tx_se_file_save,"""儲存"""
+tx_se_file_saveas,"""另存新檔……"""
+tx_se_file_saveasmap,"""另存為地圖……"""
+tx_se_file_testmission,"""測試任務"""
+tx_se_file_autobalance,"""自動平衡"""
+tx_se_file_exit,"""離開"""
+
+// Edit menu,
+tx_se_edit_title,"""編輯"""
+tx_se_edit_undo,"""復原"""
+tx_se_edit_redo,"""取消復原"""
+tx_se_edit_copy,"""複製"""
+tx_se_edit_cut,"""剪下"""
+tx_se_edit_paste,"""貼上"""
+tx_se_edit_delete,"""刪除"""
+tx_se_edit_createassigngroups,"""建立／指派群組……"""
+tx_se_edit_selectionprops,"""選取項目屬性……"""
+tx_se_edit_objectprops,"""物件屬性……"""
+tx_se_edit_areaprops,"""區域屬性……"""
+tx_se_edit_missionprops,"""任務屬性……"""
+tx_se_edit_diplomacy,"""外交……"""
+tx_se_edit_victoryconditions,"""勝利條件……"""
+tx_se_edit_cinematics,"""過場動畫……"""
+tx_se_edit_terry_names,"""重新命名所有領土……"""
+
+// Tools menu,
+tx_se_tools_title,"""工具"""
+tx_se_tools_terrainmod,"""地形修改"""
+tx_se_tools_forestpainting,"""繪製森林"""
+tx_se_tools_objectplacement,"""放置物件"""
+tx_se_tools_areaplacement,"""放置區域"""
+tx_se_tools_cinematicsplines,"""運鏡曲線"""
+tx_se_tools_startingpositions,"""起始位置"""
+tx_se_tools_vcpositions,"""勝利條件位置"""
+tx_se_tools_animals,"""動物"""
+tx_se_tools_territories,"""領土"""
+
+// View menu,
+tx_se_view_title,"""檢視"""
+tx_se_view_objects,"""物件"""
+tx_se_view_forest,"""森林"""
+tx_se_view_areas,"""區域"""
+tx_se_view_cinematics,"""過場動畫"""
+tx_se_view_water,"""水域"""
+tx_se_view_objectshadows,"""物件陰影"""
+tx_se_view_gridoverlay,"""網格覆蓋"""
+tx_se_view_cinematicpreview,"""過場預覽"""
+tx_se_view_minimap,"""小地圖"""
+tx_se_view_minimap_terr,"""小地圖領土"""
+tx_se_view_previewseasons,"""預覽季節"""
+tx_se_view_goto_start,"""前往鏡頭起點"""
+tx_se_view_save_start,"""儲存鏡頭起點"""
+tx_se_view_centercamera,"""鏡頭置中"""
+tx_se_view_goto,"""前往……"""
+
+// Map menu,
+tx_se_map_title,"""地圖"""
+tx_se_map_mapoverview,"""地圖總覽"""
+tx_se_map_objectlist,"""物件清單"""
+tx_se_map_arealist,"""區域清單"""
+tx_se_map_cinematiclist,"""過場清單"""
+tx_se_map_territories_list,"""領土清單"""
+
+// Help menu,
+//tx_se_help_title,"""Help"""
+//tx_se_help_help,"""EE2 Scenario Editor Help"""
+
+// XY,
+tx_se_xy_mapdimension,"""地圖尺寸："""
+tx_se_xy_x,"""X"""
+tx_se_xy_y,"""Y"""
+tx_se_xy_lockaspectratio,"""鎖定 X/Y 比例"""
+
+// Saveload dialog,
+tx_se_saveload_title,"""儲存／載入地圖"""
+tx_se_saveload_ok,"""確定"""
+tx_se_saveload_cancel,"""取消"""
+
+// Input dialog,
+tx_se_input_ok,"""確定"""
+tx_se_input_cancel,"""取消"""
+
+// Mapgen dialog,
+tx_se_mapgen_title,"""產生新地圖"""
+tx_se_mapgen_flat,"""平坦"""
+tx_se_mapgen_random,"""隨機"""
+tx_se_mapgen_generate,"""產生"""
+tx_se_mapgen_done,"""完成"""
+tx_se_mapgen_climate,"""氣候："""
+tx_se_mapgen_elevation,"""起伏："""
+tx_se_mapgen_maxelevation,"""最大高度："""
+tx_se_mapgen_roughness,"""崎嶇度："""
+tx_se_mapgen_geography,"""地形："""
+tx_se_mapgen_forestation,"""森林："""
+tx_se_mapgen_rivers,"""河流程度："""
+tx_se_mapgen_randomseed,"""隨機種子碼："""
+tx_se_mapgen_seedfromclock,"""以時鐘產生種子碼"""
+tx_se_mapgen_preview,"""預覽"""
+tx_se_mapgen_preview_pan,"""新地圖預覽"""
+
+// Resize Dialog,
+tx_se_resize_title,"""調整地圖大小"""
+tx_se_resize_xoffset,"""X 位移："""
+tx_se_resize_yoffset,"""Y 位移："""
+tx_se_resize_width,"""新寬度："""
+tx_se_resize_height,"""新高度："""
+tx_se_resize_ok,"""套用"""
+tx_se_resize_preview,"""預覽"""
+tx_se_resize_cancel,"""取消"""
+
+// DEM import dialog,
+tx_se_dem_title,"""數值高程地圖設定"""
+tx_se_dem_elevationscale,"""高程比例："""
+tx_se_dem_maxelevation,"""最大高程："""
+tx_se_dem_cliffify,"""懸崖化："""
+tx_se_dem_climate,"""氣候"""
+tx_se_dem_rotate180,"""旋轉180度"""
+tx_se_dem_generate,"""產生"""
+tx_se_dem_done,"""完成"""
+
+// Mission properties dialog,
+tx_se_props_title,"""任務屬性"""
+tx_se_props_missionname,"""任務名稱："""
+tx_se_props_scriptfile,"""指令碼檔："""
+tx_se_props_dll_browse,"""DLL……"""
+tx_se_props_ies_browse,"""IES……"""
+tx_se_props_interp,"""{直譯指令碼}"""
+tx_se_props_techtree,"""科技樹："""
+tx_se_props_maptype,"""AI 地圖類型："""
+tx_se_props_accept,"""確定"""
+tx_se_props_cancel,"""取消"""
+tx_se_props_saveDefaults,"""存為預設值"""
+tx_se_props_selectscript,"""選擇指令碼檔"""
+tx_se_props_selectscript_ok,"""選取"""
+
+// Player setup dialog,
+tx_se_player_title,"""玩家設定："""
+tx_se_player_tab_settings,"""玩家設定"""
+tx_se_player_tab_res,"""起始資源"""
+tx_se_player_defaultname,"""玩家%d"""
+tx_se_player_type,"""類型"""
+tx_se_player_civilization,"""文明"""
+tx_se_player_epoch,"""時代"""
+tx_se_player_color,"""顏色"""
+tx_se_player_aiscript,"""AI 指令碼"""
+tx_se_player_cinematic,"""動畫"""
+tx_se_player_startingresources,"""- 起始資源 -"""
+tx_se_player_name,"""名稱"""
+tx_se_player_name_local,"""在地化"""
+tx_se_player_civCustName,"""自訂文明名稱"""
+
+// Victory conditions panel,
+tx_se_vc_title,"""勝利條件"""
+tx_se_vc_number,"""數量："""
+tx_se_vc_minutes,"""分鐘："""
+tx_se_vc_accept,"""確定"""
+tx_se_vc_cancel,"""取消"""
+
+// Brush shape picker,
+tx_se_brush_brushshape,"""筆刷形狀："""
+tx_se_brush_brushsize,"""筆刷大小："""
+tx_se_brush_circle,"""圓形"""
+tx_se_brush_square,"""方形"""
+tx_se_brush_diamond,"""菱形"""
+
+// Color picker,
+tx_se_color_title,"""選擇顏色"""
+tx_se_color_ok,"""確定"""
+tx_se_color_cancel,"""取消"""
+
+// Terrain tools,
+tx_se_terr_title,"""地形工具"""
+tx_se_terr_elevation,"""高度"""
+tx_se_terr_terrain,"""地形"""
+tx_se_terr_water,"""水域"""
+tx_se_terr_cliffs,"""懸崖"""
+
+// Elevation,
+tx_se_elev_raiselower,"""升高／降低"""
+tx_se_elev_smoothroughen,"""平滑／粗糙"""
+tx_se_elev_setheight,"""設定高度"""
+tx_se_elev_sample,"""取樣"""
+tx_se_elev_landToWater,"""改為水面的陸地頂點應為："""
+tx_se_elev_waterToLand,"""（改為陸地的水面頂點，將套用地形繪製器目前的左鍵選項）"""
+
+// Terrain fill,
+tx_se_terr_fillrate,"""填充速率："""
+
+// Terrain tinting,
+tx_se_tint_tint,"""色調："""
+tx_se_tint_selection1,"""選取1"""
+tx_se_tint_selection2,"""選取2"""
+tx_se_tint_reset,"""重設"""
+
+// Water,
+tx_se_water_river,"""河流"""
+tx_se_water_ocean,"""海洋"""
+tx_se_water_coastal,"""海岸"""
+tx_se_water_swamp,"""沼澤"""
+
+// Cliffs,
+tx_se_cliffs_title,"""製作懸崖"""
+tx_se_cliffs_createcliffs,"""製作懸崖"""
+tx_se_cliffs_erasecliffs,"""清除懸崖"""
+tx_se_cliffs_raiselower,"""（升高／降低）"""
+tx_se_cliffs_setheight,"""（設定高度）"""
+
+// Forestation,
+tx_se_forest_title,"""森林工具"""
+tx_se_forest_applytexture,"""套用林地材質"""
+tx_se_forest_foresttype,"""森林類型："""
+tx_se_forest_deletealltrees,"""刪除所有樹木"""
+tx_se_forest_treecomp,"""樹種組成："""
+tx_se_forest_treepercentage,"""\n   %TREENAME% :  %PERCENTAGE%\\\\%"""
+
+// Object placement,
+tx_se_objects_title,"""物件放置工具"""
+tx_se_objects_player,"""玩家"""
+tx_se_objects_world,"""世界"""
+tx_se_objects_create,"""建立"""
+tx_se_objects_restricttoepoch,"""限於玩家時代"""
+tx_se_objects_landunits,"""陸上單位"""
+tx_se_objects_navalunits,"""海上單位"""
+tx_se_objects_airunits,"""空中單位"""
+tx_se_objects_structures,"""建築物"""
+tx_se_objects_wonders,"""奇觀"""
+tx_se_objects_resources,"""資源"""
+tx_se_objects_trees,"""樹木"""
+tx_se_objects_ambients,"""環境物件"""
+tx_se_objects_destroyedBld,"""已摧毀建築"""
+tx_se_objects_unique,"""獨特單位"""
+tx_se_objects_campaign,"""戰役單位"""
+tx_se_objects_demo,"""試玩版單位"""
+tx_se_objects_animals,"""動物"""
+
+// Area placement,
+tx_se_areas_title,"""區域建立工具"""
+tx_se_areas_create,"""建立"""
+tx_se_areas_rectangle,"""矩形"""
+tx_se_areas_circle,"""圓形"""
+tx_se_areas_freeform,"""自由形狀"""
+
+// Cinematics,
+tx_se_splines_title,"""過場工具"""
+tx_se_splines_createstaticshot,"""建立固定鏡頭"""
+tx_se_splines_createmovingshot,"""建立移動鏡頭"""
+tx_se_splines_insertctrlpt,"""插入控制點"""
+tx_se_splines_insertkey,"""插入關鍵影格"""
+tx_se_splines_crtargpt,"""建立目標點"""
+tx_se_splines_crtargspline,"""建立目標曲線"""
+
+// Starting positions,
+tx_se_spos_title,"""起始位置"""
+tx_se_spos_add,"""新增位置"""
+tx_se_spos_remove,"""移除位置"""
+tx_se_spos_iprio,"""提高優先序"""
+tx_se_spos_dprio,"""降低優先序"""
+tx_se_spos_clear,"""全部清除"""
+
+// Victory Condition positions
+tx_se_vcpos_title,"""勝利條件位置"""
+tx_se_vcpos_koth,"""山丘之王"""
+tx_se_vcpos_hotspots,"""熱點"""
+tx_se_vcpos_clear,"""全部清除"""
+tx_se_vcpos_create,"""建立"""
+tx_se_vcpos_hotspottext,"""熱點上限%NUMBER%個\n目前%HOTSPOT%個熱點\n一個領土內最多只能\n放置兩個熱點"""
+tx_se_vcpos_hotspots_add,"""新增熱點"""
+tx_se_vcpos_hotspots_remove,"""移除熱點"""
+
+// Animals,
+tx_se_animals_title,"""動物管理工具"""
+tx_se_animals_group,"""編成獸群"""
+tx_se_animals_break,"""解散獸群"""
+
+// Territories,
+tx_se_terry_title,"""領土繪製工具"""
+tx_se_terry_enable,"""啟用領土"""
+tx_se_terry_colors,"""顏色："""
+tx_se_terry_random,"""隨機建立"""
+tx_se_terry_new,"""新顏色"""
+tx_se_terry_reset,"""重設"""
+tx_se_terry_remove,"""移除顏色"""
+tx_se_terry_mmrefresh,"""更新小地圖"""
+tx_se_terry_repaint,"""重繪"""
+tx_se_terry_rand_title,"""產生隨機領土"""
+tx_se_terry_rand_num,"""想要的領土數量："""
+tx_se_terry_rand_ok,"""產生"""
+tx_se_terry_remove_title,"""移除領土顏色"""
+tx_se_terry_remove_color1,"""移除顏色"""
+tx_se_terry_remove_color2,"""取代為"""
+tx_se_terry_remove_ok,"""執行！"""
+tx_se_terry_prop_title,"""領土屬性"""
+tx_se_terry_prop_nameCat,"""名稱類別："""
+tx_se_terry_prop_name,"""名稱："""
+tx_se_terry_prop_cityname,"""城市名稱："""
+tx_se_terry_prop_cityname_warn,"""文字資料庫中沒有此城市名稱。"""
+tx_se_terry_prop_owner,"""擁有者："""
+tx_se_terry_prop_scriptname,"""指令碼名稱："""
+tx_se_terry_prop_ok,"""套用"""
+tx_se_terry_unowned,"""未宣告"""
+tx_se_terry_names_other,"""自訂"""
+tx_se_terry_rename_title,"""重新命名所有領土"""
+tx_se_terry_rename_onlyUnnamed,"""只重新命名未命名的領土"""
+tx_se_terry_rename_unclaimed,"""未宣告領土："""
+tx_se_terry_rename_claimed,"""已宣告領土："""
+tx_se_terry_rename_ok,"""套用"""
+
+// territory status
+tx_se_terry_status_unclaimed,"""未宣告"""
+tx_se_terry_status_disputed,"""爭議中"""
+tx_se_terry_status_claimed,"""宣告佔有"""
+
+// territories list
+tx_se_terrylist_title,"""領土清單"""
+tx_se_terrylist_col_0,"""名稱"""
+tx_se_terrylist_col_1,"""指令碼名稱"""
+tx_se_terrylist_col_2,"""擁有者"""
+tx_se_terrylist_col_3,"""狀態"""
+tx_se_terrylist_col_4,"""中心"""
+tx_se_terrylist_col_5,"""圖塊數"""
+tx_se_terrylist_goto,"""前往"""
+tx_se_terrylist_refresh,"""重新整理"""
+
+// Groups,
+tx_se_group_title,"""建立／指派群組"""
+tx_se_group_creategroup,"""建立群組"""
+tx_se_group_deletegroup,"""刪除群組"""
+tx_se_group_assignunits,"""指派單位"""
+tx_se_group_removeunits,"""移除單位"""
+tx_se_group_selectallingroup,"""選取群組全部"""
+
+tx_se_group_groupinfo,"""%GROUPNAME%（%UNITCOUNT%個單位）"""
+
+// Object properties,
+tx_se_objprop_title,"""物件屬性"""
+tx_se_objprop_apply,"""套用"""
+tx_se_objprop_defdisplayname,"""預設顯示名稱："""
+tx_se_objprop_displayname,"""顯示名稱："""
+tx_se_objprop_nameinscript,"""指令碼中的名稱："""
+tx_se_objprop_playername,"""玩家名稱："""
+tx_se_objprop_groupname,"""群組名稱："""
+tx_se_objprop_membersf,"""特種部隊成員"""
+tx_se_objprop_hitpoints,"""生命值："""
+tx_se_objprop_power,"""能量："""
+tx_se_objprop_unitinfo,"""單位資訊："""
+tx_se_objprop_worldplayer,"""世界玩家"""
+tx_se_objprop_upgradetotower,"""升級為塔樓"""
+tx_se_objprop_upgradetogate,"""升級為城門"""
+tx_se_objprop_noupgrades,"""沒有可用的升級"""
+
+// Area properites,
+tx_se_areaprop_title,"""區域屬性"""
+tx_se_areaprop_apply,"""套用"""
+tx_se_areaprop_areaname,"""區域名稱："""
+tx_se_areaprop_areatype,"""區域類型："""
+tx_se_areaprop_circular,"""圓形區域"""
+tx_se_areaprop_rectangular,"""矩形區域"""
+tx_se_areaprop_freeform,"""自由形狀區域"""
+
+// Cinematic shot properties,
+tx_se_shot_title,"""過場鏡頭屬性"""
+tx_se_shot_shotname,"""鏡頭名稱："""
+tx_se_shot_shotduration,"""鏡頭長度："""
+tx_se_shot_drawdistance,"""繪製距離："""
+tx_se_shot_attachtounit,"""附加到單位："""
+tx_se_shot_offset,"""位移："""
+tx_se_shot_targetspline,"""目標曲線："""
+tx_se_shot_applychanges,"""套用鏡頭變更"""
+tx_se_shot_ctrlpts,"""控制點"""
+tx_se_shot_keys,"""關鍵影格"""
+tx_se_shot_transitions,"""轉場"""
+
+// Cinematic shot control points,
+tx_se_shotctrl_title,"""控制點編號"""
+tx_se_shotctrl_slash,"""/"""
+tx_se_shotctrl_zero,"""0"""
+tx_se_shotctrl_position,"""位置："""
+tx_se_shotctrl_tangent,"""切線："""
+tx_se_shotctrl_applychanges,"""套用控制點變更"""
+
+// Cinematic shot keys,
+tx_se_shotkey_keynum,"""影格編號"""
+tx_se_shotkey_slash,"""/"""
+tx_se_shotkey_zero,"""0"""
+tx_se_shotkey_elapsedtime,"""經過時間："""
+tx_se_shotkey_fieldofview,"""視角："""
+tx_se_shotkey_roll,"""滾轉："""
+tx_se_shotkey_focus,"""焦點："""
+tx_se_shotkey_splinetangent,"""曲線切線"""
+tx_se_shotkey_direction,"""方向："""
+tx_se_shotkey_lookatpt,"""注視點："""
+tx_se_shotkey_lookatunit,"""注視單位："""
+tx_se_shotkey_offset,"""位移："""
+tx_se_shotkey_lookatarea,"""注視區域："""
+tx_se_shotkey_lookattarget,"""注視目標："""
+tx_se_shotkey_applychanges,"""套用影格變更"""
+
+// Cinematic transitions,
+tx_se_shottrans_in,"""淡入轉場："""
+tx_se_shottrans_out,"""淡出轉場："""
+tx_se_shottrans_applychanges,"""套用轉場變更"""
+tx_se_shottrans_cut,"""剪下"""
+tx_se_shottrans_fade,"""淡化："""
+tx_se_shottrans_duration,"""期限："""
+tx_se_shottrans_color,"""顏色："""
+
+// Cinematics,
+tx_se_cinematics_title,"""過場動畫"""
+tx_se_cinematics_cinematic,"""過場動畫："""
+tx_se_cinematics_rename,"""重新命名……"""
+tx_se_cinematics_duration,"""期限："""
+tx_se_cinematics_shotlist,"""鏡頭清單："""
+tx_se_cinematics_addshot,"""新增鏡頭……"""
+tx_se_cinematics_insertshot,"""插入鏡頭……"""
+tx_se_cinematics_removeshot,"""移除鏡頭"""
+tx_se_cinematics_delete,"""刪除此過場動畫"""
+tx_se_cinematics_rename_title,"""重新命名過場動畫"""
+tx_se_cinematics_defaultname,"""過場動畫"""
+
+// Create Shot Dialog
+tx_se_shot_create_title,"""建立鏡頭"""
+tx_se_shot_create_text,"""請為此鏡頭命名。"""
+tx_se_shot_create_defaultname,"""鏡頭"""
+
+// Map overview,
+tx_se_overview_title,"""地圖總覽"""
+
+// Object list,
+tx_se_objlist_title,"""物件清單"""
+tx_se_objlist_player,"""玩家"""
+tx_se_objlist_world,"""世界"""
+tx_se_objlist_export,"""匯出……"""
+tx_se_objlist_delete,"""刪除"""
+tx_se_objlist_goto,"""前往"""
+tx_se_objlist_noScriptName,"""無"""
+tx_se_objlist_noGroupName,"""無"""
+
+// Test mission panel,
+tx_se_testmission_title,"""選擇劇本："""
+
+// Minimap,
+tx_se_minimap_title,"""小地圖"""
+
+// PIP,
+tx_se_pip_title,"""鏡頭預覽"""
+
+// Goto xy,
+tx_se_gotoxy_title,"""前往地圖位置："""
+tx_se_gotoxy_enter,"""輸入要跳至的地圖位置（X,Y）："""
+tx_se_gotoxy_ok,"""確定"""
+tx_se_gotoxy_cancel,"""取消"""
+
+// Diplomacy,
+tx_se_diplomacy_title,"""外交關係"""
+tx_se_diplomacy_ok,"""確定"""
+tx_se_diplomacy_player,"""<player>"""
+
+// Seasons,
+tx_se_seaons_title,"""季節預覽："""
+tx_se_seaons_month,"""月份："""
+tx_se_seasons_time,"""時間："""
+tx_se_seasons_reset,"""重設"""
+tx_se_seasons_apply,"""套用"""
+
+// Atmosphere panel,
+tx_se_atmosphere_title,"""大氣設定"""
+tx_se_atmosphere_sundir,"""太陽方向："""
+tx_se_atmosphere_diffusecolor,"""漫射色："""
+tx_se_atmosphere_ambcolor,"""環境色："""
+tx_se_atmosphere_speccolor,"""鏡面色："""
+tx_se_atmosphere_fog,"""霧："""
+tx_se_atmosphere_fog_color,"""顏色："""
+tx_se_atmosphere_fog_start,"""起點："""
+tx_se_atmosphere_fog_intensity,"""濃度："""
+tx_se_atmosphere_weather,"""天氣："""
+
+// Map OverviewPanel
+tx_se_map_missionname,"""任務名稱："""
+tx_se_map_untitled,"""未命名\n"""
+tx_se_map_filename,"""劇本檔名："""
+tx_se_map_climate,"""地圖氣候：%s\n"""
+tx_se_map_dimensions,"""地圖尺寸：%WIDTH% x %HEIGHT%\n"""
+tx_se_map_trees,"""樹木：%d\n"""
+tx_se_map_totalresources,"""資源堆總數：%d\n"""
+tx_se_map_resourceamount,"""    %RESOURCENAME%：%NUMBER%\n"""
+tx_se_map_totalunits,"""單位總數：%d\n"""
+tx_se_map_playerunits,"""    %PLAYER%：%NUMUNITS%\n"""
+
+// Load Scenario Dialog
+tx_se_loadscenario_title,"""載入劇本"""
+tx_se_loadscenario_oktext,"""開放"""
+// Load Map Dialog
+tx_se_loadmap_title,"""載入地圖"""
+// Import DEM Dialog
+tx_se_importdem_title,"""匯入數值高程地圖"""
+tx_se_importdem_oktext,"""匯入"""
+
+// Save Scenario Dialog
+tx_se_savescenario_untitled,"""Untitled.scn"""
+tx_se_savescenario_title,"""儲存劇本"""
+tx_se_savescenario_oktext,"""儲存"""
+
+// Save Map Dialog
+tx_se_savemap_untitled,"""Untitled.map"""
+tx_se_savemap_title,"""儲存地圖"""
+tx_se_savemap_oktext,"""儲存"""
+
+// Save/Load Error Dialog
+tx_se_saveload_err_title,"""錯誤！"""
+tx_se_saveload_warn_title,"""警告！"""
+
+// Autobalance Dialog
+tx_se_autobalance_title,"""載入自動平衡測試"""
+tx_se_autobalance_oktext,"""執行"""
+
+// Unit Info Dialog
+tx_se_unitinfo_type,"""單位類型："""
+tx_se_unitinfo_epoch,"""\n時代：%d"""
+tx_se_unitinfo_rps,"""\n相剋："""
+tx_se_unitinfo_hitpoints,"""\n生命值：%d"""
+tx_se_unitinfo_speed,"""\n速度：%.1f"""
+tx_se_unitinfo_attackdamage,"""\n攻擊傷害：%.1f"""
+tx_se_unitinfo_areadamage,"""（範圍傷害）"""
+tx_se_unitinfo_attackrange,"""\n攻擊射程：%.1f"""
+tx_se_unitinfo_los,"""\n視野：%.1f"""
+tx_se_unitinfo_abilities,"""\n特殊能力："""
+tx_se_unitinfo_areaeffect,"""範圍效果、"""
+tx_se_unitinfo_build,"""建造、"""
+tx_se_unitinfo_capture,"""佔領、"""
+tx_se_unitinfo_convert,"""轉化、"""
+tx_se_unitinfo_garrison,"""駐守、"""
+tx_se_unitinfo_gatherfarm,"""採集／耕作、"""
+tx_se_unitinfo_heal,"""治療、"""
+tx_se_unitinfo_produce,"""生產、"""
+tx_se_unitinfo_none,"""無"""
+
+// Area Creation Dialog
+tx_se_createarea_initname,"""區域"""
+tx_se_createarea_rect_title,"""建立矩形區域"""
+tx_se_createarea_free_title,"""建立自由形狀區域"""
+tx_se_createarea_circle_title,"""建立圓形區域"""
+tx_se_createarea_specifyname,"""請為此區域命名。"""
+
+// Command Names for Undo 
+tx_se_command_create,"""建立%UNITNAME%"""
+tx_se_command_delete,"""刪除 %s"""
+tx_se_command_createriver,"""建立河流"""
+tx_se_command_createocean,"""建立海洋"""
+tx_se_command_createcoast,"""建立海岸"""
+
+tx_se_enum_none,"""無"""
+
+tx_se_deleteObsolete_title, """過時單位通知"""
+tx_se_deleteObsolete_message, """玩家資訊已變更，部分單位對%PLAYER%已不再可用。\n\n下列單位已刪除：\n%UNITLIST%"""

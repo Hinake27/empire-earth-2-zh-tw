@@ -1,0 +1,231 @@
+﻿// Name,Text
+
+// UnNamed Leader Name
+//DO NOT REMOVE THESE!!!!	This is used if a there isn't a leader name for a given branch/epoch range
+//You can change the name in quotes, but don't remove the entry
+tx_leader_unspecified,"""未命名領袖"""
+tx_player_unspecified,"""未命名玩家"""
+
+// German Leader Names
+tx_leader_German_0,"""軍事領袖"""
+tx_leader_German_1,"""帝國領袖"""
+tx_leader_German_2,"""經濟領袖"""
+
+// German Player Names
+tx_player_German_0,"""鄂圖一世"""
+tx_player_German_1,"""俾斯麥"""
+tx_player_German_2,"""興登堡"""
+tx_player_German_3,"""威廉一世"""
+tx_player_German_4,"""腓特烈三世"""
+tx_player_German_5,"""威廉二世"""
+tx_player_German_6,"""馬克西米利安一世"""
+tx_player_German_7,"""查理五世"""
+tx_player_German_8,"""腓特烈一世"""
+
+//English Leader Names
+tx_leader_English_0,"""軍事領袖"""
+tx_leader_English_1,"""帝國領袖"""
+tx_leader_English_2,"""經濟領袖"""
+
+// English Player Names
+tx_player_English_0,"""威廉一世"""
+tx_player_English_1,"""亨利三世"""
+tx_player_English_2,"""理查一世"""
+tx_player_English_3,"""克倫威爾"""
+tx_player_English_4,"""查理二世"""
+tx_player_English_5,"""維多利亞"""
+tx_player_English_6,"""瑪麗一世"""
+tx_player_English_7,"""伊莉莎白一世"""
+tx_player_English_8,"""喬治五世"""
+
+//Roman Leader Names
+tx_leader_Roman_0,"""軍事領袖"""
+tx_leader_Roman_1,"""帝國領袖"""
+tx_leader_Roman_2,"""經濟領袖"""
+
+// Roman Player Names
+tx_player_Roman_0,"""凱撒"""
+tx_player_Roman_1,"""奧古斯都"""
+tx_player_Roman_2,"""哈德良"""
+tx_player_Roman_3,"""圖拉真"""
+tx_player_Roman_4,"""克勞狄烏斯"""
+tx_player_Roman_5,"""提比略"""
+tx_player_Roman_6,"""維斯帕先"""
+tx_player_Roman_7,"""提圖斯"""
+tx_player_Roman_8,"""卡利古拉"""
+
+// American Leader Names
+tx_leader_American_0,"""軍事領袖"""
+tx_leader_American_1,"""帝國領袖"""
+tx_leader_American_2,"""經濟領袖"""
+
+// American Player Names
+tx_player_American_0,"""G．華盛頓"""
+tx_player_American_1,"""T．羅斯福"""
+tx_player_American_2,"""A．漢密爾頓"""
+tx_player_American_3,"""J．亞當斯"""
+tx_player_American_4,"""A．林肯"""
+tx_player_American_5,"""T．傑佛遜"""
+tx_player_American_6,"""A．詹森"""
+tx_player_American_7,"""F．皮爾斯"""
+tx_player_American_8,"""J．泰勒"""
+
+// Greek Leader Names
+tx_leader_Greek_0,"""軍事領袖"""
+tx_leader_Greek_1,"""帝國領袖"""
+tx_leader_Greek_2,"""經濟領袖"""
+
+// Greek Player Names
+tx_player_Greek_0,"""列奧尼達"""
+tx_player_Greek_1,"""伯里克里斯"""
+tx_player_Greek_2,"""皮洛士"""
+tx_player_Greek_3,"""色諾芬"""
+tx_player_Greek_4,"""阿里斯提德"""
+tx_player_Greek_5,"""狄摩西尼"""
+tx_player_Greek_6,"""米提亞德"""
+tx_player_Greek_7,"""梭倫"""
+tx_player_Greek_8,"""亞西比德"""
+
+// Korean Leader Names
+tx_leader_Korean_0,"""軍事領袖"""
+tx_leader_Korean_1,"""帝國領袖"""
+tx_leader_Korean_2,"""經濟領袖"""
+
+// Korean Player Names
+tx_player_Korean_0,"""姜弘立"""
+tx_player_Korean_1,"""光海君"""
+tx_player_Korean_2,"""世宗"""
+tx_player_Korean_3,"""王暠"""
+tx_player_Korean_4,"""李子春"""
+tx_player_Korean_5,"""李舜臣"""
+tx_player_Korean_6,"""不花"""
+tx_player_Korean_7,"""可敦"""
+tx_player_Korean_8,"""赫居世"""
+
+// Japanese Leader Names
+tx_leader_Japanese_0,"""軍事領袖"""
+tx_leader_Japanese_1,"""帝國領袖"""
+tx_leader_Japanese_2,"""經濟領袖"""
+
+// Japanese Player Names
+tx_player_Japanese_0,"""神武天皇"""
+tx_player_Japanese_1,"""明治天皇"""
+tx_player_Japanese_2,"""德川"""
+tx_player_Japanese_3,"""聖德太子"""
+tx_player_Japanese_4,"""朱雀天皇"""
+tx_player_Japanese_5,"""村上天皇"""
+tx_player_Japanese_6,"""伏見天皇"""
+tx_player_Japanese_7,"""靈元天皇"""
+tx_player_Japanese_8,"""孝明天皇"""
+
+// Chinese Leader Names
+tx_leader_Chinese_0,"""軍事領袖"""
+tx_leader_Chinese_1,"""帝國領袖"""
+tx_leader_Chinese_2,"""經濟領袖"""
+
+// Chinese Player Names
+tx_player_Chinese_0,"""劉邦"""
+tx_player_Chinese_1,"""曹奐"""
+tx_player_Chinese_2,"""孫亮"""
+tx_player_Chinese_3,"""司馬衷"""
+tx_player_Chinese_4,"""蕭賾"""
+tx_player_Chinese_5,"""陳頊"""
+tx_player_Chinese_6,"""元朗"""
+tx_player_Chinese_7,"""拓跋濬"""
+tx_player_Chinese_8,"""溥儀"""
+
+// Egyptian Leader Names
+tx_leader_Egyptian_0,"""軍事領袖"""
+tx_leader_Egyptian_1,"""帝國領袖"""
+tx_leader_Egyptian_2,"""經濟領袖"""
+
+// Egyptian Player Names
+tx_player_Egyptian_0,"""古夫"""
+tx_player_Egyptian_1,"""印何闐"""
+tx_player_Egyptian_2,"""阿蒙霍特普"""
+tx_player_Egyptian_3,"""圖特摩斯"""
+tx_player_Egyptian_4,"""塞提"""
+tx_player_Egyptian_5,"""拉美西斯"""
+tx_player_Egyptian_6,"""托勒密"""
+tx_player_Egyptian_7,"""克麗奧佩特拉"""
+tx_player_Egyptian_8,"""圖坦卡門"""
+
+// Turkish Leader Names
+tx_leader_Turkish_0,"""軍事領袖"""
+tx_leader_Turkish_1,"""帝國領袖"""
+tx_leader_Turkish_2,"""經濟領袖"""
+
+// Turkish Player Names
+tx_player_Turkish_0,"""蘇庇路里烏瑪"""
+tx_player_Turkish_1,"""蘇萊曼一世"""
+tx_player_Turkish_2,"""阿爾普．阿爾斯蘭"""
+tx_player_Turkish_3,"""馬利克沙"""
+tx_player_Turkish_4,"""圖赫里勒．貝格"""
+tx_player_Turkish_5,"""鄂圖曼"""
+tx_player_Turkish_6,"""穆拉德一世"""
+tx_player_Turkish_7,"""恩維爾帕夏"""
+tx_player_Turkish_8,"""錫南"""
+
+// Babylonian Leader Names
+tx_leader_Babylonian_0,"""軍事領袖"""
+tx_leader_Babylonian_1,"""帝國領袖"""
+tx_leader_Babylonian_2,"""經濟領袖"""
+
+// Babylonian Player Names
+tx_player_Babylonian_0,"""那波那薩爾"""
+tx_player_Babylonian_1,"""阿米爾－馬爾杜克"""
+tx_player_Babylonian_2,"""辛那赫里布"""
+tx_player_Babylonian_3,"""亞述巴尼拔"""
+tx_player_Babylonian_4,"""尼布甲尼撒"""
+tx_player_Babylonian_5,"""那波尼德"""
+tx_player_Babylonian_6,"""漢摩拉比"""
+tx_player_Babylonian_7,"""以撒哈頓"""
+tx_player_Babylonian_8,"""伯沙撒"""
+
+// Inca Leader Names
+tx_leader_Inca_0,"""軍事領袖"""
+tx_leader_Inca_1,"""帝國領袖"""
+tx_leader_Inca_2,"""經濟領袖"""
+
+// Inca Player Names
+tx_player_Inca_0,"""阿塔瓦爾帕"""
+tx_player_Inca_1,"""曼科．卡帕克"""
+tx_player_Inca_2,"""辛奇．羅卡"""
+tx_player_Inca_3,"""維拉科查"""
+tx_player_Inca_4,"""帕查庫蒂"""
+tx_player_Inca_5,"""瓦伊納．卡帕克"""
+tx_player_Inca_6,"""亞瓦爾．瓦卡克"""
+tx_player_Inca_7,"""略克．尤潘基"""
+tx_player_Inca_8,"""卡帕克．尤潘基"""
+
+// Aztec Leader Names
+tx_leader_Aztec_0,"""軍事領袖"""
+tx_leader_Aztec_1,"""帝國領袖"""
+tx_leader_Aztec_2,"""經濟領袖"""
+
+// Aztec Player Names
+tx_player_Aztec_0,"""阿卡馬皮奇特利"""
+tx_player_Aztec_1,"""維齊利維特爾"""
+tx_player_Aztec_2,"""奇馬爾波波卡"""
+tx_player_Aztec_3,"""伊茨科阿特爾"""
+tx_player_Aztec_4,"""阿哈亞卡特爾"""
+tx_player_Aztec_5,"""蒂索克"""
+tx_player_Aztec_6,"""阿維佐特爾"""
+tx_player_Aztec_7,"""奎特拉瓦克"""
+tx_player_Aztec_8,"""夸烏特莫克"""
+
+// Mayan Leader Names
+tx_leader_Mayan_0,"""軍事領袖"""
+tx_leader_Mayan_1,"""帝國領袖"""
+tx_leader_Mayan_2,"""經濟領袖"""
+
+// Mayan Player Names
+tx_player_Mayan_0,"""雅克斯．庫克．莫"""
+tx_player_Mayan_1,"""塔赫．昌．阿赫"""
+tx_player_Mayan_2,"""巴加爾"""
+tx_player_Mayan_3,"""薩克－庫克"""
+tx_player_Mayan_4,"""卡維爾"""
+tx_player_Mayan_5,"""坎－艾克"""
+tx_player_Mayan_6,"""昌－巴魯姆"""
+tx_player_Mayan_7,"""阿赫．卡考"""
+tx_player_Mayan_8,"""查克．巴蘭"""

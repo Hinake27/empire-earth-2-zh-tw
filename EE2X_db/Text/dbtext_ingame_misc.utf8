@@ -1,0 +1,40 @@
+﻿// NAME,TEXT
+// Region power verbose tooltips,
+text_misc_donotuse,"""零號項目－請勿使用"""
+
+// default player names
+tx_playername_world,"""世界玩家"""
+tx_playername_default,"""玩家%d"""
+
+// player info display strings
+tx_playerinfo_observer,"""（觀戰者）"""
+
+// resource display names (should be named with programmatic res name as suffix),
+text_resource_food,"""食物"""
+text_resource_wood,"""木材"""
+text_resource_stone,"""石材"""
+text_resource_gold,"""黃金"""
+text_resource_tin,"""錫"""
+text_resource_iron,"""鐵"""
+text_resource_saltpeter,"""硝石"""
+text_resource_oil,"""石油"""
+text_resource_uranium,"""鈾"""
+text_resource_techpoints,"""科技點數"""
+text_resource_popcap,"""人口"""
+
+// misc fullmap stuff,
+text_warplans_default,"""戰爭計畫"""
+text_warplans_notsent,"""未傳送"""
+text_warplans_pending,"""等候中"""
+text_warplans_accepted,"""已接受"""
+text_warplans_rejected,"""已拒絕"""
+text_warplans_mixed,"""已拒絕"""
+text_warplans_notrecipient,"""非收件人"""
+text_warplans_rename,"""重新命名戰爭計畫："""
+text_warplans_addlabel,"""新增標籤："""
+text_warplans_addlabel_desc,"""輸入標籤文字："""
+text_warplans_changelabel,"""變更標籤："""
+text_warplans_changelabel_desc,"""輸入標籤文字："""
+
+// territory stuff
+text_territory_unclaimed,"""無主領土"""

@@ -1,0 +1,77 @@
+﻿// front end widget tooltips for EE2X
+tx_fe_widgettips_donotuse_EE2X,"""@BUG"""
+
+
+tt_fe_mp_status_busy,"""玩家狀態：忙碌"""
+
+// new game settings
+tt_fe_gameset_teamstate,"""隊伍狀態：\n在此選擇進階外交選項。"""
+
+tt_fe_teamstate_Normal,"""普通"""
+tt_fe_teamstate_Locked,"""固定隊伍：\n選取此選項後，遊戲中無法透過外交改變起始隊伍分配。"""
+tt_fe_teamstate_SoleSurvivor,"""唯一倖存者：\n唯一倖存者規定只能有一位玩家獲勝。可以在遊戲設定時組隊，遊戲中也可以結盟，但當只剩一支隊伍時，隊員會自動彼此為敵。之後可以再締結新的同盟，直到只剩兩位玩家為止。"""
+tt_fe_teamstate_Fealty,"""臣屬：\n玩家可以要求彼此臣服。領主可以控制附庸的軍事單位，並可隨時將附庸逐出遊戲。領主也可分得附庸採集的一部分資源。"""
+
+// Native tribes tooltips
+tt_fe_NT_amount_None,"""無：\n本場遊戲沒有原住民部落。"""
+tt_fe_NT_amount_Some,"""少量：\n本場遊戲會有1-3個原住民部落。"""
+tt_fe_NT_amount_Many,"""大量：\n本場遊戲會有3-5個原住民部落。"""
+tt_fe_NT_diff,"""本場遊戲中原住民部落的難度設定。"""
+tt_fe_NT_armySize,"""本場遊戲中原住民部落的起始軍隊規模。"""
+
+// custom civs allowed tooltip
+tt_fe_allowCCivs,"""勾選後，所有玩家都可以使用自己建立的自訂文明。"""
+
+// Victory Condition tips
+tt_fe_vcond_terrhs_st,"""起始領土：\n選取此選項後，玩家的起始領土會被選為熱點。"""
+
+tt_fe_gametype_LoadToWGame,"""載入拉鋸戰存檔"""
+
+tt_fe_ToW_maps,"""戰線中的地圖數量。"""
+tt_fe_ToW_battles,"""本場戰爭最多進行的戰役數。"""
+tt_fe_gametype_TugOfWar,"""拉鋸戰：\n打一場史詩規模的戰爭，爭取真正的勝利。兩支隊伍會在不同地圖上進行一連串對戰。"""
+
+tt_fe_ToW_Battle_but,"""戰役 %d\n按一下查看此戰役的統計"""
+
+// Resource distribution (asymmetrical)
+tt_fe_mapset_res_Asymmetrical,"""不對稱：\n一般資源（石材、黃金、食物、木材）的配置方式同「隨機」，特殊資源則以半隨機方式配置。玩家的起始領土不一定包含所有特殊資源。"""
+
+// Custom Quick Start
+tt_fe_cqstart_name,"""此快速開始部隊的名稱"""
+tt_fe_cqstart_unit_amt,"""成本：%d"""
+tt_fe_cqstart_unit_family,"""\n時代%EPOCH%的%NUMBEROFUNITS%個%UNITNAME%"""
+tt_fe_cqstart_epoch,"""單位依此時代顯示"""
+tt_fe_cqstart_civ,"""選擇要與此部隊搭配的文明。這不影響部隊的表現，相關圖示組會換成你在遊戲中選擇的文明。"""
+
+tt_fe_cqstart_min_units,"""\n最少須購買%MIN%個"""
+
+tt_fe_cqstart_Advanced,"""小型：\n此設定給予足夠的點數，可組建相當於預設小型快速開始軍隊的起始部隊。"""
+tt_fe_cqstart_Large,"""中型：\n此設定給予足夠的點數，可組建相當於預設中型快速開始軍隊的起始部隊。"""
+tt_fe_cqstart_Huge,"""大型：\n此設定給予足夠的點數，可組建相當於預設大型快速開始軍隊的起始部隊。"""
+tt_fe_cqstart_EditAll,"""全部編輯：\n在此模式下，你同時編輯所有規模。畫面顯示小型，但每新增一個單位，中型會增加2個，大型增加3個。"""
+
+tt_fe_cqsfilter_Land,"""陸：\n只檢視並挑選陸上單位與建築加入部隊。"""
+tt_fe_cqsfilter_Naval,"""海：\n只檢視並挑選海上單位與建築加入部隊。"""
+tt_fe_cqsfilter_Air,"""空：\n只檢視並挑選空中單位與建築加入部隊。"""
+tt_fe_cqsfilter_All,"""全部：\n檢視並挑選陸、海、空的單位與建築加入部隊。"""
+
+
+////////////////////////////////
+// Custom Civ editor tooltips
+
+tt_fe_cciv_techs_dis_flagged,"""<color Red>此科技一律必須自動研發，因此無法選取或取消選取。</color>"""
+tt_fe_cciv_techs_dis_tooMany,"""<color Red>你在此時代已選了%MAXTECHS%項科技，無法再選更多。</color>"""
+
+// quick start combo on Create Game panel
+tt_fe_gameset_qstart_none,"""無：\n啟用此選項後，只能設定每位玩家的起始市民數量。"""
+
+// Stats screen tooltips
+tt_stats_d_vassals,"""附庸：此玩家擁有的附庸數量。"""
+tt_stats_d_fealty,"""宣誓效忠：此玩家宣誓效忠的時間。"""
+tt_stats_misc_heroes,"""英雄：此玩家擁有的英雄數量。"""
+tt_stats_misc_armies,"""組建軍隊：此玩家組建的軍隊數量。"""
+
+tt_stats_vassal_icon,"""%VASSALNAME%\n%TIME%"""
+tt_stats_liege_icon,"""%LIEGENAME%\n%TIME%"""
+
+tt_stats_nativetribe_icon,"""%NAME%\n%POWER%\n%TIME%"""

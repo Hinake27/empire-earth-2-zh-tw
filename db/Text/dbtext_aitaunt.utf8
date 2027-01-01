@@ -1,0 +1,192 @@
+﻿// NAME,TEXT
+
+// Human player has sent multiple alliances requests to same AI player over a short period of time.
+// Standard AI Personality
+text_ai_repeatalliance,"""躲避球分隊的時候，你一定是最後一個被挑走的吧？"""
+// Aggressive AI Personality
+text_ai_repeatalliance2,"""你是怎樣？跳針的唱片嗎？快滾啦！"""
+// Defensive AI Personality
+text_ai_repeatalliance3,"""又來提結盟？！我說了──我在考慮！"""
+
+// Human player sends a treaty request to an AI player with whom he had previously broken a treaty.  
+// Standard AI Personality
+text_ai_traitoralliance,"""我不會再上當了，你這個叛徒！"""
+// Aggressive AI Personality
+text_ai_traitoralliance1,"""背後捅刀的傢伙！我寧可跟一群狒狒結盟！"""
+// Defensive AI Personality
+text_ai_traitoralliance2,"""上當一次，錯在你；上當兩次，錯在我。我不會再被耍了。"""
+
+// Human player sends a treaty request to an AI player who already has allies and doesn’t need any more.
+// Standard AI Personality
+text_ai_unneededalliance,"""把你那可憐的服務賣給別人吧。我們這裡滿員了。"""
+// Aggressive AI Personality
+text_ai_unneededalliance1,"""我？跟「你」結盟？！哈哈哈哈哈哈！"""
+// Defensive AI Personality
+text_ai_unneededalliance2,"""為什麼？圖什麼？我能從中得到什麼，是其他盟友沒給我的？"""
+
+// AI player accepts human players treaty request because the AI was bribed with resources or units.
+// Standard AI Personality
+text_ai_bribedalliance,"""你或許不是最強的盟友，不過勉強湊合吧。"""
+// Aggressive AI Personality
+text_ai_bribedalliance1,"""這份禮物還算像樣，我願與你結盟。"""
+// Defensive AI Personality
+text_ai_bribedalliance2,"""感謝你的進貢。看來我們會有共同的未來。"""
+
+// AI player accepts human players treaty request even though he broke previous treaties because it was bribed with resources or units.
+// Standard AI Personality
+text_ai_bribedtraitoralliance,"""我不太信任你，不過你開的價碼夠好。我們算是同一隊了。暫時是。"""
+// Aggressive AI Personality
+text_ai_bribedtraitoralliance1,"""我接受你的提議……但我會盯著你。敢輕舉妄動，我就把你碾碎……"""
+// Defensive AI Personality
+text_ai_bribedtraitoralliance2,"""我們接受你的條約……但你還沒贏得我們的信任。"""
+
+// AI player accepts human players treaty request.
+// Standard AI Personality
+text_ai_successfulalliance,"""你看起來很有一套，我加入你。"""
+// Aggressive AI Personality
+text_ai_successfulalliance1,"""哈！我們攜手就能粉碎敵人！"""
+// Defensive AI Personality
+text_ai_successfulalliance2,"""很高興我們達成共識。聯手之後，我們會更強大。"""
+
+// AI player rejects human players treaty request.
+// Standard AI Personality
+text_ai_unsuccessfulalliance,"""你想交朋友？不用了，謝謝，我朋友已經夠多了。"""
+// Aggressive AI Personality
+text_ai_unsuccessfulalliance1,"""我們兩個帝國之間不會有任何同盟……至少現在不會。"""
+// Defensive AI Personality
+text_ai_unsuccessfulalliance2,"""我們還沒準備好考慮與任何人結盟。以後再說吧。"""
+
+// AI player cannot meet the tribute request for a treaty.
+// Standard AI Personality
+text_ai_nocashalliancefailure,"""你瘋了嗎？！你看看……我的金庫又不是資源多到滿出來。"""
+// Aggressive AI Personality
+text_ai_nocashalliancefailure1,"""你的要求太過分了。"""
+// Defensive AI Personality
+text_ai_nocashalliancefailure2,"""這筆數目我付不起……但別以為這代表我很弱……"""
+
+// AI player offers to surrender to human player.
+// Standard AI Personality
+text_ai_surrenderrequest,"""你打敗我了！請接受我的投降。"""
+// Aggressive AI Personality
+text_ai_surrenderrequest1,"""居然敗在你這種貨色手上？！真是太丟臉了，但我願意投降……"""
+// Defensive AI Personality
+text_ai_surrenderrequest2,"""我謹向你獻上降書。"""
+
+// Human player breaks treaty with AI player.
+// Standard AI Personality
+text_ai_brokealliance,"""你這背信棄義的卑鄙小人，背叛我，你休想活命！"""
+// Aggressive AI Personality
+text_ai_brokealliance1,"""叛教者！騙子！猶大！我要為此把你碾碎！"""
+// Defensive AI Personality
+text_ai_brokealliance2,"""什麼？我做了什麼？好啊……那你就小心背後。"""
+
+// taunt when AI decides to betray you
+// Standard AI Personality
+text_ai_betraysyou,"""我看我得找些更好的朋友了。你根本算不上盟友！"""
+// Aggressive AI Personality
+text_ai_betraysyou1,"""我受夠這個同盟了，你什麼有用的東西都沒給我。"""
+// Defensive AI Personality
+text_ai_betraysyou2,"""希望我不會後悔，但我沒辦法再留在你這一隊了。"""
+
+
+// AI player accepts war plan from human player.
+// Standard AI Personality
+text_ai_acceptedwarplan,"""好主意，我馬上到。"""
+// Aggressive AI Personality
+text_ai_acceptedwarplan1,"""有意思的戰術，朋友……我看看能幫上什麼忙。"""
+// Defensive AI Personality
+text_ai_acceptedwarplan2,"""你要我……往那邊走？呃，好吧……行。"""
+
+// Allied AI player rejects war plan from human player.
+// Standard AI Personality
+text_ai_rejectedwarplan,"""呃。不要。我不覺得可行。"""
+// Aggressive AI Personality
+text_ai_rejectedwarplan1,"""你在開玩笑吧……想別的辦法，我不會派部隊走那邊……"""
+// Defensive AI Personality
+text_ai_rejectedwarplan2,"""你的計畫有破綻，朋友。想到新的再告訴我。"""
+
+// Neutral or Hostile AI player rejects war plan from human player.
+// Standard AI Personality
+text_ai_rejectedwarplanenemy,"""喂～～我們在「打仗」耶，蠢蛋……我才不會把部隊派到你指定的地方！"""
+// Aggressive AI Personality
+text_ai_rejectedwarplanenemy1,"""哈！「你」要「我」替「你」打仗！哈！"""
+// Defensive AI Personality
+text_ai_rejectedwarplanenemy2,"""不，我不這麼想。我現在有自己的事要忙。"""
+
+// Human player captures territory from AI player.
+// Standard AI Personality
+text_ai_capturedterritory,"""你以為搶得走我的土地？等著瞧，你給我等著瞧……"""
+// Aggressive AI Personality
+text_ai_capturedterritory1,"""很好。不過你確定守得住嗎？"""
+// Defensive AI Personality
+text_ai_capturedterritory2,"""好吧。行。那塊領土給你，反正也不是什麼好地方。"""
+
+// Human player captures a building from AI player.
+// Standard AI Personality
+text_ai_capturedbuilding,"""你是不會自己蓋房子嗎？"""
+// Aggressive AI Personality
+text_ai_capturedbuilding1,"""你竟敢奪走我的建築物？你會為此付出代價，蠢貨！"""
+// Defensive AI Personality
+text_ai_capturedbuilding2,"""你幹嘛要搶我的建築物？"""
+
+// Human player wins a crown.  Allied AI player responds.
+// Standard AI Personality
+text_ai_winscrown_allied,"""王冠贏得漂亮，朋友！"""
+// Aggressive AI Personality
+text_ai_winscrown_allied1,"""太好了！現在沒有任何東西擋得住我們！"""
+// Defensive AI Personality
+text_ai_winscrown_allied2,"""喔，很好！拿下王冠能壯大我們的聲勢。"""
+
+// Human player wins a crown.  Neutral\Hostile AI player responds.
+// Standard AI Personality
+text_ai_winscrown,"""哼，我們倒要看看拿下那頂王冠對你有沒有用……"""
+// Aggressive AI Personality
+text_ai_winscrown1,"""啊，原來你還是有兩把刷子嘛……很好，這樣我的勝利會更加甜美……"""
+// Defensive AI Personality
+text_ai_winscrown2,"""贏得一頂王冠，可不保證你就能獲勝。"""
+
+// Human player advances an epoch.  Allied AI Player responds.
+// Standard AI Personality
+text_ai_advancesepoch_allied,"""繼續保持！"""
+// Aggressive AI Personality
+text_ai_advancesepoch_allied1,"""啊哈！又有更多科技可以拿來對付那些可憐蟲了！"""
+// Defensive AI Personality
+text_ai_advancesepoch_allied2,"""很好，恭喜你！你儘管享受新科技的好處，我們會繼續守好防線！"""
+
+// Human player advances an epoch.  Neutral\Hostile AI Player responds.
+
+// These are if the Player is AHEAD of the AI
+// Standard AI Personality
+text_ai_advancesepochahead,"""時代進步不保證勝利……你得懂得怎麼運用。"""
+// Aggressive AI Personality
+text_ai_advancesepochahead1,"""我喜歡挑戰，朋友，我的士兵正等不及要把你的文明碾成灰燼！"""
+// Defensive AI Personality
+text_ai_advancesepochahead2,"""你現在也許領先，但我追上來了！"""
+
+// These are if the Player epochs up and is BEHIND the AI
+// Standard AI Personality
+text_ai_advancesepochbehind,"""看來你還是落後一點啊，我反應遲鈍的朋友！"""
+// Aggressive AI Personality
+text_ai_advancesepochbehind1,"""你還停在那個時代？加把勁啊，慢郎中！"""
+// Defensive AI Personality
+text_ai_advancesepochbehind2,"""你永遠追不上我啦！"""
+
+// These are if the Player epochs up and is now EVEN WITH the AI
+// Standard AI Personality
+text_ai_advancesepocheven,"""你終於追上我了，嗯？花得可真久。"""
+// Aggressive AI Personality
+text_ai_advancesepocheven1,"""我們現在或許處在同一個時代，但我還是比較厲害的玩家！"""
+// Defensive AI Personality
+text_ai_advancesepocheven2,"""你怎麼追上我的？"""
+
+// Random taunts from AI.
+text_ai_timetick,"""聽到那可怕的隆隆聲了嗎？那是我來找你了……哈哈哈！"""
+text_ai_timetick2,"""要不要現在就投降？可以省得你吃我為你準備的那場恥辱慘敗。"""
+text_ai_timetick3,"""你蓋的小帝國還不錯嘛……可惜禁不起時間的考驗！"""
+text_ai_timetick4,"""你很快就會嘗到我大軍的怒火。"""
+text_ai_timetick5,"""你以為你的軍隊擋得住我嗎？"""
+text_ai_timetick6,"""你當初應該開啟作弊碼的……那是你唯一能贏我的機會！"""
+text_ai_timetick7,"""哇，你看起來真的很懂自己在做什麼……才怪！"""
+text_ai_timetick8,"""你的名字會被世人記住……記住你是個「魯蛇」！"""
+text_ai_timetick9,"""我不會對你手下留情！"""
+text_ai_timetick10,"""你知道嗎，這麼厲害真的很辛苦……喔，對喔……你哪會知道。"""

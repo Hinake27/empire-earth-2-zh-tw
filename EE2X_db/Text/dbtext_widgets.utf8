@@ -1,0 +1,24 @@
+﻿// NAME,TEXT
+fe_map_small,"""小型 - 130 x 130"""
+fe_map_medium,"""中型 - 250 x 250"""
+fe_map_large,"""大型 - 400 x 400"""
+fe_map_huge,"""超大 - 500 x 500"""
+
+fe_resources_tournamentlow,"""錦標賽－少量"""
+fe_resources_tournamentdef,"""錦標賽－防禦"""
+fe_resources_standardlow,"""標準－少量"""
+fe_resources_standardhigh,"""標準－大量"""
+fe_resources_deathmatch,"""死鬥"""
+
+fe_teamname_1,"""1"""
+fe_teamname_2,"""2"""
+fe_teamname_3,"""3"""
+fe_teamname_4,"""4"""
+
+fe_gamespeed_slow,"""慢"""
+fe_gamespeed_normal,"""普通"""
+fe_gamespeed_fast,"""快"""
+fe_gamespeed_veryfast,"""非常快"""
+
+fullscreen_warplan_col0,"""名稱"""
+fullscreen_warplan_col1,"""狀態"""

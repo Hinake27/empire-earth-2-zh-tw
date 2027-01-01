@@ -1,0 +1,29 @@
+﻿// NAME,TEXT
+
+// Voice chat
+tx_ket_VoiceChat_toggle,"""開啟／關閉語音聊天麥克風"""
+
+// Warplan control groups
+tx_key_warplans_CGroup_1,"""選取編隊1"""
+tx_key_warplans_CGroup_2,"""選取編隊2"""
+tx_key_warplans_CGroup_3,"""選取編隊3"""
+tx_key_warplans_CGroup_4,"""選取編隊4"""
+tx_key_warplans_CGroup_5,"""選取編隊5"""
+tx_key_warplans_CGroup_6,"""選取編隊6"""
+tx_key_warplans_CGroup_7,"""選取編隊7"""
+tx_key_warplans_CGroup_8,"""選取編隊8"""
+tx_key_warplans_CGroup_9,"""選取編隊9"""
+tx_key_warplans_CGroup_0,"""選取編隊0"""
+
+tx_key_warplans_CGroupAdd_1,"""將編隊1加入選取"""
+tx_key_warplans_CGroupAdd_2,"""將編隊2加入選取"""
+tx_key_warplans_CGroupAdd_3,"""將編隊3加入選取"""
+tx_key_warplans_CGroupAdd_4,"""將編隊4加入選取"""
+tx_key_warplans_CGroupAdd_5,"""將編隊5加入選取"""
+tx_key_warplans_CGroupAdd_6,"""將編隊6加入選取"""
+tx_key_warplans_CGroupAdd_7,"""將編隊7加入選取"""
+tx_key_warplans_CGroupAdd_8,"""將編隊8加入選取"""
+tx_key_warplans_CGroupAdd_9,"""將編隊9加入選取"""
+tx_key_warplans_CGroupAdd_0,"""將編隊0加入選取"""
+
+

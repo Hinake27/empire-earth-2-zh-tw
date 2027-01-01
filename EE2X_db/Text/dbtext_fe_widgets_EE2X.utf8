@@ -1,0 +1,191 @@
+﻿// front end widgets text for EE2X
+tx_fe_widgets_donotuse_EE2X,"""@BUG"""
+
+// Lighting detail on options screen
+tx_fe_optvid_lightdetail,"""光照細節："""
+
+// Single Player Screen addition
+tx_fe_sp_playtowgame,"""載入拉鋸戰存檔"""
+
+
+// new game settings
+tx_fe_gameset_teamstate,"""隊伍狀態："""
+
+tx_fe_progress_sk_stgame_ts,"""隊伍狀態：%VALUE%"""
+
+// Native tribes widgets
+tx_fe_gameset_NativeTribes,"""原住民部落"""
+tx_fe_gameset_NT_amount,"""數量："""
+tx_fe_gameset_NT_diff,"""難度："""
+tx_fe_gameset_NT_armySize,"""部隊規模："""
+tx_fe_gameset_NT_exactAmount,"""指定部落數："""
+
+// allow custom civs checkbox
+tx_fe_gameset_allowCCivs,"""允許自訂文明"""
+
+// Victory Condition stuff
+tx_fe_vcond_terrhs_st,"""起始領土："""
+
+// Tools Screen:
+tx_fe_toolsScreen_civEditor,"""文明編輯器"""
+tx_fe_toolsScreen_qStartEditor,"""起始部隊編輯器"""
+tx_fe_toolsScreen_mapEditor,"""地圖編輯器"""
+
+// Tug Of War
+tx_fe_ToW_title,"""拉鋸戰"""
+tx_fe_ToW_save,"""儲存戰爭"""
+tx_fe_ToW_quit,"""退出戰爭"""
+tx_fe_ToW_forces,"""選擇部隊"""
+tx_fe_ToW_battleCount,"""已打戰役：%d / %d"""
+
+tx_fe_gametype_savedtow,"""載入拉鋸戰"""
+
+tx_fe_ToW_rope,"""戰線"""
+tx_fe_ToW_timeline,"""時間軸"""
+
+// timeline labels
+tx_fe_ToW_map,"""地圖"""
+tx_fe_ToW_battle,"""戰役"""
+
+
+tx_fe_vcond_ToW_maps,"""地圖數："""
+tx_fe_vcond_ToW_battles,"""戰役上限："""
+
+tx_fe_towforces_title,"""選擇部隊"""
+tx_fe_towforces_clear,"""清除"""
+tx_fe_towforces_done,"""完成"""
+
+tx_fe_towforces_points,"""可用點數："""
+tx_fe_towforces_help,"""在可購買區按左鍵，為軍隊購買援軍；在已購買區按左鍵移除。按住 Shift 可一次增減五個。這些部隊會加入上一場戰役倖存的英雄與領袖。"""
+
+tx_fe_towforces_heroes,"""英雄與領袖"""
+
+// save load dialog stuff for ToW
+tx_fe_savegame_title_ToW,"""儲存拉鋸戰遊戲"""
+
+
+// Endgame stats screen - flags pane
+tx_fe_eg_flags,"""旗幟"""
+tx_fe_eg_statsflags,"""旗幟"""
+
+///////////////////////
+// Custom Quick Start
+tx_fe_cqstart_title,"""建立自訂快速開始"""
+tx_fe_cqstart_save,"""儲存"""
+tx_fe_cqstart_load,"""載入"""
+tx_fe_cqstart_clear,"""清除"""
+tx_fe_cqstart_loadBuiltIn,"""載入內建"""
+
+tx_fe_cqstart_available,"""可選部隊"""
+tx_fe_cqstart_purchased,"""已購部隊"""
+
+tx_fe_cqstart_All,"""全部編輯"""
+
+tx_fe_qstart_custom,"""載入自訂"""
+tx_fe_qstart_default,"""預設"""
+
+// for when you've selected custom quickstart in the quickstart choose forces screen
+tx_fe_qstart_customtitle,"""自訂快速開始"""
+
+tx_fe_qstart_extrapts_start,"""你還有未使用的點數："""
+tx_fe_qstart_extrapts_end,"""確定要儲存嗎？"""
+
+tx_fe_cqstart_landlbl,"""陸："""
+tx_fe_cqstart_sealbl,"""海："""
+tx_fe_cqstart_airlbl,"""空："""
+
+tx_fe_cqstart_empiretype,"""選擇帝國類型："""
+tx_fe_cqstart_forcecomp,"""選擇部隊編成："""
+
+tx_fe_cqstart_size,"""選擇快速開始軍隊規模："""
+tx_fe_cqstart_cancel,"""取消"""
+tx_fe_cqstart_ok,"""確定"""
+
+tx_fe_cqstart_help,"""標有星號的單位是單位系列，會依遊戲的起始時代變成不同單位。必須以特定的組合數量購買，數量可在提示中查看。"""
+
+
+
+///////////////////////
+// EAX Settings
+tx_fe_optaud_eax,"""EAX"""
+
+// VoiceChat settings
+tx_fe_optaud_voicechat,"""啟用語音聊天"""
+tx_fe_optaud_voicechat_mute,"""自動靜音"""
+tx_fe_optaud_voicechat_vol,"""語音聊天音量"""
+tx_fe_optaud_voicechat_gain,"""語音聊天增益"""
+
+
+///////////////////////
+// Custom Civ editor
+
+// civ options
+tx_fe_cciv_main,"""文明資訊："""
+//tx_fe_cciv_name,"""Name:"""
+tx_fe_cciv_displayName,"""名稱："""
+tx_fe_cciv_region,"""地區："""
+tx_fe_cciv_attributes,"""文明特性："""
+tx_fe_cciv_attr1,"""文明特性1："""
+tx_fe_cciv_attr2,"""文明特性2："""
+tx_fe_cciv_uniqueUnits,"""獨特單位："""
+tx_fe_cciv_unique_1to5,"""時代1-5："""
+tx_fe_cciv_unique_6to10,"""時代6-10："""
+tx_fe_cciv_unique_11to15,"""時代11-15："""
+tx_fe_cciv_autoResTechs,"""自動研發科技："""
+tx_fe_cciv_autoResTechs_pick,"""剩下%NUMBER%項"""
+tx_fe_cciv_autoResTechs_tt,"""為時代%EPOCH%再選%NUMBER%項科技。"""
+tx_fe_cciv_autoRes_epoch,"""時代："""
+tx_fe_cciv_cityNames,"""城市名稱："""
+tx_fe_cciv_territoryNames,"""領土名稱："""
+tx_fe_cciv_addName,"""新增"""
+tx_fe_cciv_deleteName,"""刪除"""
+
+// buttons
+tx_fe_cciv_save,"""儲存"""
+tx_fe_cciv_load,"""載入"""
+tx_fe_cciv_loadBuiltIn,"""載入內建"""
+tx_fe_cciv_clear,"""清除"""
+tx_fe_cciv_random,"""隨機"""
+tx_fe_playQS,"""快速開始遊戲"""
+
+// untitled civ name
+tx_fe_cciv_name_default,"""未命名自訂文明"""
+
+tx_fe_cciv_unselected,"""未選擇"""
+
+tx_fe_cciv_load_title,"""載入自訂文明"""
+tx_fe_cciv_loadBuiltIn_title,"""載入內建文明"""
+
+tx_fe_cciv_save_title,"""儲存自訂文明"""
+
+tx_fe_creategame_qstart,"""快速開始："""
+tx_fe_creategame_qsnone,"""無"""
+
+tx_fe_cciv_civatt_choose,"""按一下為你的文明選擇特殊特性"""
+tx_fe_cciv_civatt_ok,"""確定"""
+
+// points spent text on force chooser
+tx_fe_forcechooser_ptsspent,"""已用點數：%CURRENT% / %MAX%"""
+
+// Fealty stats
+tx_fe_eg_dipl_vassals,"""附庸"""
+tx_fe_eg_dipl_sworefealty,"""宣誓效忠"""
+tx_fe_eg_dipl_nofealty,""" """
+
+// Heroes stats
+tx_fe_eg_misc_heroes,"""英雄"""
+tx_fe_eg_misc_armiesformed,"""組建軍隊"""
+
+// Quickstart screen
+tx_fe_quickstart,"""快速開始"""
+tx_fe_quickstart_skirmish,"""遭遇戰快速開始"""
+tx_fe_quickstart_mpInternet,"""網路快速開始"""
+tx_fe_quickstart_mpLan,"""區網快速開始"""
+
+tx_fe_skirmish_qs_title,"""單人快速開始"""
+
+tx_fe_qschooser_dialog_ttl,"""自訂快速開始部隊"""
+tx_fe_qschooser_dialog_body,"""要建立自訂起始部隊嗎？\n\n若選擇現在建立，將會離開目前的遊戲。"""
+tx_fe_qschooser_dialog_check,"""不要再顯示此訊息。"""
+
+tx_fe_screentitle_qs,"""快速開始"""

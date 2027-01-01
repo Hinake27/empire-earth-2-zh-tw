@@ -1,0 +1,71 @@
+﻿
+// Scenario Info
+text_scen_m3_name,"""比黃金更珍貴"""
+text_scen_m3_hints,"""> 盡可能多出口貝林礦，這會解鎖任務中的其他內容。把貝林礦卡車開到萊斯科技的市場。\n\n> 避免直接攻打奈洛比。它駐軍眾多、防禦堅固，對主要目標也無關緊要。"""
+text_scen_m3_history,"""馬賽人與新盟友在維多利亞湖畔興旺起來。馬賽的軍力與克瓦菲的科技相得益彰。馬賽土地上發現了蘊藏極豐的新資源貝林礦，許多政府與企業爭相競逐出口權。這勢必左右馬賽人的未來。"""
+tx_fe_prog_EE2X_Maasai3,"""2037年，德國地質學家兼物理學家卡爾．貝爾博士有了驚人發現。他在進行改良磁浮軌道技術的實驗時，在一層岩石中發現一種元素，這層岩石分布於肯亞大部分地區地底，世界其他地方卻幾乎不存在。這種元素後來以這位諾貝爾獎得主之名稱為貝林礦，具有驚人特性：能以極穩定的狀態長期儲存大量動能。這項發現掀起能源產業革命，貪婪的政客與企業總裁紛紛將飢渴的目光投向非洲。\n\n馬賽土地上發現了大量貝林礦。你必須趁布爾克內吉尚未在此地區站穩腳跟，擴張並盡可能搶佔礦床，再把一車車貝林礦出口到萊斯科技的市場。萊斯科技願以技術和軍事裝備換取穩定的貝林礦供應。與環球公司不同，他們無意親自插手奪取採礦作業。\n\n> 你的首要目標是建造第一座貝林礦開採機。"""
+text_scen_m3_date,"""2038年夏"""
+
+// Objectives
+text_scen_m3_pobj1,"""建造貝林礦開採機"""
+text_scen_m3_pobj1_description,"""貝林礦可提煉成強力燃料。在貝林礦床上建造開採機，就會開始採集貝林礦。只要你起始領土的貝林礦床上有開採機，每隔幾分鐘就會產出一批貝林礦，出現在該礦床附近。把卡車送到馬拉拉爾的萊斯科技市場，可獲得資源、單位、科技點數，並解鎖更先進的單位與建築。控制的礦床越多，能送出的貨就越多。"""
+text_scen_m3_pobj2,"""控制6處貝林礦床。"""
+text_scen_m3_pobj2_description,"""我們必須掌控此地區的貝林礦供應，以免環球公司壟斷市場。在礦床上建造開採機即可控制它。"""
+text_scen_m3_pobj3,"""與萊斯科技貿易"""
+text_scen_m3_pobj3_description,"""要打破布爾克內吉對全國的箝制，馬賽人必須在貝林礦貿易上具有競爭力。向萊斯科技公司的市場送出25批貝林礦。"""
+text_scen_m3_sobj1,"""與卡倫金結盟"""
+text_scen_m3_sobj1_description,"""向卡倫金提議結盟，取得他們協助對抗布爾克內吉。"""
+text_scen_m3_sobj2,"""阻止空襲"""
+text_scen_m3_sobj2_description,"""環球公司開始發動空襲干擾我們的行動！若能摧毀或奪取他們的機庫和機場，應可解除這項威脅！"""
+text_scen_m3_dobj1,"""保護巴里迪．哈塔里．尼亞馬"""
+text_scen_m3_dobj1_description,"""若巴里迪．哈塔里．尼亞馬身亡，你就會落敗。"""
+text_scen_m3_dobj2,"""保護酋長達克塔里．邦德．尼亞馬"""
+text_scen_m3_dobj2_description,"""若達克塔里．邦德．尼亞馬身亡，你就會落敗。"""
+text_scen_m3_dobj3,"""保護你的礦場"""
+text_scen_m3_dobj3_description,"""若連續5分鐘沒有控制任何貝林礦床，你就會落敗。"""
+text_scen_m3_dobj4,"""保護克瓦菲人"""
+text_scen_m3_dobj4_description,"""克瓦菲人承諾進一步協助對抗布爾克內吉及其神祕盟友。守護他們的城市中心，否則你們的聯盟將瓦解！"""
+
+// Territories
+txt_m3_Upper_Namanga,"""上納曼加"""
+txt_m3_Upper_Nairobi,"""上奈洛比"""
+
+// Mission text
+text_m3_Barracks,"""你運送貝林礦換得了一項先進科技。現在可以建造兵營。"""
+text_m3_Stable,"""你運送貝林礦換得了一項先進科技。現在可以建造製造廠和戰車。"""
+text_m3_University,"""你運送貝林礦換得了一項先進科技。現在可以建造大學。"""
+text_m3_Mill,"""你運送貝林礦換得了一項先進科技。現在可以建造工廠。"""
+text_m3_Airport,"""你運送貝林礦換得了一項先進科技。現在可以建造機場。"""
+text_m3_Sirit,"""我們的科學家與萊斯科技公司合作，研發出西里特重型轟炸機的設計圖！"""
+text_m3_Fortress,"""你運送貝林礦換得了一項先進科技。現在可以建造要塞。"""
+text_m3_Tech,"""你運送貝林礦換得了萊斯科技的科技點數。"""
+text_m3_Techs,"""現在可以研究先進科技。"""
+text_m3_alpha_Resources,"""你運送貝林礦換得了萊斯科技的資源。"""
+txt_m3_truck_produce,"""一批新的貝林礦已備妥，可以出口了。"""
+txt_kalenjin_troops,"""幾名卡倫金人自願協助我們對抗布爾克內吉人。"""
+txt_recapture_mine,"""奪回一處礦床"""
+txt_mine_spotted,"""我們發現了一處貝林礦床。"""
+text_maasai_trade_status,"""貝林礦交易：%TRADES%"""
+txt_m3_helicopter,"""我們透過與萊斯科技交易取得了直升機。"""
+txt_m3_globo_hurt,"""空襲中斷！"""
+txt_m3_globo_hurt_desc,"""環球公司的空軍設施已被摧毀，再也無法對我們的採礦作業發動空襲。"""
+
+
+tx_m3_lose_mines,"""沒有貝林礦了！"""
+tx_m3_lose_mines_desc,"""失去寶貴的貝林礦場後，馬賽人無力與敵人抗衡。"""
+tx_m3_win,"""勝利！"""
+tx_m3_win_desc,"""掌控了全世界已知最大的貝林礦蘊藏後，馬賽人日益富庶。他們擊敗敵人，實力空前強大。"""
+tx_m3_lose_Kwafi,"""克瓦菲人遭屠殺！"""
+tx_m3_lose_Kwafi_desc,"""克瓦菲人已被消滅，馬賽人統一這片土地的夢想就此破滅！"""
+
+// Narration
+// Intro
+text_m3_cin_intro,"""一年過去了，馬賽人在維多利亞湖畔日漸興盛。克瓦菲酋長告訴馬賽人，當地盛產一種名為貝林礦的新燃料。酋長相信，這種貝林礦有助於確保部族生存。"""
+// Text for lose cinematic for hero death for all scenarios in Maasai1.utf8
+//text_maasai_cin_lose_hero,"""With the death of Baridi Hatari Nyama the Maasai were quickly subjugated.""" 
+// Text for lose cinematic for chief death for first 3 scenarios in Maasai1.utf8
+//text_maasai_cin_lose_chief,"""Without the chief's wise leadership the Maasai were driven from their lands."""
+// Text for lose cinematic "Lose control of Behrinium mine"
+text_m3_cin_resource,"""失去寶貴的貝林礦場後，馬賽人無力與敵人抗衡。"""
+// Text for win cinematic
+text_m3_cin_win,"""馬賽人控制了世界上已知最大的貝林礦藏，從此繁榮興盛。他們擊敗了敵人，比以往任何時候都更強大。"""

@@ -1,0 +1,25 @@
+﻿// ---------------------------------------------------------------------------------------
+//	TECH TREE NAMES - UNITS\BUILDINGS
+// ---------------------------------------------------------------------------------------
+
+// UNIQUE UNITS
+text_UUZulu1_name,"""伊克瓦戰士"""
+text_UUZulu2_name,"""因揚加戰士"""
+text_UUZulu3_name,"""祖魯軍團之角"""
+text_UUMaasai1_name,"""莫拉尼戰士"""
+text_UUMaasai2_name,"""萊朋"""
+text_UUMaasai3_name,"""西里特重型轟炸機"""
+text_UURussian1_name,"""瓦良格戰士"""
+text_UURussian2_name,"""獨角獸榴彈砲"""
+text_UURussian3_name,"""T-90S砲射飛彈戰車"""
+text_UUFrench1_name,"""曼格諾投石機"""
+text_UUFrench2_name,"""胸甲騎兵"""
+text_UUFrench3_name,"""飆風匿蹤戰鬥機"""
+
+
+// WONDERS
+text_wonder_AF_01_name,"""戰士的馬尼亞塔村寨"""
+text_wonder_AF_06_name,"""傑內市場"""
+text_wonder_AF_11_name,"""桑科雷學院"""
+
+

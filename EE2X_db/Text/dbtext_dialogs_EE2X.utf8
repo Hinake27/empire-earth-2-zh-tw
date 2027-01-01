@@ -1,0 +1,8 @@
+﻿// NAME,TEXT
+dbt_ui_donotuse_EE2X,"""零號項目－請勿使用"""
+
+// Modified Text for the Pause panel dialog boxes in Tug of War
+dbt_pausepanel_quit_ToW,"""確定要完全退出這場拉鋸戰遊戲嗎？"""
+dbt_pausepanel_resign_ToW,"""確定要從這場戰役撤退嗎？"""
+dbt_pausepanel_resign_ToW_MP,"""確定要從這場戰役撤退，轉為觀戰者嗎？"""
+dbt_pausepanel_forfeit_ToW,"""確定要放棄這場戰役嗎？"""

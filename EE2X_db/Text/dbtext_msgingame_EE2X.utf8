@@ -1,0 +1,90 @@
+﻿// NAME,TEXT
+msg_ingame_donotuse_EE2X,"""零號項目－請勿使用"""
+
+// hero messages,
+msg_ingame_hero_win,"""你威震四方的%UNITS%大軍中，崛起了一位偉大的英雄！"""
+
+// flag messages
+msg_ig_flag_youwon,"""你贏得了%FLAG%旗幟！"""
+msg_ig_flag_youlost,"""你失去了%FLAG%旗幟。"""
+
+// native tribes messages
+msg_ig_NT_discover,"""你發現了原始部落%TRIBE%！"""
+msg_ig_NT_assimOther,"""%PLAYER%同化了%TRIBE%！"""
+msg_ig_NT_unassimOther,"""%TRIBE%脫離了%PLAYER%！"""
+msg_ig_NT_berserk,"""你激怒了%TRIBE%！"""
+msg_ig_NT_wipedOut,"""%PLAYER%已遭到殲滅！"""
+msg_ig_NT_power_get,"""%TRIBE%賜予你%POWER%：%POWERDESC%！"""
+msg_ig_NT_power_lose,"""%TRIBE%不再賜予你%POWER%。"""
+msg_ig_NT_capture_loot_robber, """我們從%PLAYER%手中奪取了珍貴的資源。"""
+msg_ig_NT_capture_tech_robber,"""我們從%PLAYER%手中奪取了科技。"""
+msg_ig_NT_noleader_warning,"""若沒有領袖坐鎮，%TRIBE%將在%SECONDS%秒後脫離。"""
+msg_ig_NT_leader_return,"""你的領袖歸來，%TRIBE%恢復了忠誠。"""
+
+// native tribes diplomacy messages
+msg_ig_dip_NT_proposal_to,"""已向%PLAYER%提出同化邀請"""
+msg_ig_dip_NT_proposal_to_ret,"""已撤回你向%PLAYER%提出的同化邀請。"""
+msg_ig_dip_NT_proposal_from_ret,"""%PLAYER%撤回了同化反提議。"""
+msg_ig_dip_NT_proposal_to_rej,"""%PLAYER%拒絕了你的同化邀請！"""
+msg_ig_dip_NT_proposal_from_rej,"""你拒絕了%PLAYER%的同化反提議！"""
+msg_ig_dip_NT_proposal_to_acc,"""你同化了%PLAYER%！"""
+msg_ig_dip_NT_proposal_from_acc,"""你同化了%PLAYER%！"""
+msg_ig_dip_NT_prop_to_counter,"""已向%PLAYER%提出同化反提議。"""
+msg_ig_dip_NT_prop_from_counter,"""%PLAYER%對你的同化邀請提出了反提議！"""
+msg_ig_dip_NT_state_changed,"""%PLAYER%現在對你的態度為%STATE%！"""
+
+
+// reinforcements
+msg_ig_reinf_mustchoose,"""關閉此面板前，必須先選擇援軍。"""
+
+// victory conditions
+msg_ig_hotspotterr_hdr,"""熱點領土：%HOTSPOTS%\n"""
+msg_ig_hotspotterr_player,"""%HOTSPOTS%/%TOTAL%"""
+msg_ig_hotstpotterr_count,"""倒數%TIME%"""
+
+// when a player takes a majority of hotspots
+msg_ig_hotspotterr_majclaimed,"""%PLAYER%控制了過半的熱點領土。倒數計時結束時，%PLAYER%將贏得遊戲！"""
+// all hotspots are taken but there's a tie
+msg_ig_hotspotterr_tie,"""所有熱點領土都已有主，但雙方平手。必須佔領過半熱點領土才能獲勝。"""
+// when we have a team instead of a player in control
+msg_ig_hotspotterr_teamname,"""第%NUM%隊"""
+msg_ig_hotspotterr_timerstop,"""已無人掌握過半領土。勝利倒數已停止！"""
+
+// Fealty
+msg_ig_dip_demand_fealty,"""你要向%s 宣誓效忠，還是要求對方效忠？"""
+msg_ig_dip_offer_fealty,"""要接受%s 的要求，向其宣誓效忠嗎？此決定無法反悔！"""
+msg_ig_dip_declare_indep,"""你的宗主已向%PLAYER%宣誓效忠。你可以宣布獨立，或同樣向%PLAYER%效忠。要宣布獨立嗎？選「否」即宣誓效忠。"""
+msg_ig_dip_execute_vassal,"""確定要處決你的附庸嗎？這會將對方完全逐出本場遊戲。"""
+msg_ig_dip_fealty_demanded,"""%s 要求我們效忠與服從！"""
+msg_ig_dip_fealty_offered,"""%s 願意向我們宣誓效忠！"""
+msg_ig_dip_fealty_rejected,"""%s 決意違抗你傲慢的要求！"""
+msg_ig_dip_fealty_sworn,"""%s 已向你宣誓效忠！"""
+msg_ig_dip_vassal_executed,"""你的主君已剝奪你的權位！"""
+msg_ig_dip_fealty_demand_exp,"""你向%s 提出的效忠要求已過期。"""
+msg_ig_dip_fealty_offer_exp,"""%s 的效忠要求已過期。"""
+msg_ig_dip_offer_response,"""要接受%s 的效忠，收其為附庸嗎？此決定無法反悔！"""
+msg_ig_dip_offer_accepted,"""%s 已接受你的效忠。"""
+msg_ig_dip_offer_rejected,"""%s 決定拒絕你的效忠。"""
+msg_ig_dip_liege_resigned,"""你的宗主已投降。你自由了，不必再向任何人效忠！"""
+msg_ig_dip_liege_lost,"""你的宗主已敗亡。你自由了，不必再向任何人效忠！"""
+
+// text on the buttons in the demand/offer fealty dialog
+msg_ig_dip_fealty_demand,"""要求"""
+msg_ig_dip_fealty_offer,"""提議"""
+
+// fealty diplomacy messages
+msg_ig_to_liege_state_changed,"""%PLAYER%現在對你宗主的態度為%STATE%！"""
+msg_ig_from_liege_state_changed,"""你的宗主現在對%PLAYER%的態度為%STATE%！"""
+msg_ig_liege_changed,"""你現在是%s 的附庸"""
+
+
+// tug of war retreat
+msg_ig_player_retreated_title, """玩家撤退"""
+msg_ig_player_retreated, """%NAME%撤退了！"""
+
+// tribute to neutral player warning
+msg_ig_dip_trib_neutral,"""你正在向中立玩家進貢，確定是本意嗎？"""
+
+
+// tried to make a dead unit supreme leader
+msg_ig_crown_leaderdead,"""該單位已陣亡，無法成為最高領袖。"""

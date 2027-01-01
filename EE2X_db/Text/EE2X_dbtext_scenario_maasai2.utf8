@@ -1,0 +1,104 @@
+﻿// Scenario Info
+text_scen_m2_name,"""新家園"""
+text_scen_m2_hints,""" > 仔細留意巴里迪．哈塔里．尼亞馬和達克塔里．邦德．尼亞馬，他們若陣亡，任務就會失敗。\n\n > 仔細看顧牛群，攻擊可能來自四面八方。\n\n > 可以捕魚取得食物。\n\n > 完成的次要目標越多，下一關可選的援軍就越多。"""
+text_scen_m2_history,"""布爾克內吉部落無端進攻被擊退已過了數月，局勢卻每況愈下。本季雨水極少，夏季勢必乾旱。酋長達克塔里．邦德．尼亞馬召開會議，商討今春的計畫。"""
+tx_fe_prog_EE2X_Maasai2,"""酋長指示兒子巴里迪．哈塔里．尼亞馬帶領牛群離開飽受戰火的舊家園，前往維多利亞湖。路途漫長而危險，但這或許是馬賽人唯一的生路。"""
+text_scen_m2_date,"""2038年春"""
+
+// Objectives --OLD (as of Sep 06)
+// text_scen_m2_pobj1,"""Escort the herd to Eldoret"""
+// text_scen_m2_pobj1_description,"""Lead the herd to Eldoret, stopping at the water for the herd to rest. The herd will follow your shepherds."""
+// text_scen_m2_pobj2,"""Defend the Kwafi"""
+// text_scen_m2_pobj2_description,"""Defend the Kwafi city of Kisumu from the Burkeneji."""
+// text_scen_m2_pobj3,"""Capture all Burkeneji territories"""
+// text_scen_m2_pobj3_description,"""Drive the Burkeneji out of all nearby lands, to end their attacks on us!"""
+// text_scen_m2_dobj1,"""Protect Baridi Hatari Nyama"""
+// text_scen_m2_dobj1_description,"""You will lose if Baridi Hatari Nyama dies."""
+// text_scen_m2_dobj2,"""Protect Chief Daktari Bonde Nyama"""
+// text_scen_m2_dobj2_description,"""You will lose if Daktari Bonde Nyama dies."""
+// text_scen_m2_dobj3,"""Protect the Herd"""
+// text_scen_m2_dobj3_description,"""You will lose if more than half of the herd or all of the herders are killed."""
+// text_scen_m2_dobj4,"""Protect the Kwafi city center"""
+// text_scen_m2_dobj4_description,"""You will lose if the Kwafi city center is destroyed."""
+// text_scen_m2_sobj1,"""Protect the entire Herd"""
+// text_scen_m2_sobj1_description,"""If the entire herd completes the journey safely, the people will be very pleased."""
+// text_scen_m2_sobj2,"""Protect the Kwafi City"""
+// text_scen_m2_sobj2_description,"""If you prevent the Burkeneji from destroying any Kwafi building, the Kwafi will be very pleased."""
+
+  //PRIMARY
+tx_m2_obj_BringCowsHome,"""護送牛群到埃爾多雷特"""
+tx_m2_obj_BringCowsHome_desc,"""帶領牛群前往埃爾多雷特。牛群會跟著你的牧人走。附近可能仍有敵人，先行偵察以保護牲口。\n\n若整群牛平安走完全程，族人會非常欣喜。\n\n若超過半數牛隻或所有牧人死亡，你就會落敗。"""
+
+tx_m2_obj_DefendKwafi,"""照顧克瓦菲人"""
+tx_m2_obj_DefendKwafi_desc,"""我們的古老盟友克瓦菲人因近來的戰事與時局變化吃盡苦頭。他們正在挨餓，需要協助自衛。\n\n > 定期送食物給克瓦菲人，免得他們餓死。（用外交面板向克瓦菲進貢食物。每100食物可讓一名克瓦菲人多活45秒。）\n\n > 保衛克瓦菲人免受攻擊。"""
+tx_m2_obj_DefendKwafi_new,"""保衛克瓦菲人"""
+tx_m2_obj_DefendKwafi_desc_new,"""我們的古老盟友克瓦菲人因近來的戰事與時局變化吃盡苦頭。他們需要協助自衛。\n\n > 保護克瓦菲人。"""
+
+tx_m2_obj_DestroyBurk,"""摧毀布爾克內吉所有城市中心"""
+tx_m2_obj_DestroyBurk_desc,"""布爾克內吉仍不斷進犯，危及眾人！\n\n > 將布爾克內吉逐出附近所有土地，終結他們的攻擊！"""
+
+tx_m2_obj_multi_kwaf_burk,"""昔日的古老盟友克瓦菲人因近來的戰事與時局變化吃盡苦頭。他們正在挨餓，請求協助抵禦兇惡的布爾克內吉。\n\n > 摧毀布爾克內吉所有城市中心。\n\n > 保衛克瓦菲人免受攻擊。（若克瓦菲市民全數死亡，你就會落敗。）\n\n > 定期送食物給克瓦菲人，免得他們餓死。（用外交面板向克瓦菲進貢食物。每100食物可讓一名克瓦菲人多活45秒。）"""
+tx_m2_obj_multi_kwaf_burk_title,"""保衛克瓦菲並消滅布爾克內吉"""
+
+
+
+	//SECONDARY
+tx_m2_obj_DestroyPirates,"""消滅生態海盜"""
+tx_m2_obj_DestroyPirates_desc,"""克瓦菲人想捕魚果腹，但生態恐怖份子海盜襲擊他們的船。若能趕走海盜，克瓦菲人應能派出足夠的拖網漁船養活自己。\n\n消滅海對岸肯亞領土內的所有海盜。"""
+tx_m2_DestroyPirates_done,"""你趕走了生態恐怖份子海盜！克瓦菲人從今以後應能自給自足了！"""
+
+	//LOSE
+text_scen_m2_dobj1,"""保護巴里迪．哈塔里．尼亞馬"""
+text_scen_m2_dobj1_description,""" > 若巴里迪．哈塔里．尼亞馬身亡，你就會落敗。"""
+text_scen_m2_dobj2,"""保護酋長達克塔里．邦德．尼亞馬"""
+text_scen_m2_dobj2_description,""" > 若達克塔里．邦德．尼亞馬身亡，你就會落敗。"""
+text_scen_m2_dobj3,"""保護牛群"""
+text_scen_m2_dobj3_description,""" > 若超過半數牛隻或所有牧人死亡，你就會落敗。"""
+text_scen_m2_dobj4,"""保護克瓦菲城市中心"""
+text_scen_m2_dobj4_description,""" > 若克瓦菲城市中心被摧毀，你就會落敗。"""
+tx_m2_obj_lose_citz,"""照顧克瓦菲市民"""
+tx_m2_obj_lose_citz_desc,""" > 若克瓦菲市民全數死於飢餓或敵襲，你就會落敗。"""
+
+text_scen_m2_sobj1,"""保護整群牛"""
+text_scen_m2_sobj1_description,""" > 若整群牛平安走完全程，族人會非常欣喜。"""
+text_scen_m2_sobj2,"""保護克瓦菲城市"""
+text_scen_m2_sobj2_description,""" > 若能阻止布爾克內吉摧毀任何克瓦菲建築，克瓦菲人會非常感激。"""
+
+// Mission text
+tx_m2_name_shepherd,"""牧人"""
+tx_m2_name_shepherd_p,"""牧人"""
+tx_m2_name_shepherd_vtt,"""牧人照料成群的牲畜。"""
+tx_m2_name_pirates,"""海盜"""
+
+text_m2_cows_rest,"""牛群需要短暫休息。"""
+text_m2_cows_ready,"""牛群可以再度出發了。"""
+text_m2_kwafi_need_help,"""我方間諜查出布爾克內吉計畫攻擊我們的城市，請派人支援！"""
+text_counter_attack,"""我們擊退了他們的攻勢，必須摧毀他們的城市。"""
+text_m2_cow_reward,"""牛群終於抵達，還帶來重要補給。族人欣喜整群牛平安到達，將私人資源捐入國庫。"""
+tx_m2_cow_arrived,"""牛群終於抵達，還帶來重要補給。"""
+
+tx_m2_kwafi_save_us,"""保護克瓦菲人，抵禦布爾克內吉迫在眉睫的攻擊。若能阻止布爾克內吉摧毀任何克瓦菲建築，克瓦菲人會非常感激。"""
+tx_m2_kwafi_starved,"""請送食物來！我們的族人快餓死了！"""
+text_m2_kwafi_reward,"""克瓦菲人欣喜建築無一被毀，捐出資源支持你的大業。"""
+text_m2_kwafi_destroy,"""一座克瓦菲建築被毀，我們得不到他們的獎賞了。"""
+text_m2_kwafi_loan,"""克瓦菲是愛好和平的部落，但願意協助我們擊敗布爾克內吉。他們給了我們兩座磨坊，可改建為火砲工廠。"""
+txt_m2_lease,"""工廠租約到期倒數"""
+// tx_m2_go_fishing_long,""""""
+tx_m2_kwafi_citizens,"""克瓦菲市民：%COUNT%"""
+tx_m2_kwafi_food_timer,"""下一名克瓦菲市民餓死倒數"""
+
+
+// Narration
+// Intro
+text_m2_cin_intro,"""旱災籠罩馬賽人的土地。加上近來戰事帶來的紛擾，族人飢餓，牲口的健康也受到威脅。部落長老決定將牛群這個部落的命脈遷往更靠近維多利亞湖之處，以求生存。"""
+// Text for lose cinematic for hero death for all scenarios in Maasai1.utf8
+//text_maasai_cin_lose_hero,"""With the death of Baridi Hatari Nyama the Maasai were quickly subjugated.""" 
+// Text for lose cinematic for chief death for first 3 scenarios in Maasai1.utf8
+//text_maasai_cin_lose_chief,"""Without the chief's wise leadership the Maasai were driven from their lands."""
+// Text for lose cinematic "Lose 50% of herd"
+text_m2_cin_herd_death,"""超過半數牛群死於前往維多利亞湖的途中。沒有牠們，馬賽人無法生存。"""
+// Text for lose cinematic "Kwafi city destroyed"
+text_m2_cin_kwafi,"""沒有克瓦菲人的幫助，馬賽人無法生存。"""
+// Text for win cinematic
+text_m2_cin_win,"""馬賽人找到了新家園，並與克瓦菲人締結重要同盟，雙方必能相互扶持。"""
+

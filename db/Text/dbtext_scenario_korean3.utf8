@@ -1,0 +1,198 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean3_killed,"""Your leader has been killed!"""
+
+tx_k3_blank,""""""
+
+// 3,
+tx_k3_name,"""燕"""
+tx_k3_brief,""""""
+tx_k3_victory,"""你獲勝了！"""
+tx_k3_loss,"""你戰敗了。"""
+tx_k3_hints,"""●　別妄想擊敗中國！你必須後撤重整，但趁還有機會，盡可能採集資源！\n\n●　利用市場交易所需物資。\n\n●　用貿易車隊增加收入。\n\n●　多建要塞自衛。"""
+tx_k3_history,"""歷經一段時期，在築有城牆的城邦周圍逐漸形成聯盟王國（政治組織完備的社會）。約西元前400年，這些國家已發展到連中國都知其存在。古朝鮮立國於遼河與大同江流域。它與其他築城邦國結成大型聯盟，盟主後來稱王。燕國曾指責朝鮮傲慢，由此可推知朝鮮在當地被視為不可小覷的勢力。或因感到威脅，或因覬覦朝鮮富庶的土地，燕國發兵入侵。"""
+tx_k3_desc,"""朝鮮歷經數代不斷成長。國力緩慢而穩健地增強，同時仍享有相對的太平。朝鮮百姓安樂勤奮。其興盛的名聲北傳中國，南達日本列島。忽然之間，這些鄰近的異邦開始注意起朝鮮。或許是覬覦朝鮮的富庶，或許是視之為威脅。無論原因為何，這番注目絕非善意。國家與百姓即將面臨艱困時局。\n\n迅速建立軍隊，一面抵擋燕軍入侵，一面戰略性撤退。"""
+tx_k3_date,"""西元前311-279年"""
+
+// PRIMARY OBJECTIVES & LOSE CONDITIONS
+tx_k3_protect_korea,"""從燕軍手中拯救你的子民。燕軍極為強大，來勢洶洶，你必須後撤、放棄土地才能保全百姓。不可能每仗皆勝。"""
+tx_k3_protect_korea_short,"""保護子民"""
+
+//ALTERNATE TEXT: NOT HOOKED UP YET
+tx_k3_protect_pusan,""""""
+
+tx_k3_inchon_obj,"""燕軍正逼近仁川！盡可能拖住敵軍，讓仁川市民撤離！（只要仁川的城市中心尚存，仁川難民就會不時出現，並自動逃往光州。至少須有十人抵達光州）"""
+tx_k3_inchon_obj_short,"""保衛仁川市民"""
+tx_k3_inchon_lose, """若在十名仁川市民逃抵光州前，仁川城市中心就被摧毀，你就會落敗"""
+tx_k3_inchon_lose_short, """仁川城市中心被摧毀"""
+
+tx_k3_taejon_obj,"""燕軍向大田推進！守住大田，直到援軍抵達！"""
+tx_k3_taejon_obj_short,"""控制大田領土七分鐘"""
+
+tx_k3_taejon_obj_short_ten,"""控制大田領土十分鐘"""
+tx_k3_taejon_obj_short_fifteen,"""控制大田領土十五分鐘"""
+tx_k3_taejon_obj_short_twenty,"""控制大田領土二十分鐘"""
+tx_k3_taejon_lose, """若大田領土在援軍抵達前落入燕軍之手，你就會落敗"""
+tx_k3_taejon_lose_short, """失去大田領土"""
+
+tx_k3_trade_cart_obj,"""顯然我們得把所有人全數撤往釜山。我們正用貿易車隊從大邱、蔚山和光州的市場向釜山運送重要補給。盡可能守住那些市場，並保護運往釜山的物資！"""
+tx_k3_trade_cart_obj_short,"""保衛大邱、光州、蔚山市場"""
+
+tx_k3_trade_cart_lose, """若在五輛貿易車抵達釜山領土前，大邱、光州、蔚山的市場與貿易車隊全數被毀，或在市場被毀前尚未在釜山建造城市中心，你就會落敗。"""
+tx_k3_trade_cart_lose_ten, """若在十輛貿易車抵達釜山領土前，大邱、光州、蔚山的市場與貿易車隊全數被毀，或在市場被毀前尚未在釜山建造城市中心，你就會落敗。"""
+tx_k3_trade_cart_lose_twenty, """若在二十輛貿易車抵達釜山領土前，大邱、光州、蔚山的市場與貿易車隊全數被毀，或在市場被毀前尚未在釜山建造城市中心，你就會落敗。"""
+tx_k3_trade_cart_lose_thirty, """若在三十輛貿易車抵達釜山領土前，大邱、光州、蔚山的市場與貿易車隊全數被毀，或在市場被毀前尚未在釜山建造城市中心，你就會落敗。"""
+
+
+tx_k3_trade_cart_lose_short, """大邱、光州、蔚山的市場被摧毀。"""
+
+tx_k3_safe_city,"""燕軍勢必攻陷你現有的城市！快把百姓送到更安全的地方！渡過南江，在釜山的安全地帶建城！（若該城被毀，你就會落敗。）"""
+tx_k3_safe_city_short,"""在釜山建城並守護它"""
+tx_k3_protect_leader,"""若朱陣亡，你就會落敗"""
+tx_k3_protect_leader_short,"""朱陣亡"""
+
+tx_k3_protect_city_short,"""釜山城市中心被摧毀"""
+tx_k3_protect_city,"""若你在釜山的城市中心被摧毀，你就會落敗"""
+
+
+// SECONDARY
+tx_k3_epoch,"""達到第III時代"""
+tx_k3_epoch_short,"""達到第III時代"""
+tx_k3_sobj1,"""護送十五名市民前往釜山"""
+tx_k3_sobj1_ten,"""護送十名市民前往釜山"""
+tx_k3_sobj1_twenty,"""護送二十名市民前往釜山"""
+tx_k3_sobj1_thirty,"""護送三十名市民前往釜山"""
+
+tx_k3_sobj1_short,"""護送市民前往釜山"""
+tx_k3_warehouse_obj,"""燕軍中的同情者向我們透露了他們的資源來源！若能摧毀或奪取這些資源，應可大大拖慢他們的戰爭機器。"""
+tx_k3_warehouse_obj_short,"""摧毀燕軍的補給倉庫。"""
+tx_k3_sobj2,"""在釜山建造兩座要塞"""
+tx_k3_sobj2_short,"""在釜山領土的南江附近建造兩座要塞"""
+
+//tx_k3_sobj3,"""Destroy an enemy warehouse to delay their advance"""
+
+tx_k3_blurb_techs,"""第III時代所需科技：%COUNT%"""
+
+//INTRO CINEMATIC
+//  tx_k3_for_generations_chosun,"""For generations Chosun has continued to grow."""
+//  tx_k3_slowly_but_steadily_the,"""Slowly but steadily, the nation has become stronger, while still enjoying relative peace"""
+//  tx_k3_chosuns_people_are_happy,"""Chosun's people are happy and industrious. Word of the nation's success has spread north to the land of China, and south to the islands of Japan."""
+//  tx_k3_suddenly_these,"""Suddenly, these neighboring states are taking notice. Perhaps they covet Chosun's prosperity, perhaps they view Chosun as a threat."""
+//  tx_k3_regardless_of_the_reason,"""Regardless of the reason, invaders from the north have poured across Chosun's borders"""
+//  tx_k3_and_threaten_to_subjugate,"""and threaten to subjugate the Korean people and take the Land of the Morning Calm for themselves."""
+
+//  // New cinematic
+//  tx_k3_as_chosun_grows,"""As Chosun grows, invaders threaten."""
+//  tx_k3_the_chinese_are,"""The Chinese are encroaching on the North."""
+//  tx_k3_the_citizenry_has,"""The citizenry has sought refuge or taken flight before them."""
+//  tx_k3_chosun_must_be,"""Chosun must be protected and the enemy driven back."""
+//  tx_k3_date,"""Korean Peninsula, 1200 B.C."""
+
+
+tx_k3_our_northern_scouts,"""仁川斥候回報燕軍逼近！"""
+
+
+tx_k3_the_valiant_koreans_have,"""英勇的朝鮮人未能擋住燕軍。"""
+tx_k3_the_land_of_the_morning,"""晨靜之國淪為附庸。"""
+
+//WIN CINEMATIC
+tx_k3_the_invaders_have_been,"""入侵者已被阻擋。"""
+tx_k3_although_much_of_chosun,"""雖然古朝鮮大半已被中國軍閥佔領，"""
+tx_k3_the_proud_korean_people,"""但自豪的朝鮮人民並未被擊敗。"""
+tx_k3_they_face_trying_times,"""然而他們仍將面對艱難的歲月。"""
+tx_k3_the_people_must_rally,"""必須振作起來，迎接前方的挑戰。"""
+tx_k3_one_day_the_invaders_will,"""終有一天，入侵者將被驅逐，"""
+tx_k3_and_a_united_korea_will,"""統一的朝鮮將再度崛起，比以往更加強盛。"""
+
+
+tx_k3_zhu_is_dead_there_is_no,"""朱死了。在這悲慘的時代，再也無人引領朝鮮人民。"""
+tx_k3_you_have_reached_epoch,"""你已達到第三時代！"""
+//  tx_k3_bring_zhu_to_the_citizens,"""Bring the hero Ju to each citizen's house to rouse them and enlist their aid!\n(Move Ju close to each of your houses.)"""
+
+//EACH TERRITORY
+//INCHON
+
+//=INCHON=
+//  tx_k3_inchon_escape,"""Yen troops are approaching Inchon!  Hold off the invasion as long as possible to allow Inchon citizens to escape!"""
+tx_k3_inchon_sortie,"""仁川市民正試圖逃往光州。保護他們！"""
+tx_k3_inchon_saved,"""%COUNT%名仁川市民已平安抵達光州！"""
+tx_k3_blurb_citizens_to_kwangju,"""安抵光州的仁川難民：%COUNT%"""
+tx_k3_blurb_ratio_to_kwangju,"""已救出仁川難民：%COUNT%／%NEEDED%"""
+
+//@TODO@ NEW VOICE OVER TEXT:
+tx_k3_inchon_lose_the_game,"""很遺憾，燕軍攻陷了仁川，朝鮮人民死傷慘重。"""
+
+//=TAEJON=
+//  tx_k3_taejon_protect,"""The Yen advance upon Taejon!  Defend it until reinforcements arrive!"""
+tx_k3_taejon_protect_timer,"""保持控制大田領土"""
+//@TODO@ NEW VOICE OVER TEXT:
+tx_k3_taejon_lose_the_game,"""援軍未及抵達，大田已落入燕軍之手，燕軍繼而征服了這個年輕的朝鮮國。"""
+tx_k3_taejon_complete,"""援軍已抵達光州！我們應該還能再擋住燕軍一陣子！"""
+
+//=TRADE CARTS=
+//  tx_k3_trade_carts_new,"""It's clear we'll have to evacuate everyone to Pusan.  We're shipping vital supplies from markets in Taegu, Ulsan, and Kwangju via Trade Carts to Pusan.  Hold on to those markets as long as possible, and protect the supplies as they head to Pusan!"""
+//@TODO@ NEW VOICE OVER TEXT:
+tx_k3_trade_carts_lose_the_game,"""部分古朝鮮先民抵達了釜山，但補給不足，無力抵擋步步進逼的燕軍大隊。"""
+tx_k3_trade_cart_sortie,"""一批重要補給從%FROM%出發運往釜山！保護它！"""
+tx_k3_trade_carts_type,"""一輛滿載%RESOURCE%的貿易車剛抵達釜山！"""
+tx_k3_trade_carts_saved,"""%COUNT%批補給已安全送達！"""
+tx_k3_trade_carts_completed,"""我們累積的補給應足以把燕軍擋在釜山之外。別讓他們摧毀你在釜山的城市中心！"""
+tx_k3_blurb_trade_carts,"""釜山的補給批數：%COUNT%"""
+tx_k3_blurb_trade_carts_ratio,"""釜山的補給批數：%COUNT%／%NEEDED%"""
+
+//tx_k3_,""""""
+tx_k3_,""""""
+
+//  tx_k3_defend_taejon,"""Defend Taejon territory"""
+
+//=SAFE CITY=
+//  tx_k3_the_yen_will_surely,"""The Yen will surely overwhelm your existing cities! Get your people to a safer area!  Build a city in the safe area across the Nam river, in Pusan!"""
+tx_k3_the_citizens_have_entered,"""你的市民抵達安全地區了！"""
+tx_k3_grateful_for_their_safety,"""市民感激你在釜山建城，捐獻黃金支持大業，並願協助沿南江修築防禦工事。（在釜山建造兩座要塞）"""
+tx_k3_blurb_citizens_to_pusan,"""釜山的市民：%COUNT%"""
+tx_k3_blurb_ratio_citizens,"""釜山的市民：%COUNT%／%NEEDED%"""
+
+//  tx_k3_last_straw,"""We've accumulated enough supplies to hopefully hold the Yen out of Pusan.  Prevent them from destroying your City Center in Pusan!"""
+
+//=FORTRESSESS=
+tx_k3_you_have_created_four,"""你在釜山建成了兩座要塞！"""
+tx_k3_your_heroic_achievements,"""你的英勇功績鼓舞了當地百姓拿起武器！"""
+tx_k3_blurb_fort_reward,"""你在釜山建成了兩座要塞！你的英勇功績鼓舞了當地百姓拿起武器！"""
+tx_k3_blurb_fort_count,"""釜山已建要塞：%COUNT%"""
+tx_k3_blurb_fort_count_ratio,"""釜山已建要塞：%COUNT%／%NEEDED%"""
+
+//  tx_k3_these_invaders_look,"""These invaders are unstoppable! Maybe if we get behind their lines, we can destroy some of their warehouses to slow them down!"""
+//  tx_k3_the_yen_warehouse_has,"""You destroyed the Yen's Warehouse!"""
+//  tx_k3_we_managed_to_loot_their,"""We managed to loot their warehouse supplies for our own use!"""
+
+//=WAREHOUSE=
+//  tx_k3_warehouse_unlock,"""Sympathizers from the Yen have informed us where they have been getting their resources from!  If we can destroy or capture their resources, it should seriously slow down their war machine."""
+tx_k3_warehouse_complete,"""你消滅了燕軍的補給！這應能拖慢他們！"""
+tx_k3_warehouse_reward,"""忠義之士聽聞你摧毀燕軍補給的戰果，紛紛投奔朱，加入你的大業！"""
+tx_k3_blurb_warehouse_left,"""剩餘燕軍補給倉庫：%COUNT%"""
+
+tx_k3_defend_timer,"""保護你在釜山的城市中心！"""
+tx_k3_lost_cities,"""燕軍摧毀了你在釜山的城市！我們的百姓完了！"""
+tx_k3_never_cities,"""燕軍劫掠而至之前，我們的百姓未能在釜山建城！"""
+tx_k3_hero_name,"""朱"""
+
+tx_k3_name_inchon,"""仁川"""
+tx_k3_name_taejon,"""大田"""
+tx_k3_name_taegu,"""大邱"""
+tx_k3_name_kwangju,"""光州"""
+tx_k3_name_ulsan,"""蔚山"""
+tx_k3_name_pusan,"""釜山"""
+tx_k3_name_andong,"""安東"""
+
+tx_k3_name_human,"""古朝鮮"""
+tx_k3_name_cinematic_human,"""Cinematic_human"""
+tx_k3_name_yen,"""燕"""
+tx_k3_name_china,"""燕"""
+tx_k3_name_inchon_player,"""仁川難民"""
+tx_k3_name_trade_cart,"""補給車"""
+tx_k3_name_fake_china,"""燕"""
+tx_k3_name_cinematic,"""過場動畫"""
+
+
+tx_k3_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k3_blurb_enough,"""夠了！"""

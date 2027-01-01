@@ -1,0 +1,26 @@
+﻿// NAME,TEXT
+dbt_ui_donotuse,"""零號項目－請勿使用"""
+
+// Text for the Pause panel dialog boxes.,
+dbt_pausepanel_quit,"""確定要退出這場遊戲嗎？"""
+dbt_pausepanel_quitDesktop,"""確定要退出到桌面嗎？"""
+dbt_pausepanel_resign,"""確定要放棄目前的遊戲，轉為觀戰者嗎？"""
+dbt_pausepanel_restart,"""確定要重新開始目前的遊戲嗎？"""
+dbt_pausepanel_load,"""確定要停止目前的遊戲，載入另一場遊戲嗎？"""
+
+// Text for save/load,
+dbt_saveload_title,"""載入存檔"""
+dbt_saveload_desc,"""選擇要載入的存檔："""
+
+// Text for load screen failure
+dbt_load_lost_connection_title,"""載入失敗：連線中斷！"""
+dbt_load_lost_connection_msg,"""與主機的連線中斷：%REASON%"""
+
+dbt_load_failed_title,"""遊戲載入失敗！"""
+dbt_load_failed_msg,"""遊戲載入失敗：檔案%FILENAME%錯誤或已損毀"""
+
+dbt_ModeChangeConfirmTitle,"""顯示模式已變更"""
+dbt_ModeChangeConfirmMsg,"""顯示模式已變更為%NEWMODE%。請在計時結束前按「是」以保留此顯示模式。剩下%TIMELEFT%秒。"""
+
+dbt_RevertModeTitle,"""顯示模式變更失敗"""
+dbt_RevertModeMsg,"""嘗試將顯示模式變更為%BADMODE%失敗。顯示模式已還原為%REVERTMODE%。"""

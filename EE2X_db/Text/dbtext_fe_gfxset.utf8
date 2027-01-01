@@ -1,0 +1,90 @@
+﻿/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//	All of the entries in this file are created by postfixing "tx_gfxset_"	//
+//	with the last part of the respective widget name (everything after //
+//	the "options_video_" part).  The widget "options_video_pip" has	//
+//	an entry tx_gfxset_pip.  											//
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// screen resolution/colordepth
+tx_gfxset_displaymode_menu_0,"""•　最佳效能。\n•　螢幕解析度為寬800像素、高600像素（低解析度），每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_1,"""•　最佳效能。\n•　螢幕解析度為寬800像素、高600像素（低解析度），每像素16位元色彩。"""
+tx_gfxset_displaymode_menu_2,"""•　螢幕解析度為寬1024像素、高768像素，每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_3,"""•　螢幕解析度為寬1024像素、高768像素，每像素16位元色彩。"""
+tx_gfxset_displaymode_menu_4,"""•　螢幕解析度為寬1280像素、高960像素，每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_5,"""•　螢幕解析度為寬1280像素、高960像素，每像素16位元色彩。"""
+tx_gfxset_displaymode_menu_6,"""•　螢幕解析度為寬1366像素、高768像素，每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_7,"""•　螢幕解析度為寬1366像素、高768像素，每像素16位元色彩。"""
+tx_gfxset_displaymode_menu_8,"""•　螢幕解析度為寬1600像素、高1200像素，每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_9,"""•　螢幕解析度為寬1600像素、高1200像素，每像素16位元色彩。"""
+tx_gfxset_displaymode_menu_10,"""•　最佳畫質。\n•　螢幕解析度為寬1920像素、高1080像素（高解析度），每像素32位元色彩。"""
+tx_gfxset_displaymode_menu_11,"""•　最佳畫質。\n•　螢幕解析度為寬1920像素、高1080像素（高解析度），每像素16位元色彩。"""
+
+// model detail
+tx_gfxset_model_menu_0,"""•　最佳效能。\n•　所有模型的幾何細節降至最低。\n•　動畫的每個頂點只使用2個骨骼權重。\n•　角色打光為平面效果（移除法線）。"""
+tx_gfxset_model_menu_1,"""•　所有模型的幾何細節降至中等。\n•　動畫的每個頂點只使用2個骨骼權重。\n•　角色打光使用部分動態的頂點法線。"""
+tx_gfxset_model_menu_2,"""•　最佳畫質。\n•　所有模型使用最高的幾何細節。\n•　動畫的每個頂點使用全部4個骨骼權重。\n•　角色打光使用完全動態的頂點法線。"""
+
+// animation detail
+tx_gfxset_anim_menu_0,"""•　最佳效能。\n•　沒有樹木與環境動畫。\n•　同類單位的循環動畫可能同步播放。\n•　不使用隨機或隨季節變化的動畫。\n•　頸部、手部與腳部沒有動畫。"""
+tx_gfxset_anim_menu_1,"""•　沒有樹木動畫，但環境物件有動畫。\n•　不強制同類單位同步播放動畫。\n•　使用隨機與隨季節變化的動畫。\n•　頸部、手部與腳部是否有動畫視鏡頭而定。"""
+tx_gfxset_anim_menu_2,"""•　最佳畫質。\n•　所有動畫功能完全啟用。"""
+
+// texture detail
+tx_gfxset_texture_menu_0,"""•　最佳效能。\n•　季節地形材質直接切換，不做漸變。\n•　所有遊戲材質降至最大解析度的1/4。\n•　使用者介面材質降至最大解析度的1/2或1/4。"""
+tx_gfxset_texture_menu_1,"""•　季節地形材質定期漸變。\n•　所有遊戲材質降至最大解析度的1/2。\n•　部分使用者介面材質降至最大解析度的1/2。"""
+tx_gfxset_texture_menu_2,"""•　最佳畫質。\n•　季節地形材質平滑漸變。\n•　所有材質均為最大解析度。"""
+
+// effect detail
+tx_gfxset_fx_menu_0,"""•　最佳效能。\n•　粒子數量降至最大值的1/4。\n•　省略飛散碎片、拖曳光痕、火花等特效細節。\n•　省略船隻尾流與岸邊波浪。\n•　建造與摧毀建築的特效使用低細節模型。\n•　旗幟與船帆使用靜態光照。\n•　停用腳印與車輛履痕。"""
+tx_gfxset_fx_menu_1,"""•　粒子數量降至最大值的1/2。\n•　降低飛散碎片、拖曳光痕、火花等特效細節。\n•　簡化船隻尾流與岸邊波浪。\n•　建造與摧毀建築的特效使用中等細節模型。\n•　旗幟與船帆使用靜態光照，但會更新環境光。\n•　腳印與車輛履痕較快消失。"""
+tx_gfxset_fx_menu_2,"""•　粒子數量為標準值。\n•　飛散碎片、拖曳光痕、火花等特效為一般細節。\n•　顯示船隻尾流與岸邊波浪。\n•　建造與摧毀建築的特效使用高細節模型。\n•　旗幟與船帆使用動態光照。\n•　腳印與車輛履痕保留標準時間。"""
+tx_gfxset_fx_menu_3,"""•　最佳畫質。\n•　粒子數量為最大值。\n•　飛散碎片、拖曳光痕、火花等特效為最高細節。\n•　顯示船隻尾流與岸邊波浪。\n•　建造與摧毀建築的特效使用高細節模型。\n•　旗幟與船帆使用動態光照。\n•　腳印與車輛履痕保留最長時間。"""
+
+// weather detail
+tx_gfxset_weather_menu_0,"""•　最佳效能。\n•　雪、雨與沙塵的粒子數量最少。\n•　下雨或下雪時沒有霧氣。"""
+tx_gfxset_weather_menu_1,"""•　雪、雨與沙塵的粒子數量適中。\n•　下雨或下雪時沒有霧氣。"""
+tx_gfxset_weather_menu_2,"""•　雪、雨與沙塵的粒子數量較多。\n•　下雨或下雪時沒有霧氣。"""
+tx_gfxset_weather_menu_3,"""•　最佳畫質。\n•　雪、雨與沙塵的粒子數量最多。\n•　下雨和下雪時會出現霧氣。\n•　地面和水面會濺起雨滴水花。"""
+
+// water detail
+tx_gfxset_water_menu_0,"""•　最佳效能。\n•　簡單貼圖的水面，沒有動畫。\n•　沒有水面倒影。"""
+tx_gfxset_water_menu_1,"""•　基本的多重材質動態水面。\n•　基本水面倒影。\n•　需要1.1版頂點與像素著色器。"""
+tx_gfxset_water_menu_2,"""•　最佳畫質。\n•　進階的多重材質動態水面。\n•　進階水面倒影。\n•　需要1.4版頂點與像素著色器。"""
+
+// terrain detail
+tx_gfxset_terrain_menu_0,"""•　最佳效能。\n•　懸崖使用低細節模型。\n•　地形材質的變化減少。"""
+tx_gfxset_terrain_menu_1,"""•　懸崖使用低細節模型。\n•　地形材質有完整變化。"""
+tx_gfxset_terrain_menu_2,"""•　最佳畫質。\n•　懸崖使用高細節模型。\n•　地形材質有完整變化。"""
+
+// shadow detail
+tx_gfxset_shadow_menu_0,"""•　最佳效能。\n•　停用陰影。"""
+tx_gfxset_shadow_menu_1,"""•　陰影只投射在地形上，且僅限主鏡頭。"""
+tx_gfxset_shadow_menu_2,"""•　陰影只投射在地形上，適用於主鏡頭與子母畫面鏡頭。"""
+tx_gfxset_shadow_menu_3,"""•　建築物投射的陰影會影響所有物件。"""
+tx_gfxset_shadow_menu_4,"""•　所有單位投射的陰影會影響所有物件。"""
+tx_gfxset_shadow_menu_5,"""•　最佳畫質。\n•　所有單位投射的陰影在所有鏡頭中都會影響所有物件，包括倒影鏡頭。"""
+
+// pip on/off
+tx_gfxset_pip,"""啟用或停用子母畫面視窗。停用此功能可提升遊戲效能。"""
+
+// battlefield ambients on/off
+tx_gfxset_bfield_amb,"""啟用或停用戰場環境細節（腳印、車輛履痕、焦痕、彈坑、血跡）。請注意，特效細節設定可能會調整或覆蓋此設定。停用此功能可提升遊戲效能。"""
+
+// blood on/off
+tx_gfxset_blood,"""啟用或停用血腥效果。"""
+
+// dynamic lighting on/off
+tx_gfxset_ee2xLight,"""啟用或停用 EE2X 動態光照。停用此功能可提升遊戲效能。"""
+
+// default setting
+tx_gfxset_default_menu_0,"""分析你的系統（CPU、記憶體、顯示卡），調整所有設定以兼顧效能與畫質。"""
+tx_gfxset_default_menu_1,"""調整所有設定以取得最快的效能。"""
+tx_gfxset_default_menu_2,"""調整所有設定以取得最高畫質。"""
+
+// show system info text
+tx_gfxset_showinfo_info,"""系統資訊：\n\n%VIDMEM%\n%AGPMEM%\n%PIXEL%\n%VERTEX%\n%VIDCARD%"""
+tx_gfxset_showinfo_vidmem,"""顯示記憶體：%MEMORY%"""
+tx_gfxset_showinfo_agpmem,"""AGP 記憶體：%MEMORY%"""
+tx_gfxset_showinfo_vidcard,"""顯示卡：%CARD%"""
+tx_gfxset_showinfo_pixel,"""像素著色器版本：%MAJOR%.%MINOR%"""
+tx_gfxset_showinfo_vertex,"""頂點著色器版本：%MAJOR%.%MINOR%"""

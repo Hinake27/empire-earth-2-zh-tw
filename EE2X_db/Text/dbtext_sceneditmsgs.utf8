@@ -1,0 +1,89 @@
+﻿// NAME,TEXT
+// Scenario editor messages	
+tx_se_msgs_donotuse,"""零號項目－請勿使用"""
+
+// generic scenedit messagebox titles
+tx_se_msgs_title_warning,"""警告"""
+tx_se_msgs_title_error,"""錯誤"""
+
+// resize map messages	
+tx_se_msgs_doresize_title,"""調整地圖大小？"""
+tx_se_msgs_doresize_msg,"""確定要調整此地圖的大小嗎？部分單位、樹木、領土、區域和過場動畫可能遭刪除。這些變更無法復原。"""
+tx_se_msgs_doresize_resizing,"""正在調整%s 的大小……"""
+
+// create area messages
+tx_se_msgs_area_name_inuse,"""名為\"%AREANAME%\"的區域已存在。請指定其他名稱。"""
+tx_se_msgs_area_create_error,"""建立區域\"%s\"時發生錯誤。"""
+
+// create shot messages
+tx_se_msgs_shot_name_inuse,"""名為\"%s\"的分鏡已存在，請指定其他名稱。"""
+tx_se_msgs_shot_rename_inuse,"""名為\"%s\"的分鏡已存在，無法重新命名分鏡。"""
+tx_se_msgs_shot_areanotfound,"""目前沒有名為\"%s\"的區域。此分鏡將無法正確預覽。"""
+tx_se_msgs_shot_unitnotfound,"""目前沒有名為\"%s\"的單位。此分鏡將無法正確預覽。"""
+
+// create cinematic messages
+tx_se_msgs_cinematic_name_inuse,"""已有名為\"%s\"的過場動畫，請指定其他名稱"""
+tx_se_msgs_cinematic_create,"""建立過場動畫"""
+tx_se_msgs_cinematic_delete,"""確定要刪除過場動畫\"%CINEMATIC%\"嗎？此變更無法復原。"""
+tx_se_msgs_cinematic_name,"""指定新過場動畫的名稱："""
+tx_se_msgs_cinematic_duration,"""%.2f 秒"""
+tx_se_msgs_cinematic_shotinfo,"""%SHOTNAME%（%DURATION%秒）"""
+tx_se_msgs_cinematics_rename,"""指定過場動畫的新名稱："""
+
+// rename area messages
+tx_se_msgs_area_rename_inuse,"""名為\"%AREANAME%\"的區域已存在，無法重新命名區域。"""
+
+// save changes message
+tx_se_msgs_savechanges,"""此劇本已變更。是否儲存變更？"""
+
+// test mission message
+tx_se_msgs_testingfile,"""正在測試%s……"""
+tx_se_msgs_testmission_choose,"""有多個劇本使用地圖\"%s\"，請選擇要測試的劇本："""
+tx_se_msgs_testmission_playas,"""（扮演%s）"""
+tx_se_msgs_override_invalid,"""\n劇本%s 指定的覆寫玩家%d 無效"""
+
+// restore mission message
+tx_se_msgs_restoringfile,"""正在還原%s……"""
+
+// no players
+tx_se_msgs_noplayers,"""無法套用設定；至少須有一名啟用中的玩家。"""
+
+// script not found message
+tx_se_msgs_scriptnotfound,"""找不到指令碼檔案%s。載入失敗。"""
+
+// player/civ name not found message
+tx_se_msgs_pNameNotFound,"""你為玩家%PLAYERNUM%指定了在地化文字字串，但\"%ENTRYNAME%\"不是有效的文字資料庫項目。"""
+tx_se_msgs_civNameNotFound,"""你指定以文字字串\"%ENTRYNAME%\"作為玩家%PLAYERNUM%的文明顯示名稱，但\"%ENTRYNAME%\"不是有效的文字資料庫項目。"""
+
+// rename unit messages
+tx_se_msgs_unit_rename_inuse, """名為\"%s\"的單位已存在，請選擇其他名稱。"""
+
+// import DEM messages
+tx_se_msgs_importDEM_failure,"""匯入失敗"""
+tx_se_msgs_importDEM_unable,"""無法載入DEM資料（.bin、.fmt和.hdr是否都齊全？）"""
+
+// create group messages
+tx_se_msgs_group_nameinuse,"""名為\"%GROUPNAME%\"的群組已存在。請指定不重複的群組名稱。"""
+
+// terrain messages
+tx_se_msgs_tintterrain,"""這會將此地形類型所有實例的色調設為目前選取的色調。確定嗎？"""
+
+tx_se_msgs_placement_exceed,"""放置後將超過人口上限或可用資源！"""
+
+// territories messages
+tx_se_msgs_terry_disable_title,"""停用領土？"""
+tx_se_msgs_terry_disable,"""確定要停用領土嗎？所有領土指派將永久遺失。"""
+tx_se_msgs_terry_reset_title,"""重設領土？"""
+tx_se_msgs_terry_reset,"""確定要重設所有領土嗎？"""
+tx_se_msgs_terry_custname_title,"""自訂領土名稱"""
+tx_se_msgs_terry_custname,"""請指定文字資料庫項目："""
+tx_se_msgs_terry_custname_retry,"""找不到文字資料庫項目\"%ENTRY%\"。請指定有效的文字資料庫項目："""
+tx_se_msgs_terry_scptNm_fail_t,"""錯誤！"""
+tx_se_msgs_terry_scptNm_fail,"""抱歉，領土指令碼名稱\"%NAME%\"已被使用。"""
+
+// delete all trees message
+tx_se_msgs_deletetrees,"""這會刪除所有樹木，且無法復原。確定嗎？"""
+
+// object list messages
+tx_se_msgs_objlist_refresh,"""正在產生清單。請稍候……"""
+

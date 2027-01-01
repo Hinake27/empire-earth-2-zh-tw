@@ -1,0 +1,143 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean1_killed,"""Your leader has been killed!"""
+
+tx_k1_blank,""""""
+
+//cinematic
+//  tx_k1_before_recorded_history,"""Before recorded history, the people of Korea lived in scattered, nomadic tribes."""
+//  tx_k1_one_man_whom_many,"""One man, whom many believed to have descended from divinity, would change all that."""
+//  tx_k1_his_name_was_tangun_and,"""His name was Tangun and he would unite the quarreling tribes"""
+//  tx_k1_and_ultimately_found_the,"""and ultimately found the kingdom of Chosun,'the Land of the Morning Calm.'"""
+//  tx_k1_through_his_wisdom_and,"""Through his wisdom and leadership, Tangun would lead his tribe to found their capitol city of Asadal"""
+//  tx_k1_and_to_explore_and_pacify,"""and to explore and pacify the surrounding territory."""
+//  tx_k1_a_leader,"""A leader has emerged from among the nomadic Korean tribes…"""
+//  tx_k1_tangun_is_driven,"""Tangun is driven to unite Korea, but bandits stand in his way"""
+//  tx_k1_tangun_must_pacify,"""Tangun must pacify the countryside and found his capitol, Asadal."""
+//  tx_k1_date,"""Korean Peninsula, 2300 B.C."""
+
+
+text_scen_k1_name,"""晨靜之國"""
+text_scen_k1_brief,"""在有史記載之前，朝鮮半島的人民以零散的游牧部落為生。一位被許多人認為是神明後裔的人物，將改變這一切。他名叫檀君，將統合爭鬥不休的部落，最終建立朝鮮王國，也就是「晨靜之國」。檀君憑藉智慧與領導，率領族人建立都城阿斯達，並探索、平定周邊的土地。"""
+text_scen_k1_victory,"""你獲勝了！"""
+text_scen_k1_loss,"""你戰敗了。"""
+text_scen_k1_hints,"""●　建立城市後，用市民管理員分配市民（按TAB）。\n\n●　盡快生產斥候探索地圖。\n\n●　讓軍事部隊留在城市附近，可保護市民並獲得治療。\n\n●　讓祭司駐守神廟、市民駐守大學，可獲得科技點數。\n\n●　駐守倉庫與城市中心，在該處卸下資源時可獲得加成。"""
+text_scen_k1_history,"""早期的韓國，是散布於半島上的小村落與游牧部族。從這些彼此孤立的群體中，逐漸崛起了規模更大、社會結構更複雜的城邦。檀君帶領族人建立了他們的第一座城市阿斯達（今平壤）。第一步是為這座新城的市民建立基礎建設，並採集資源以供應所需物資。\n\n然而，盜匪集團在鄉野間四處流竄！除了食物與住所，阿斯達還必須有自衛的手段。唯有剷除盜匪威脅，檀君的子民才能安心拓展聚落。待土地安定、人民的基本需求獲得滿足後，檀君便可尋訪其他聚落，以凝聚文化認同、壯大軍力並繁榮經濟。韓國這個國家，終將從這樣卑微的起點中誕生。"""
+text_scen_k1_desc,"""在有史記載之前，朝鮮半島的人民以零散的游牧部落為生。一位被許多人認為是神明後裔的人物，將改變這一切。他名叫檀君王儉。他團結百姓，最終建立了朝鮮王國，這片晨靜之國。檀君憑藉智慧與領導，引領朝鮮人民走上建國與自主之路。\n\n尋找一處可建立阿斯達的地方！"""
+text_scen_k1_date,"""西元前2333年"""
+
+
+//==OBJECTIVE TEXT== ; used in ddf
+tx_k1_scout_the_river_for_a,"""沿河偵察可建城之地"""
+tx_k1_find_territory,"""尋找可定居的領土"""
+
+tx_k1_found_a_good_site,"""此地看來很適合建城。"""
+tx_k1_build_city_center,"""建造城市中心"""
+
+tx_k1_now_that_you_have_chosen,"""你已選定城市的位置，接下來建造神廟、兵營、大學和工坊。"""
+tx_k1_build_barracks,"""建造兵營"""
+tx_k1_build_workshop,"""建造工坊"""
+tx_k1_build_temple,"""建造神廟"""
+tx_k1_build_university,"""建造大學"""
+
+tx_k1_chieftan_arrived,"""附近群山村的一位重要酋長到訪。他憂心部落的前途，願與能讓族人撐過寒冬的人聯手。檀君需要群山的助力！無論如何，絕不能讓酋長喪命！\n（在十月底前向群山村進貢400食物，群山就會加入你。）"""
+tx_k1_tribute_kunsan,"""向群山村進貢食物"""
+
+tx_k1_kunsan_defend,"""群山正遭盜匪攻擊！不惜一切代價協防群山的城市中心，以及他們的一切！群山的市民也迫切希望保住神廟。"""
+tx_k1_defend_kunsan_city_short,"""保衛群山"""
+
+tx_k1_go_kill,"""你成功將盜匪逐離群山！現在去摧毀他們的城市中心，讓他們再也無法騷擾任何人！"""
+tx_k1_subdue_bandits,"""摧毀盜匪城市中心"""
+
+//SECONDARY
+tx_k1_defend_temple,"""保衛群山的神廟"""
+
+//  tx_k1_build_,"""Build a Warehouse"""
+//  tx_k1_build_,"""Build two Houses"""
+//LOSE
+tx_k1_lose_tangun_killed,"""檀君陣亡"""
+tx_k1_lose_no_citizens_early,"""若在建立阿斯達之前所有市民全數喪生，你就會落敗"""
+tx_k1_lose_no_citizens_early_s,"""你的市民全數喪生"""
+tx_k1_lose_defend_city,"""阿斯達城市中心被摧毀。"""
+tx_k1_lose_chief,"""群山村酋長被殺"""
+tx_k1_lose_kunsan_no_tribute,"""若未能在十月前向群山進貢400食物，你就會落敗"""
+tx_k1_lose_kunsan_no_tribute_s,"""未能在十月前向群山進貢"""
+tx_k1_lose_kunsan,"""群山的城市中心被摧毀"""
+
+tx_k1_lose_citizens,"""檀君失去了忠誠的追隨者，人手不足以建立阿斯達！"""
+// end obj txt
+////
+
+//START GAME
+
+//FOUNDED CITY
+
+tx_k1_barracks,"""恭喜建成第一座兵營！"""
+tx_k1_mill,"""恭喜建成第一座工坊！"""
+tx_k1_temple,"""恭喜建成第一座神廟！"""
+tx_k1_university,"""恭喜建成第一所大學！"""
+//  tx_k1_warehouse,"""Congratulations on building your first warehouse!"""
+//  tx_k1_houses,"""Congratulations on building your first two houses!"""
+
+tx_k1_build_some_military,"""你在建立據點上已有進展，務必組建軍隊對付盜匪。他們隨時可能大舉來襲。"""
+
+//KUNSAN
+//  tx_k1_chieftan_arrived,"""An important chieftain has arrived from nearby Kunsan Village.  He is concerned about the future of the tribe, and seeks to join forces with anyone who can feed his people through the winter.  \n(Tribute the nomad %FOOD% food by the end of October and Kunsan will join you.)"""
+//  tx_k1_chieftan_arrived,"""An important chieftain has arrived from nearby Kunsan Village.  He is concerned about the future of the tribe, and seeks to join forces with anyone who can feed his people through the winter.  Whatever happens, don't allow him to perish!\n(Tribute Kunsan Village 400 food by the end of October and Kunsan will join you.)"""
+tx_k1_chieftan_complete,"""酋長代表族人向你致謝！"""
+// tx_k1_cit_mngr_hint,"""You can use the Citizen Manager to send your new citizens to harvest various resources (press Tab)"""
+
+
+tx_k1_cc_hurt,"""群山的城市中心遭到攻擊！快去防守！"""
+tx_k1_temple_hurt,"""群山的神廟遭到攻擊！快去防守！"""
+
+tx_k1_temple_failed,"""群山村民為失去神廟而哀號。"""
+tx_k1_temple_saved,"""群山的祭司感謝你保住神廟，其中一些人決定投身你的大業！"""
+
+//tx_k1_all_of_the_bandit_camps,"""All of the bandit camps have been destroyed!"""
+tx_k1_other_bandits_surrender,"""此地區的盜匪全都臣服於你的威勢與領導。"""
+
+//LOSE
+tx_k1_chieftan_dead,"""來訪的酋長被殺了！"""
+tx_k1_the_settlement_has_been,"""聚落已遭摧毀，人們對和平富足未來的希望也隨之破滅……"""
+tx_k1_kunsan_lose_01,"""已失去群山的支持。"""
+tx_k1_kunsan_lose_02,"""沒有他們的幫助，檀君與朝鮮可能的未來就此湮沒於歷史。"""
+//  tx_k1_kunsan_lose_01,"""Kunsan's support has been lost.  Without their help, Tangun and all his potential fade into nothingness, wiped out by uncivilized bandits."""
+tx_k1_tangun_has_been_slain_who,"""檀君遇害了。如今誰來領導百姓？"""
+
+
+//WIN
+tx_k1_tangun_has_created_a_safe,"""檀君為百姓打造出可以安身立命的樂土。"""
+tx_k1_this_is_but_the_first,"""這不過是漫長艱辛旅程的第一步。"""
+tx_k1_from_these_humble,"""從這卑微的起點，一個強大的國家如今得以崛起，為萬民帶來和平與富足。"""
+
+//BANDITS
+tx_k1_there_are_barbarians,"""盜匪在這一帶出沒。必須平定此地區。擴充兵力，清除區內所有盜匪營地。"""
+
+//HINT STUFF
+tx_k1_outpost_attack,"""盡快研發凹槽矛頭，讓哨站能抵禦來襲的盜匪！"""
+tx_k1_outpost_attack_title,"""研發凹槽矛頭"""
+
+//  tx_k1_nomad_angry,"""The nomads hold you responsible for the death of their chieftain!  They have come to wage war upon you!"""
+//  tx_k1_the_nomad_cant_afford,"""The chieftain can't afford to wait any longer.  He returns to his people to find some way for them survive the winter."""
+tx_k1_the_kunsan_cant_afford,"""檀君最初可望結盟的群山村，已因饑荒而全村覆滅。"""
+
+
+//DISPLAY NAMES
+tx_k1_name_bandit_camp,"""盜匪營地"""
+tx_k1_name_Tangun,"""檀君"""
+
+tx_k1_name_kunsan_chief,"""群山酋長"""
+
+tx_k1_name_human,"""韓國"""
+tx_k1_name_bandit,"""盜匪部落"""
+tx_k1_name_kunsan,"""群山村"""
+tx_k1_name_cinematic_human,"""韓國"""
+tx_k1_name_cinematic_bandit,"""盜匪部落"""
+
+//the first city the Koreans ever built
+tx_k1_name_asadal,"""阿斯達"""
+
+tx_k1_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k1_blurb_enough,"""夠了！"""
+

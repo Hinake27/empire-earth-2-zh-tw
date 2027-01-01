@@ -1,0 +1,158 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean2_killed,"""Your leader has been killed!"""
+
+tx_k2_blank,""""""
+
+////////////////////
+text_scen_k2_name,"""古朝鮮"""
+text_scen_k2_brief,"""[unused]"""
+text_scen_k2_victory,"""你獲勝了！"""
+text_scen_k2_loss,"""你戰敗了。"""
+text_scen_k2_hints,"""●　用斥候快速探索地圖。\n\n●　晉升到第II時代即可建造農田。\n\n●　能結盟就盡量結盟，因為遇上的勢力中必有敵人。\n\n●　找到盟友後，建造市場和貿易車隊，建立貿易路線。"""
+text_scen_k2_history,"""阿斯達已經建立。隨著城邦日益興盛，必須向外擴展以容納不斷增加的人口。然而疆界之外是未經探索的土地與陌生的民族。這些部族與城邦並未統一，卻也並非完全隔絕。一方的遭遇會影響其他各方的舉動。外交局勢隨時可能爆發動亂與戰爭。檀君必須決定如何以最好的方式，將各方納入朝鮮第一個統一國家。一旦此地區所有民族終歸一統，「晨靜之國」朝鮮便將成真。朝鮮百姓將享有更多安定、富足，以及自豪的民族認同。"""
+text_scen_k2_desc,"""阿斯達的聚落日益繁榮。人口增長，民生興旺。分支聚落不斷增加，將城邦的疆界推向未知的土地。但情勢逐漸明朗：住在這片土地上的並非只有檀君的子民。阿斯達終究會遇上鄰人。他們是友是敵？這些民族之間能否和睦共處？或許在統一的國家之下可以，一個比以往想像的更龐大、更強盛的國家。但第一步是建立哨站，看看外面有誰。\n\n探索此地區，與友善的部落結盟，消滅不友善者。"""
+text_scen_k2_date,"""約西元前900年"""
+
+
+//==OBJECTIVES==
+// (objectives can't use %ARGUMENTS%)
+//=PRIMARY=
+
+tx_k2_find_someone,"""探索並接觸鄰近文明"""
+
+tx_k2_find_chou,"""探索並找出周"""
+tx_k2_find_shang,"""探索並找出商"""
+tx_k2_find_donghu,"""探索並找出東胡"""
+
+tx_k2_prime_chou,"""摧毀周的所有城市中心，或與周結盟"""
+tx_k2_chou_found,"""你找到周了！據說他們勤勞誠實。周的市民看重文化與金錢，只要價錢合適就願意與你合夥做生意。（與周締結同盟，或摧毀他們所有的城市中心。）"""
+
+tx_k2_prime_shang,"""摧毀商的所有城市中心，或與商結盟"""
+tx_k2_shang_found,"""你找到商了！商是與中國接壤的大型聚落。商人仰慕大帝國，收到厚禮後便願投入檀君麾下。（與商締結同盟，或摧毀他們所有的城市中心。）"""
+
+tx_k2_donghu_found,"""你找到東胡了！東胡人行事詭祕、好勇鬥狠。當心！東胡人畏懼商，只要價錢合適，或許會考慮與你這弱小的文明結盟。（與東胡締結同盟，或摧毀他們所有的城市中心。）"""
+//this one gets replaced by the one after it:
+tx_k2_prime_donghu,"""摧毀東胡的所有城市中心，或與東胡結盟"""
+tx_k2_conq_donghu,"""東胡拒絕了一切結盟甚至和平的提議。摧毀他們所有的城市中心，征服他們！"""
+
+tx_k2_find_someone_short,"""探索"""
+
+tx_k2_find_chou_short,"""找出周"""
+tx_k2_find_shang_short,"""找出商"""
+tx_k2_find_donghu_short,"""找出東胡"""
+
+tx_k2_prime_chou_short,"""征服周或與之結盟"""
+tx_k2_chou_found_short,"""你找到周了！據說他們勤勞誠實。周的市民看重文化與金錢，只要價錢合適就願意與你合夥做生意。"""
+
+tx_k2_prime_shang_short,"""征服商或與之結盟"""
+tx_k2_shang_found_short,"""你找到商了！商是與中國接壤的大型聚落。商人仰慕大帝國，收到厚禮後便願投入檀君麾下。"""
+
+tx_k2_donghu_found_short,"""你找到東胡了！東胡人行事詭祕、好勇鬥狠。當心！東胡人畏懼商，只要價錢合適，或許會考慮與你這弱小的文明結盟。"""
+//this one gets replaced by the one after it:
+tx_k2_prime_donghu_short,"""征服東胡或與之結盟"""
+tx_k2_conq_donghu_short,"""征服東胡"""
+
+
+//=SECONDARY=
+tx_k2_epoch_two_long,"""晉升到第II時代以獲得新單位與科技"""
+tx_k2_epoch_two,"""晉升到第II時代"""
+
+tx_k2_flutes,"""我們遭到攻擊！研發凹槽矛頭，讓哨站能夠攻擊！"""
+tx_k2_flutes_short,"""研發凹槽矛頭"""
+
+//   tx_k2__ally_chou,"""Ally with Chou by offering them 1000 food with an alliance proposal"""
+//   tx_k2__ally_shang,"""Ally with Shang by offering them 500 gold, 500 stone and 500 wood with an alliance proposal"""
+//   tx_k2__ally_donghu,"""Ally with Donghu by offering them 1000 gold and 1000 stone with an alliance proposal"""
+
+tx_k2_peace_chou_long,"""摧毀周的城市中心，或向周進貢500食物講和"""
+tx_k2_peace_chou,"""確保與周和平"""
+tx_k2_peace_shang_long,"""摧毀商的城市中心，或向商進貢300黃金、300石材和300木材講和"""
+tx_k2_peace_shang,"""確保與商和平"""
+//this one isn't actually enabled:,
+tx_k2_peace_donghu_long,"""摧毀東胡的城市中心，或向東胡進貢1000黃金和1000石材講和"""
+tx_k2_peace_donghu,"""確保與東胡和平"""
+
+//tx_k2__impress_chou,"""Chou would be impressed if you earn the Economic Crown, and might offer an alliance"""
+tx_k2_impress_chou,"""讓周刮目相看"""
+tx_k2_impress_chou_long,"""若你從儉城修築一條道路到平安南道，周會刮目相看，或許願意結盟"""
+tx_k2_impress_shang,"""讓商刮目相看"""
+tx_k2_impress_shang_long,"""若你攻佔四塊領土，商會刮目相看，或許願意結盟"""
+tx_k2_impress_donghu,"""讓東胡刮目相看"""
+tx_k2_impress_donghu_long,"""若商被消滅，東胡會刮目相看，或許願意結盟"""
+
+//used by the editor:
+tx_k2_name_chou_territory,"""平安南道"""
+tx_k2_name_human_territory,"""全羅南道"""
+
+//=LOSE CONDITIONS=
+tx_k2_defend_cc,"""儉城被摧毀"""
+tx_k2_defend_cc_long,"""若起始城市中心被摧毀，你就會落敗。"""
+tx_k2_defend_tangun,"""檀君陣亡"""
+tx_k2_defend_tangun_long,"""若檀君陣亡，你就會落敗。"""
+
+
+// =END OBJECTIVES=
+////////////
+
+
+// CINEMATICS
+tx_k2_asadals_foothold_in_this,"""阿斯達在此地區的立足點已失，檀君只得放棄擴張國家的一切希望。"""
+tx_k2_tangun_is_dead,"""檀君死了！阿斯達將陷入一片混亂！"""
+
+//  tx_k2_tongi_rejects_but,"""Tongi rejects your proposal but offers to reconsider if you will declare war on Yemaek."""
+//  tx_k2_tongi_says_you_are,"""Tongi says you are weak-willed and easy to manipulate, and rejects your proposal!"""
+//  tx_k2_tongi_rejects_you,"""Tongi rejects your proposal!"""
+
+tx_k2_the_conflict_has_been,"""紛爭已經化解。隨之而來的是和睦與富足的希望。"""
+tx_k2_now_the_people_of_this,"""如今這片土地上的人民將團結在同一個國家之下。朝鮮。"""
+
+//  tx_k2_your_first_settlement_has,"""Your first settlement has been created!"""
+
+tx_k2_dead_chou,"""周的城市中心已全數被毀！"""
+tx_k2_dead_shang,"""商的城市中心已全數被毀！"""
+tx_k2_dead_donghu,"""東胡的城市中心已全數被毀！"""
+
+tx_k2_chou_ally_declare,"""周現在是你的盟友了！"""
+tx_k2_shang_ally_declare,"""商現在是你的盟友了！"""
+
+//25 MARCH 2004 - REMOVED YEMAEK, TONGI -- ONLY THREE AIs total (not five)
+
+tx_k2_shang_peace,"""商認為有必要向你開戰，但只要講和的禮物夠分量便會接受。\n（與商保持中立，並進貢%GOLD%黃金、%STONE%石材和%TIN%錫）"""
+tx_k2_donghu_peace,"""東胡有意向你開戰。"""
+tx_k2_chou_peace,"""周認為有必要向你開戰，但只要講和的禮物夠分量便會接受。\n（與周保持中立，並進貢%FOOD%食物）"""
+
+tx_k2_impressed,"""%PLAYER%對你的文明刮目相看，希望與你結盟！"""
+tx_k2_impressed_donghu,"""東胡很佩服你消滅商的手段。可惜以你如此好戰，此時與你結盟似乎並不明智。"""
+
+tx_k2_peace_done,"""%PLAYER%接受了你的求和之禮，承諾只要你守約，他們也會遵守和約。"""
+tx_k2_peace_soon,"""%PLAYER%對你的求和之禮很滿意，只要你停火，他們也樂於停火。"""
+
+
+tx_k2_donghu_rejects_ally,"""什麼，你也配與東胡平起平坐？你要為這般無禮付出代價！"""
+tx_k2_normal_rejects_ally,"""%PLAYER%或許願與你結盟，但有明確的要求。"""
+
+tx_k2_donghu_suspects_your,"""東胡對商的任何盟友都心存猜忌！"""
+
+
+tx_k2_also_seek_donghu,"""%PLAYER%建議你也去接觸東胡。"""
+tx_k2_also_seek_shang,"""%PLAYER%建議你也去接觸商。"""
+tx_k2_also_seek_chou,"""%PLAYER%建議你也去接觸周。"""
+
+tx_k2_inspired_peace,"""你的外交手腕促成了周與商的結盟！"""
+
+tx_k2_player_city_name,"""儉城"""
+tx_k2_chou_city_name,"""周都城"""
+tx_k2_shang_city_name,"""商都城"""
+tx_k2_donghu_city_name,"""東胡都城"""
+
+tx_k2_name_Tangun,"""檀君"""
+
+tx_k2_name_human,"""韓國"""
+tx_k2_name_chou,"""周"""
+tx_k2_name_shang,"""商"""
+tx_k2_name_donghu,"""東胡"""
+
+tx_k2_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k2_blurb_enough,"""夠了！"""
+

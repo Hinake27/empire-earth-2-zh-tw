@@ -1,0 +1,119 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_russian1_killed,"""Your leader has been killed!"""
+
+tx_r1_blank,""""""
+
+text_scen_r1_name,"""奧斯特利茲之後"""
+text_scen_r1_desc,"""奧斯特利茲之後。\n\n奧地利，1805年。\n\n全俄羅斯的沙皇亞歷山大，在奧斯特利茲慘敗於法軍之手後，率領殘兵退向帝國邊境的波蘭。拿破崙與得勝的法軍緊追在後，一心要俘虜他。亞歷山大必須進入奧洛穆茨布置防禦，阻擋拿破崙的前鋒，為部隊爭取時間撤回俄國。"""
+text_scen_r1_victory,"""你獲勝了！"""
+text_scen_r1_loss,"""你戰敗了。"""
+text_scen_r1_hints,"""> 派間諜偵察前方道路，但讓軍隊緊跟在後，以防他被發現。\n\n> 進入奧洛穆茨之前，與法軍交戰要謹慎。亞歷山大的軍隊太小，打不起大仗。\n\n> 派市民修復哨站和箭塔，讓它們協助防守。\n\n> 別忘了把單位升級為老兵或菁英。"""
+text_scen_r1_history,"""奧斯特利茲之戰或許是拿破崙最輝煌的勝利。他兵力居於劣勢、側翼受到威脅，卻以詭詐的調度誘使奧俄聯軍暴露弱點，再以麾下精銳迅雷一擊，將其擊潰。俄軍既震驚又蒙羞，迅速退出戰場。奧軍棄守戰場，同意以割地換取與法國皇帝的和平。俄國沙皇亞歷山大明白，不久之後他必然得再度面對拿破崙，他也明白自己的國家還沒準備好。"""
+text_scen_r1_date,"""1805"""
+
+//cinematic text
+tx_r1_intro1,"""全俄羅斯的沙皇亞歷山大率領殘兵，退向帝國邊境的波蘭。"""
+tx_r1_intro2,"""拿破崙與得勝的法國「大軍團」緊追在後，一心要俘虜他。"""
+tx_r1_intro3,"""亞歷山大必須進入奧爾米茨部署防禦，以挫敗拿破崙的先鋒，爭取時間讓部隊悄悄撤回俄羅斯。"""
+tx_r1_win1,"""法軍傷亡慘重，放棄追擊沙皇，撤退重整。俄軍得以返回家園。"""
+tx_r1_lose1,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r1_lose2,"""守城終究徒勞。看來已無法阻擋法軍這股銳不可當的洪流。"""
+
+//==OBJECTIVE TEXT== ; used in ddf
+tx_r1_enter_olmutz,"""把亞歷山大帶到奧洛穆茨"""
+tx_r1_enter_olmutz_desc,"""護送沙皇前往奧洛穆茨，但要提防敵軍巡邏隊。法軍前鋒很快就會抵達，偵察單位很可能已在這一帶！"""
+
+tx_r1_destroy_vanguard,"""擋住拿破崙的前鋒"""
+tx_r1_destroy_vanguard_desc,"""拿破崙的前鋒很快就會前來攻城。布防時間所剩無幾，盡快採集資源、修復防禦工事、增援軍隊。你不必殲滅拿破崙的全部兵力，只要擋得夠久，迫使他們撤退、等主力抵達才能再次進攻即可。這能爭取時間，讓亞歷山大返回俄國，不必擔心法軍繼續騷擾。"""
+
+
+//SECONDARY
+tx_r1_find_stables,"""偵察"""
+tx_r1_find_stables_desc,"""那支騎兵巡邏隊肯定來自附近的馬廄。若能查出馬廄位置，或許有助於守住奧洛穆茨。"""
+tx_r1_sabotage_stables,"""破壞法軍馬廄"""
+tx_r1_sabotage_stables_desc,"""破壞法軍馬廄，迫使法國騎兵撤退。不過要小心，不可直接攻擊馬廄，也別讓他們任何騎乘單位發現你，否則機會就沒了。另外，法軍前鋒主力肯定越來越近，破壞行動必須在他們抵達前完成。\n提示：務必讓軍事單位遠離，或設為停止開火。這樣間諜比較不會引人注意。"""
+tx_r1_cav_leaves,"""破壞！"""
+tx_r1_cav_leaves_desc,"""我們成功破壞了馬廄，拿破崙的騎兵被迫撤出本地區。"""
+
+
+//LOSE
+tx_r1_alexander_dies,"""亞歷山大陣亡"""
+tx_r1_alexander_dies_desc,"""若沙皇戰死沙場，俄國將陷入大亂。"""
+tx_r1_defend_olmutz,"""奧洛穆茨城市中心被摧毀或佔領"""
+tx_r1_defend_olmutz_desc,"""奧洛穆茨城必須留在俄軍手中，才能阻擋拿破崙的進軍。"""
+
+
+// end obj txt
+////
+
+//START GAME
+
+
+//DIALOGUE BOX STUFF
+
+tx_r1_french_flee,"""法軍逃了！"""
+tx_r1_french_flee_desc,"""法軍傷亡慘重，放棄追擊沙皇，撤退重整。俄軍得以返回家園。"""
+tx_r1_alexander_dead,"""亞歷山大陣亡了。"""
+tx_r1_alexander_dead_desc,"""沙皇陣亡，再也沒有人能領導俄國抵禦拿破崙！"""
+tx_r1_olmutz_destroyed,"""奧洛穆茨遭到洗劫！"""
+tx_r1_olmutz_destroyed_desc,"""守城終究徒勞。看來已無法阻擋法軍這股銳不可當的洪流。"""
+tx_r1_ambush,"""被發現了！"""
+tx_r1_ambush_desc,"""一支騎兵巡邏隊發現了我們！準備戰鬥！"""
+tx_r1_vanguard,"""前鋒抵達"""
+tx_r1_vanguard_desc,"""拿破崙的前鋒主力到了！準備迎擊！"""
+
+
+//DISPLAY NAMES
+tx_r1_Alexander,"""亞歷山大"""
+tx_r1_Napoleon,"""拿破崙"""
+tx_r1_Olmutz,"""奧洛穆茨"""
+tx_r1_Academy,"""奧洛穆茨學院"""
+tx_r1_OlmutzHighlands,"""奧洛穆茨高地"""
+tx_r1_OlmutzHills,"""奧洛穆茨丘陵"""
+tx_r1_OlmutzOutskirts,"""奧洛穆茨郊外"""
+tx_r1_OlmutzApproach,"""奧洛穆茨進城路"""
+text_r1_vanguard_timer,"""前鋒抵達時間"""
+text_r1_defend_timer,"""守住奧洛穆茨"""
+text_russian_hero_hurt,"""亞歷山大受傷了！"""
+text_russian_hero_hurt_desc,"""亞歷山大受傷了！沙皇絕不能倒下，否則一切就完了！"""
+
+//Campaign specific object names
+tx_utn_rus_univer_sname,"""俄羅斯大學"""
+tx_utn_rus_univer_name,"""大學"""
+vtt_unit_RussianUniversity,"""致力於增進知識的建築。讓市民駐守大學即可產生科技點數。生產間諜。"""
+
+tx_utn_Napoleon_name,"""拿破崙．波拿巴"""
+tx_utn_Napoleon_pname,"""拿破崙"""
+tx_utn_Napoleon_sname,"""拿破崙．波拿巴"""
+vtt_unit_Napoleon,"""拿破崙．波拿巴。史上最偉大的軍事奇才之一。"""
+
+tx_utn_Alexander_name,"""亞歷山大．羅曼諾夫"""
+tx_utn_Alexander_pname,"""亞歷山大"""
+tx_utn_Alexander_sname,"""亞歷山大．羅曼諾夫"""
+vtt_unit_Alexander,"""亞歷山大．羅曼諾夫。俄國最偉大的沙皇之一。"""
+
+tx_utn_RuscityCenter_name,"""俄羅斯城市中心"""
+tx_utn_RuscityCenter_sname,"""俄羅斯城市中心"""
+vtt_unit_RusCityCenter,"""這是俄羅斯城市的核心，也是市民交付資源的地點。城市中心周邊提供下列效益：治療受損單位，並提高所有建築的抗佔領能力。市民、斥候和領袖在城市中心生產。可讓單位進駐，提高交付資源的加成。"""
+
+tx_utn_Cossack_name,"""哥薩克騎兵"""
+tx_utn_Cossack_pname,"""哥薩克騎兵"""
+tx_utn_Cossack_sname,"""哥薩克騎兵"""
+vtt_unit_Cossack,"""俄羅斯哥薩克是兇猛的騎兵。這些輕騎乘部隊憑藉速度與韌性，對輕砲和重騎乘單位享有相剋加成。"""
+
+tx_utn_ImperialGuard_name,"""帝國近衛軍"""
+tx_utn_ImperialGuard_pname,"""帝國近衛軍"""
+tx_utn_ImperialGuard_sname,"""帝國近衛軍"""
+vtt_unit_ImperialGuard,"""帝國近衛軍由拿破崙的精銳老兵組成。這些重步兵對輕騎乘和輕砲單位享有相剋加成。"""
+
+tx_utn_Conscript_name,"""徵召兵"""
+tx_utn_Conscript_pname,"""徵召兵"""
+tx_utn_Conscript_sname,"""徵召兵"""
+vtt_unit_Conscript,"""俄羅斯徵召兵來自祖國龐大的人力儲備。雖然訓練不精，這些強悍的重步兵對輕騎乘和輕砲單位仍享有加成。"""
+
+
+
+
+
+

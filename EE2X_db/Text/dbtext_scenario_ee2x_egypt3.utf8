@@ -1,0 +1,115 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_e3_killed,"""Your leader has been killed."""
+//,
+text_scenario_e3_shot0,"""西元前2175年，埃及——偉大的法老尼斐爾卡拉二世乘上巨舟與眾神同在，轉眼已過十年。"""
+text_scenario_e3_shot1,"""眾神想必正在哭泣，因為敬愛的領袖辭世後的十年間，萬物生命之源的大尼羅河，每次氾濫帶來的恩澤一年少過一年。"""
+text_scenario_e3_shot2,"""糧食匱乏，人民自覺受了詛咒。\n法老的寵臣、「荷魯斯之子」肯薩，昔日被視為人民的守護者，如今人民再度寄望於他。"""
+text_scenario_e3_shot3,"""但這次他並非以守護者之姿前來，而是怒火中燒，揮舞著復仇之劍。"""
+text_scenario_e3_shot4,"""人民正在挨餓，竟淪落到彼此相食，甚至啃食亡者的屍身。"""
+text_scenario_e3_shot5,"""這種褻瀆死者的行徑必須停止！"""
+//,
+text_scenario_e3_open1,"""率部前往法老陵墓，平定當地的暴亂。別因為他們只是平民就手軟，眾神要求我們守護聖地。\n\n消滅你遇到的一切武力。"""
+text_scenario_e3_open2,"""我們還必須守衛法老的陵墓。若陵墓遭玷污、寶藏遭掠奪，我們必將承受眾神的震怒。"""
+//,
+text_scenario_e3_starving1,"""我們好餓！我們快餓死了！把糧倉裡的穀物交出來，否則就承受末日之神雅古斯的怒火！"""
+// text_scenario_e3_starving2,"""EgyptName3"""
+//,
+text_scenario_e3_monument,"""索貝克紀念碑已經完工。"""
+//,
+text_scenario_e3_tombdead,"""法老陵墓受到嚴重破壞，盜墓者洗劫了其中財寶！\n末日真的降臨了！"""
+//,
+text_scenario_e3_dead1,"""肯薩陣亡了！一切都完了！"""
+//,
+text_scenario_e3_artifact1freed,"""我們剿除了一些塔薩盜賊，尋回了王后權杖。"""
+text_scenario_e3_artifact2freed,"""我們剿除了一些塔薩盜賊，尋回了拉神黃金圓盤。"""
+text_scenario_e3_artifact3freed,"""我們剿除了一些塔薩盜賊，尋回了索貝克王冠。"""
+text_scenario_e3_artifact4freed,"""我們剿除了一些塔薩盜賊，尋回了荷魯斯之矛。"""
+text_scenario_e3_artifactssafe,"""我們已尋回所有失落的聖物，歸還陵墓。"""
+//,
+text_scenario_e3_win1,"""我們粉碎了雅古斯塔薩邪教，恢復了王國秩序！\n\n眾神如今必定會再次對我們展露笑顏。"""
+//,
+text_scenario_e3_heroheal,"""肯薩的生命值岌岌可危！快讓他撤到安全處！"""
+text_scenario_e3_tombheal,"""法老陵墓屢遭攻擊，正被人玷污！派兵阻止這褻瀆行徑繼續下去！"""
+//,
+text_scenario_e3_monument1,"""大金字塔已經動工。"""
+text_scenario_e3_name2,"""埃及"""
+text_scenario_e3_name3,"""黑日"""
+text_scenario_e3_name4,"""雅古斯塔薩邪教"""
+text_scenario_e3_name5,"""利比亞人"""
+text_scenario_e3_name6,"""底比斯"""
+text_scenario_e3_name7,"""法老陵墓"""
+text_scenario_e3_name8,"""代爾塔薩"""
+text_scenario_e3_name9,"""家族祠堂"""
+text_scenario_e3_name10,"""雅古斯的塔薩祭司"""
+text_scenario_e3_name11,"""雅古斯的塔薩士兵"""
+text_scenario_e3_name12,"""利比亞"""
+text_scenario_e3_name13,"""吉薩"""
+
+tx_eg_monument_sobek_name,"""索貝克紀念碑"""
+tx_eg_monument_sobek_verbose,"""索貝克紀念碑"""
+
+//,
+text_scenario_e3_1_briefer,"""剷除威脅埃及的雅古斯塔西教派。（摧毀塔西教派的所有城市中心。）"""
+
+
+tx_e3_found_artifact_title,"""發現聖物！"""
+tx_e3_found_artifact_1,"""我們找到王后權杖了！佔領或摧毀雅古斯紀念碑！"""
+tx_e3_found_artifact_2,"""我們找到太陽神拉的黃金圓盤了！佔領或摧毀雅古斯紀念碑！"""
+tx_e3_found_artifact_3,"""我們找到索貝克王冠了！佔領或摧毀雅古斯紀念碑！"""
+tx_e3_found_artifact_4,"""我們找到荷魯斯之矛了！佔領或摧毀雅古斯紀念碑！"""
+
+
+tx_e3_artifact_building_se,"""戰役－雅古斯紀念碑"""
+tx_e3_artifact_building_dn,"""雅古斯紀念碑"""
+tx_e3_artifact_building_vtt,"""塔西人為崇拜雅古斯而建的陰森紀念碑。（佔領或摧毀它。）"""
+
+
+//CAMP
+text_scen_e3_name,"""鱷魚的微笑"""
+text_scen_e3_brief,""""""
+text_scen_e3_victory,"""你獲勝了！"""
+text_scen_e3_loss,"""你戰敗了。"""
+text_scen_e3_hints,""" > 壯大你的軍力，只防守必要之處。別想一次與所有人為敵。\n\n > 務必善用肯薩的集結之力，它可能扭轉戰局！\n\n > 派斥候探明前方地形。\n\n > 完成的次要目標越多，下一關可選擇的援軍就越多。"""
+text_scen_e3_history,"""相傳尼斐爾卡拉是埃及第6王朝的末代君主，事實上也是古王國時期最後一位重要的統治者，其後便進入埃及學家所稱的第一中間期。據記載，他在位可能長達94年（部分埃及學家認為是64年），是古埃及史上最長的統治。他大約6歲即位，因此想必活到了100歲。"""
+text_scen_e3_desc,"""劇本簡介：\n\n埃及，西元前2175年至西元前2164年。偉大的法老尼斐爾卡拉搭上大船，前往與眾神同在，轉眼已過了十年。眾神想必正在哭泣，因為在敬愛的領袖逝世後的這十年間，萬物生命之源的偉大尼羅河，每次氾濫帶來的收穫一年比一年少。糧食匱乏，人民覺得自己受了詛咒。法老的寵臣、「荷魯斯之子」肯薩，昔日被人民視為守護者，如今大家再度把希望寄託在他身上。然而他這次並非以守護者之姿前來，而是帶著復仇之火。人民飢餓難耐，竟淪落到人吃人，甚至連死者的遺體也不放過。這種褻瀆死者的暴行必須停止！\n\n > 消滅食人盜墓者（雅古斯塔西教派），保護家族陵墓。\n\n > 黑日盜匪仍不斷騷擾埃及。"""
+text_scen_e3_date,"""西元前2175年"""
+text_scen_e3_pobj1,"""摧毀雅古斯塔西教派"""
+text_scenario_e3_verbose1,"""莊稼歉收，人民挨餓，死亡籠罩大地。\n\n在這艱困時刻，降臨在我們身上的不只有饑荒與瘟疫，還有瘋狂。民間興起一個激進教派，聲稱末日已至，眾神詛咒了我們。他們號召每個男女老幼脫離法老的統治，加入他們。他們自稱塔西人，這個名字取自一個早已消亡、崇拜死亡與毀滅的文化，並在各地犯下駭人暴行。他們甚至開始襲擊家族墓塚與陵墓，大肆劫掠，還啃食剛下葬的死者。我們必須終止這些慘劇。率領一支軍隊保護家族陵墓，剿滅可怕的雅古斯塔西教派。\n\n > 搜索並殲滅雅古斯塔西教派。（摧毀塔西教派的所有城市中心。）"""
+
+tx_e3_revolt_quelled,"""利比亞叛亂已經平定！他們再也無法侵擾埃及。"""
+
+text_scen_e3_pobj2,"""尋回聖物"""
+text_scenario_e3_verbose2,"""盜墓者闖入法老陵墓，偷走了無價的聖物！我們必須將它們尋回！\n聖物共有四件：王后權杖、太陽神拉的黃金圓盤、索貝克王冠與荷魯斯之矛。\n盜墓者肯定把這些聖物藏得很隱密！\n\n > 追查並揪出偷走這些珍寶的竊賊。"""
+
+text_scen_e3_pobj3,"""王后權杖"""
+text_scenario_e3_verbose3,"""搜尋王后權杖，擊敗塔西人將它奪回。"""
+
+text_scen_e3_pobj4,"""太陽神拉的黃金圓盤"""
+text_scenario_e3_verbose4,"""搜尋太陽神拉的圓盤，擊敗塔西人將它奪回。"""
+
+text_scen_e3_pobj5,"""索貝克王冠"""
+text_scenario_e3_verbose5,"""搜尋索貝克王冠，擊敗塔西人將它奪回。"""
+
+text_scen_e3_pobj6,"""荷魯斯之矛"""
+text_scenario_e3_verbose6,"""搜尋荷魯斯之矛，擊敗塔西人將它奪回。"""
+
+text_scen_e3_sobj1,"""建立新聚落"""
+text_scenario_e3_verbose7,"""為了保護法老陵墓，我們應在吉薩領土建立聚落，以便更妥善地祭祀與守衛法老陵墓。\n > 取得吉薩領土的控制權。"""
+
+text_scen_e3_sobj2,"""採集6000穀物"""
+text_scenario_e3_verbose8,"""食物是我們最珍貴的資源。採集6000食物以供養人民與軍隊。"""
+
+tx_e3_grain_done,"""穀物大量盈餘，農夫得以投身埃及軍隊。"""
+
+text_scen_e3_sobj3,"""平定利比亞叛亂"""
+text_scenario_e3_verbose10,"""我們與利比亞人之間脆弱的停戰協定遭到雅古斯塔西教派破壞，他們已起兵反抗我們。將他們的村落夷為平地，平定利比亞叛亂。（摧毀利比亞境內的所有利比亞建築物。）"""
+
+text_scen_e3_sobj4,"""建造小型紀念碑"""
+text_scenario_e3_verbose9,"""為了安撫尼羅河眾神並鼓舞人民，建造一座紀念索貝克的小型紀念碑。埃及人民會十分欣慰。"""
+
+text_scen_e3_lobj1,"""保護法老陵墓"""
+text_scenario_e3_verbose11,"""法老陵墓必須完好無損。阻止飢餓的農民破壞法老陵墓、犯下駭人的褻瀆之舉。\n > 不可讓法老陵墓被摧毀。"""
+
+text_scen_e3_lobj2,"""肯薩必須存活"""
+text_scenario_e3_verbose12,"""肯薩必須活著見證眾神的旨意實現。"""

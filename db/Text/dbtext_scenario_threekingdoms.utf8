@@ -1,0 +1,82 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_sekigahara_killed,"""Your leader has been killed!"""
+
+// THREE KINGDOMS WEI,
+text_scen_tk_wei_name,"""三國－魏"""
+text_scen_tk_wei_brief,""""""
+text_scen_tk_wei_victory,"""你獲勝了！"""
+text_scen_tk_wei_loss,"""你戰敗了。"""
+text_scen_tk_wei_hints,"""●　特殊規則：本劇本不需採集資源。每隔幾秒，會依你控制的領土數量獲得資源。需要更多資源，就佔領更多領土！\n\n●　記住，你只需攻下蜀、吳的都城領土。別浪費力氣打不必要的仗！\n\n●　蜀明顯弱於吳，應該較容易消滅。\n\n●　你或許能與烏桓或羌結盟，但直接征服他們的土地對你可能更有利。\n\n●　走水路前往建業也許比任何陸路都容易，陸路很可能得穿過更多蜀、吳領土。"""
+text_scen_tk_wei_history,"""220年，丞相曹丕去職，自立為魏帝，漢朝就此正式終結。天下其餘各地早已分崩為數股勢力，其中以蜀、吳為首，但魏國如今躍居群雄之首。此後60年間，三方戰火不斷，蜀、吳多半聯手抵禦魏的進逼。然而蜀最終於263年亡於魏，吳也在280年覆滅。兩大勁敵既滅，魏便成為中原無可爭議的霸主，當時掌權的晉遂建立晉朝，國祚延續至420年。"""
+text_scen_tk_wei_desc,"""時值西元230年。過去十年間，中國的漢朝覆亡，三個強大的王國興起，各自圖謀建立王朝。西南方的蜀國正鞏固根基，與鄰邦締結通商及外交關係。東南方的吳國航海業蓬勃，戰略位置也相對安穩。然而北方的魏國已將眾多州郡納入版圖，正準備揮舞其雄師南下，消滅兩大對手，一統天下。吳、蜀很快明白，唇齒相依，否則唯有各自覆亡。\n\n資源來自控制領土，而非市民採集。專心作戰吧。\n\n攻下建業與成都領土，率領魏國擊敗吳、蜀！"""
+text_scen_tk_wei_date,"""西元230-480年"""
+text_scen_tk_wei_capture_shu,"""攻下成都領土"""
+text_scen_tk_wei_capture_wu,"""攻下建業領土"""
+text_scen_tk_wei_lose,"""失去許昌領土的控制權"""
+
+// THREE KINGDOMS WU,
+text_scen_tk_wu_name,"""三國－吳"""
+text_scen_tk_wu_brief,""""""
+text_scen_tk_wu_victory,"""你獲勝了！"""
+text_scen_tk_wu_loss,"""你戰敗了。"""
+text_scen_tk_wu_hints,"""●　特殊規則：本劇本不需採集資源。每隔幾秒，會依你控制的領土數量獲得資源。需要更多資源，就佔領更多領土！\n\n●　你只需攻下魏的都城領土。別把力氣耗在不必打的仗上！\n\n●　蜀相較於你或魏都較弱，但值得作為盟友加以保護。\n\n●　不惜一切保護建業，並提防海上攻擊。陸上來犯的敵軍你看得見，戰船卻能更直接地攻擊建業。\n\n●　你或許能與羌或烏桓結盟，他們可能助你對抗魏。"""
+text_scen_tk_wu_history,"""220年，丞相曹丕去職，自立為魏帝，漢朝就此正式終結。天下其餘各地早已分崩為數股勢力，其中以蜀、吳為首，但魏國如今躍居群雄之首。此後60年間，三方戰火不斷，蜀、吳多半聯手抵禦魏的進逼。然而蜀最終於263年亡於魏，吳也在280年覆滅。兩大勁敵既滅，魏便成為中原無可爭議的霸主，當時掌權的晉遂建立晉朝，國祚延續至420年。"""
+text_scen_tk_wu_desc,"""時值西元230年。過去十年間，中國的漢朝覆亡，三個強大的王國興起，各自圖謀建立王朝。西南方的蜀國正鞏固根基，與鄰邦締結通商及外交關係。東南方的吳國航海業蓬勃，戰略位置也相對安穩。然而北方的魏國已將眾多州郡納入版圖，正準備揮舞其雄師南下，消滅兩大對手，一統天下。吳、蜀很快明白，唇齒相依，否則唯有各自覆亡。\n\n資源來自控制領土，而非市民採集。專心作戰吧。\n\n攻下許昌領土，率領吳國擊敗魏！"""
+text_scen_tk_wu_date,"""西元230-480年"""
+text_scen_tk_wu_capture_wei,"""與蜀共同控制許昌、建業與成都"""
+tx_tk_wu_capture_wei_long,"""與蜀聯手取得並維持許昌、建業與成都領土的控制權。"""
+text_scen_tk_wu_lose,"""吳、蜀既未控制建業領土，也未控制成都領土"""
+text_scen_tk_wu_lose_long,"""若建業和成都領土皆不在吳或蜀手中，你就會落敗"""
+
+//cities / territories
+tx_tk_display_name_Xuchang,"""許昌"""
+tx_tk_display_name_Jianye,"""建業"""
+tx_tk_display_name_Chengdu,"""成都"""
+tx_tk_display_name_Fankou,"""樊口"""
+tx_tk_display_name_Red_Cliffs,"""赤壁"""
+tx_tk_display_name_Yidu,"""宜都"""
+tx_tk_display_name_Baidicheng,"""白帝城"""
+tx_tk_display_name_Qingzhou,"""青州"""
+tx_tk_display_name_Bingzhou,"""并州"""
+tx_tk_display_name_Changan,"""長安"""
+tx_tk_display_name_Changsha,"""長沙"""
+tx_tk_display_name_Liadong,"""遼東"""
+tx_tk_display_name_Xizhou,"""西州"""
+tx_tk_display_name_Liangzhou,"""涼州"""
+tx_tk_display_name_Wuhuan,"""烏桓"""
+tx_tk_display_name_Qiang,"""羌"""
+
+//explain the special resource model here
+tx_tk_no_gathering,"""本劇本不需用市民採集資源。\n（詳見第一則提示。）"""
+
+//3King-Wu_intro.mp3
+
+//  tx_tk_cine_intro_01,"""The year is 230 AD."""
+//  tx_tk_cine_intro_02,"""The past ten years have seen the end of the Han Dynasty in China and the emergence of three powerful kingdoms attempting to build their own dynasties."""
+//  tx_tk_cine_intro_03,"""In the southwest, the Shu Kingdom works to consolidate its position and form ties of trade and diplomacy with its neighbors."""
+//  tx_tk_cine_intro_04,"""In the southeast, the Wu kingdom enjoys a booming seafaring industry and a relatively protected strategic position."""
+//  tx_tk_cine_intro_05,"""However, in the north, the Wei Kingdom has brought many provinces under its control and now prepares to send its impressive army southward to eliminate its two main rivals and establish complete control over China."""
+//  tx_tk_cine_intro_06,"""The kingdoms of Wu and Shu quickly realize they must stand together or perish alone."""
+
+
+//3King-Wu_Lose.mp3
+
+tx_tk_cine_wei_win_01,"""歷經漫長血戰，魏軍終於征服了敵人。"""
+tx_tk_cine_wei_win_02,"""三國的灰燼之中，想必將誕生新的王朝。"""
+
+
+//3King-Wu_Win.mp3
+
+tx_tk_cine_wu_win_01,"""魏征服吳、蜀的圖謀已遭挫敗，其人民被征服，土地由敵國瓜分。"""
+
+tx_tk_name_wei,"""魏"""
+tx_tk_name_wu,"""吳"""
+tx_tk_name_shu,"""蜀"""
+tx_tk_name_qiang,"""羌"""
+tx_tk_name_wuhuan,"""烏桓"""
+
+tx_tk_blurb_territory_count,"""%PLAYER%擁有的領土：%COUNT%"""
+tx_tk_blurb_territory_owner,"""%PLAYER%控制%TERRITORY%"""
+tx_tk_blurb_resource_timer,"""資源收成：%TIME%"""
+tx_tk_blurb_territory_owner_x,"""%TERRITORY%的控制者：%PLAYER%"""

@@ -1,0 +1,118 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean7_killed,"""Your leader has been killed!"""
+
+tx_k7_blank,""""""
+
+// 7,
+text_scen_k7_name,"""騙局"""
+text_scen_k7_brief,"""[BLANK]"""
+text_scen_k7_victory,"""你獲勝了！"""
+text_scen_k7_loss,"""你戰敗了。"""
+text_scen_k7_hints,"""●　記住，中國人是你的盟友……但只是名義上。\n\n●　你必須搶在中國之前攻佔百濟和高句麗。\n\n●　若你搶在中國人之前拿下百濟和高句麗，他們很可能直接對你發動全面攻擊。\n\n●　可利用你的海邊村落安全地捕魚取得食物。"""
+text_scen_k7_history,"""七世紀後期，新羅與中國結盟，以抵禦高句麗與百濟的侵略。中國派兵前來協助新羅作戰，但新羅無法相信中國在征服那些領土後會拱手讓出……因此新羅必須搶在中國之前拿下百濟與高句麗，否則永遠無法將中國擋在半島之外！"""
+text_scen_k7_desc,"""668年，中國與新羅百姓締結軍事盟約，以擊敗高句麗與百濟。新羅追求統一，中國則謀求重新成為半島上的霸權。倘若新羅無法統合朝鮮人民，中國將分而治之，逐步併吞同化整個地區。新羅的領導者明白，必須在中國於半島站穩腳跟之前擊敗敵人。\n\n搶在中國之前征服百濟與高句麗，並準備迎戰中國的進攻！"""
+text_scen_k7_date,"""西元668年"""
+
+text_scen_k7_pobj1,"""攻佔並守住百濟領土"""
+text_scen_k7_pobj1A,"""搶在中國之前攻佔百濟領土，阻止中國人成為半島的主宰勢力。"""
+text_scen_k7_pobj2,"""攻佔並守住高句麗領土"""
+text_scen_k7_pobj2A,"""搶在中國之前攻佔高句麗領土，阻止中國人成為半島的主宰勢力。"""
+text_scen_k7_pobj3,"""奪取所有中國領土"""
+text_scen_k7_pobj3A,"""讓中國人在地圖上不剩任何領土，將他們逐出半島！"""
+
+text_scen_k7_prevent_china,"""中國控制半島"""
+text_scen_k7_prevent_china1,"""只要中國同時控制百濟和高句麗領土，其勢力就會大到無法抵擋。"""
+text_scen_k7_pobj4,"""金庾信將軍陣亡"""
+text_scen_k7_pobj4A,"""金庾信將軍是你的軍事領袖，擁有特殊能力，務必善用並加以保護。"""
+text_scen_k7_pobj5,"""武烈王駕崩"""
+text_scen_k7_pobj5A,"""武烈王擁有祭司的能力，務必善用並加以保護。"""
+
+text_scen_k7_sobj1,"""轉化元曉投身你的大業"""
+text_scen_k7_sobj1A,"""轉化元曉投身你的大業，並讓他留在你這邊。轉化元曉的玩家，也能掌控元曉家鄉領土上的追隨者。"""
+
+
+
+//  tx_k7_intro_shot0,"""Korea, 668 A.D."""
+//  tx_k7_intro_shot1,"""The combined forces of China and Silla threaten to overwhelm both Koguryo and Paekche."""
+//  tx_k7_intro_shot2,"""But the alliance is uneasy, and whomever first defeats Koguryo and Paekche \nwill have the advantage when the alliance crumbles."""
+
+//  tx_k7_the_chinese_and_the,"""The Chinese and the people of Silla formed a military pact to defeat Koguryo and Paekche in the year 668."""
+//  tx_k7_while_silla_sought,"""While Silla sought unification, China sought a way to establish itself once again as the preeminent power on the peninsula."""
+//  tx_k7_if_silla_could_not_unite,"""If Silla could not unite the people of Korea, China would divide, conquer and slowly assimilate the entire region."""
+//  tx_k7_the_leaders_of_silla_knew,"""The leaders of Silla knew this meant defeating their enemies before China could get firmly established in Korea."""
+
+
+tx_k7_chinese_forces_move,"""中國軍隊"""
+tx_k7_chinese_forces_move_desc,"""你的中國盟友正派兵攻打百濟和高句麗！搶在他們之前！"""
+tx_k7_chinese_reinforce,"""中國增援"""
+tx_k7_chinese_reinforce_desc,"""盟軍中國援軍正在路上！別讓他們攻下百濟或高句麗！"""
+tx_k7_chinese_moving_pa,"""中國進軍"""
+tx_k7_chinese_moving_pa_desc,"""盟軍中國部隊正推進攻打百濟！搶先攻下！"""
+tx_k7_chinese_moving_ko,"""中國進軍"""
+tx_k7_chinese_moving_ko_desc,"""盟軍中國部隊正轉往攻打高句麗！搶先攻下！"""
+tx_k7_chinese_capture_p,"""中國進犯百濟"""
+tx_k7_chinese_capture_p_desc,"""盟軍中國部隊正企圖攻佔百濟！"""
+tx_k7_chinese_capture_k,"""中國進犯高句麗"""
+tx_k7_chinese_capture_k_desc,"""盟軍中國部隊正企圖攻佔高句麗！"""
+
+
+tx_k7_you_have_defeated_the,"""你已擊敗中國軍隊！"""
+tx_k7_paekche_captured,"""攻下百濟"""
+tx_k7_paekche_captured_desc,"""百濟都城是你的了！"""
+tx_k7_koguryo_captured,"""攻下高句麗"""
+tx_k7_koguryo_captured_desc,"""高句麗都城是你的了！"""
+
+
+tx_k7_china_has_conquered,"""中國攻佔了百濟都城。有此立足點，他們在此地區投射武力的能力就此鞏固。"""
+tx_k7_china_has_captured,"""中國攻佔了高句麗都城。有此立足點，他們在此地區投射武力的能力就此鞏固。"""
+tx_k7_kim_yusin_has_fallen,"""金庾信陣亡了。沒有他，新羅百姓無法獲勝。"""
+tx_k7_king_muryol_is_no_more,"""沒有武烈王，新羅百姓無法獲勝。"""
+
+
+//IMPOSSIBLE LOCKUP SITUATIONS
+//intended for use with PrintMessageFromPlayer:
+tx_k7_surrender_to_silla_01,"""這場爭戰正撕裂我們的國家、屠戮我們的百姓！"""
+tx_k7_surrender_to_silla_02,"""新羅啊，我們向你投降！願我們日後能一同將中國逐出！"""
+
+tx_k7_now_you_must_repel_the,"""現在你必須把中國軍隊趕出統一後的國土！"""
+
+
+tx_k7_the_three_kingdoms_are,"""三國如今合而為一，中國錯失了奪取半島領土的良機。看著他們倉皇逃回故土，新羅戰士倍感自豪與榮耀，"""
+tx_k7_but_none_of_them_are_fool,"""但沒有人傻到相信這宿敵會就此久不來犯。"""
+
+
+tx_k7_there__its_wonhyo_a,"""快看！那是佛教的精神領袖元曉。轉化他，我們定能得到一些盟友！"""
+tx_k7_wonhyo_joins,"""元曉加入"""
+tx_k7_wonhyo_joins_desc,"""元曉答應投身你的大業，他的追隨者也站到你這邊了！"""
+tx_k7_wonhyo_enticed,"""元曉離去"""
+tx_k7_wonhyo_enticed_desc,"""元曉受人引誘背棄了你的大業，他的追隨者也不再支持新羅！"""
+
+//tx_k7_china_is_ally,"""Remember, the Chinese are your allies ... but only in name."""
+
+tx_k7_the_deal,"""控制半島"""
+tx_k7_the_deal_desc,"""搶在中國征服之前，攻佔並守住百濟與高句麗領土。記住，中國人是你的盟友……但只是名義上。"""
+
+///DISPLAY NAMES
+
+tx_k7_name_unit_Wonhyo,"""元曉"""
+tx_k7_name_unit_kingmuryol,"""武烈王"""
+tx_k7_name_unit_kimyusin,"""金庾信"""
+tx_k7_name_build_sillacity,"""新羅城市中心"""
+tx_k7_name_build_paekchecity,"""百濟城市中心"""
+tx_k7_name_build_koguryocity,"""高句麗城市中心"""
+
+tx_k7_name_Silla,"""新羅"""
+tx_k7_name_Shanghai,"""上海"""
+tx_k7_name_Pyongyang,"""平壤"""
+tx_k7_name_Kusong,"""龜城"""
+
+tx_k7_name_human,"""新羅"""
+tx_k7_name_paekche,"""百濟"""
+tx_k7_name_koguryo,"""高句麗"""
+tx_k7_name_china,"""中國"""
+
+tx_k7_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k7_blurb_chinese_terr,"""中國領土：%COUNT%"""
+
+

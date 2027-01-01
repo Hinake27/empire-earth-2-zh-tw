@@ -1,0 +1,59 @@
+﻿// Gerneral Scenario info
+txt_scen_m5_name,"""非洲的自由"""
+txt_scen_m5_brief,"""不應使用"""
+txt_scen_m5_victory,"""你勝利了"""
+txt_scen_m5_loss,"""你輸了"""
+txt_scen_m5_hints,"""> 盡可能多出口貝林礦，這會解鎖任務中的其他功能。\n\n> 用飛機轟炸奈洛比的防禦工事。\n\n> 把作戰計畫送給盟友。\n\n> 贏得王冠時，將領袖或英雄升級為最高領袖，並讓他駐守要塞，使整個文明受益。\n\n> 讓英雄組成軍隊，壯大兵力。\n\n> 先摧毀插有旗幟的敵方建築。\n\n> 讓貝林礦卡車要走的道路保持淨空。敵人知道你必須走這條路，一定會設法攔截你的貨運。"""
+txt_scen_m5_history,"""巴里迪．哈塔里．尼亞馬以高明的戰略，帶領族人贏得瓦吉爾之戰。他們斷了布爾克內吉人的力量來源，克服看似無法翻越的劣勢，擊敗了對手。環球公司眼看布爾克內吉盟友在當地幾乎已無足輕重，決定親自出手，傾全力奪權、直接對抗馬賽人。環球公司聲稱要動用保安部隊，維持這個動盪國家的和平，隨即迅速擴充軍備，大舉出兵。"""
+//txt_scen_m5_desc,"""Without the strong leadership of Kesho Mwizi, the Burkeneji are at their weakest. The time to claim Nairobi and rid the country of Globo Corps treachery is at hand!"""
+txt_scen_m5_date,"""2039年春"""
+tx_fe_prog_EE2X_Maasai5,"""失去凱肖．穆維齊的強力領導後，布爾克內吉人正處於最虛弱的時候。馬賽人切斷了敵人的豐富貝林礦源，給予重創，如今卻面臨艱難的兩難。這場豪賭雖然成功，馬賽人控制了本地區相當大部分的貝林礦場，但開採機與願意收購的市場之間的領土，卻大多不在他們手中。布爾克內吉人和他們日益走投無路的企業金主環球公司，很可能會無所不用其極，阻撓馬賽人把這項珍貴資源運往市場。巴里迪和族人必須迅速行動，守住這個地區，結束撕裂國家的可怕紛爭。拿下奈洛比、讓國家擺脫環球公司陰謀的時刻到了！\n\n> 佔領奈洛比領土，徹底終結布爾克內吉的威脅。"""
+
+// Objectives
+txt_scen_m5_pobj1,"""佔領奈洛比"""
+txt_scen_m5_pobj1_desc,"""佔領並守住奈洛比領土，宣示馬賽人對這個國家理所當然的主導權。"""
+txt_scen_m5_pobj2,"""清除環球公司在肯亞的勢力"""
+txt_scen_m5_pobj2_desc,"""佔領環球公司在肯亞的領土，把他們永遠趕出這個國家。"""
+txt_scen_m5_dobj1,"""保護巴里迪．哈塔里．尼亞馬"""
+txt_scen_m5_dobj1_desc,"""若巴里迪．哈塔里．尼亞馬陣亡，你就會戰敗。"""
+txt_scen_m5_dobj2,"""至少保有1台貝林礦開採機"""
+txt_scen_m5_dobj2_desc,"""若連續5分鐘沒有控制任何貝林礦開採機，你就會戰敗。"""
+txt_scen_m5_dobj3,"""保護隆迪亞姆的城市中心"""
+txt_scen_m5_dobj3_desc,"""隆迪亞姆的城市中心是通往西邊馬賽領土的門戶。若它被摧毀或佔領，你在本地區的部隊就會被切斷，你將戰敗。"""
+txt_scen_m5_sobj1,"""解放桑布拉人"""
+txt_scen_m5_sobj1_desc,"""布爾克內吉人俘虜了桑布拉人。摧毀佔領部隊，就能更方便地前往三角洲公司的市場。只要把貝林礦送去，他們會開出優厚的交換條件。"""
+txt_scen_m5_sobj2,"""保護克瓦菲人"""
+txt_scen_m5_sobj2_desc,"""布爾克內吉人正在攻擊克瓦菲人，我們必須保護盟友的城市中心。只要盟友保持自由，他們就會繼續送食物給我們！"""
+txt_scen_m5_sobj3,"""保護卡倫金人"""
+txt_scen_m5_sobj3_desc,"""布爾克內吉人正在攻擊卡倫金人，我們必須保護盟友的城市中心。只要卡倫金人保持自由，我們在萊斯科技公司的市場交易貝林礦會更容易。"""
+
+// Mission text
+txt_Behrinium_desc,"""貝林礦可以提煉成強力燃料。在貝林礦床上建造開採機後，就會開始採集貝林礦。每隔幾分鐘會產出一批貝林礦，只要你控制瓦吉爾領土，貨物就會出現在那裡。把卡車開到萊斯科技在馬拉萊的市場，或三角洲公司在納曼加的市場，即可取得資源、單位、科技點數，以及更先進的單位與建築。你將無法在大學和神廟產生科技點數。"""
+//txt_m5_maasai_bomber,"""Our engineers have developed plans for a new type of Bomber which we can now build at our airports."""
+txt_m5_nuclear_bomber,"""你運送貝林礦換得了一項先進科技。你取得了核子轟炸機的設計圖，現在可以在機場建造。"""
+txt_m5_missile_silo,"""你運送貝林礦換得了一項先進科技。你從萊斯科技取得了飛彈發射井的設計圖。"""
+txt_m5_hercs_1,"""你運送貝林礦換得了一項先進科技。你從萊斯科技取得了HERC機甲廠房的設計圖，以及兩種HERC機甲型號的藍圖。"""
+txt_m5_hercs_2,"""你運送貝林礦換得了一項先進科技。你從萊斯科技取得了特化型HERC機甲的設計圖。"""
+txt_m5_satellite,"""你運送貝林礦換得了一項先進科技。你從萊斯科技取得了衛星的設計圖。"""
+txt_m5_hercs,"""你運送貝林礦換得了三角洲公司的HERC機甲。"""
+txt_m5_tanks,"""你運送貝林礦換得了三角洲公司的戰車。"""
+txt_m5_Heavy_Artillery,"""你運送貝林礦換得了三角洲公司的重砲。"""
+txt_m5_Light_Artillery,"""你運送貝林礦換得了三角洲公司的輕砲。"""
+txt_m5_omega_territories,"""環球公司正在進攻。他們正在控制這個國家，必須阻止他們！"""
+txt_m5_lost_londiam,"""隆迪亞姆失守了！"""
+txt_m5_lost_londiam_desc,"""隆迪亞姆陷落後，留在當地的馬賽部隊被切斷、包圍，全軍覆沒。"""
+txt_m5_lost_baridi,"""巴里迪死了！"""
+txt_m5_lost_baridi_desc,"""隨著巴里迪．哈塔里．尼亞馬身亡，馬賽人失去了唯一能帶領他們邁向勝利的領袖。"""
+txt_m5_lost_behrinium,"""貝林礦短缺！"""
+txt_m5_lost_behrinium_desc,"""失去貝林礦的供應後，馬賽人發現世界各地的市場都對他們和他們的困境關上了大門。"""
+txt_m5_won,"""最終勝利"""
+txt_m5_won_desc,"""布爾克內吉人已徹底潰敗，心懷惡意的環球公司也被逐出這片土地。馬賽人終於可以在和平與繁榮中歡慶。"""
+
+
+
+// Narration
+// Intro
+text_m5_cin_intro,"""失去凱肖．穆維齊的強力領導後，布爾克內吉人正處於最虛弱的時候。拿下奈洛比、讓國家擺脫環球公司陰謀的時刻到了！"""
+// Text for lose cinematic for hero death for all scenarios in Maasai1.utf8
+//text_maasai_cin_lose_hero,"""With the death of Baridi Hatari Nyama the Maasai were quickly subjugated.""" 
+text_m5_cin_win,"""馬賽人排除萬難，不僅存活下來，更蓬勃發展，即將躋身世界最強盛顯赫的國家之列。他們團結各兄弟部落反抗布爾克內吉暴政，成就了多數人認為不可能的事。"""

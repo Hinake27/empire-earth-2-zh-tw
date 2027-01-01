@@ -1,0 +1,37 @@
+﻿// NAME,TEXT
+text_ai_taunt_zero_EE2X,"""@BUG 零號項目，請勿使用"""
+
+// fealty responses
+
+// for a repeated demand a fealty
+text_ai_fealty_repeat,"""你一再的索求就像往火種上添火！"""
+text_ai_fealty_repeat2,"""我叫你別再糾纏了"""
+text_ai_fealty_repeat3,"""再繼續討要你不配得到的東西，到頭來欠我效忠的就是你"""
+
+// accepting fealty
+text_ai_fealty_success,"""我謹向你獻上我的效忠。別傷害我。"""
+text_ai_fealty_success2,"""能為你效力是莫大的榮幸！"""
+text_ai_fealty_success3,"""我畏懼你的威勢，向更強大的力量屈服。"""
+
+// not accepting fealty
+text_ai_fealty_nosuccess,"""我絕不向你那邪惡的毀滅帝國屈服！"""
+text_ai_fealty_nosuccess2,"""我的自由得來不易，永遠不會是你的"""
+text_ai_fealty_nosuccess3,"""我的人民投票決定，他們喜歡我勝過你。"""
+
+// native tribes diplomacy responses
+text_ai_NT_reject_unfamiliar,"""你們那套外來作風讓我們害怕！別來煩我們！"""
+text_ai_NT_reject_unfamiliar2,"""你們又怪又陌生！我們不想跟你們有任何瓜葛！"""
+text_ai_NT_reject_unfamiliar3,"""我們根深蒂固的傳統習俗讓我們害怕改變！走開！"""
+text_ai_NT_reject_betterOffer,"""有個更先進的文明已經拿更亮、更閃的小玩意兒給我們了！"""
+text_ai_NT_reject_assimilated,"""我們已經改隨一個更先進的文明，他們的小玩意兒更亮更閃！"""
+text_ai_NT_retract_timeOut,"""你們拖太久了，還沒把我們要的小玩意兒拿來！別浪費我們的時間！"""
+text_ai_NT_retract_assimilated,"""我們已經改隨一個更先進的文明，他們的小玩意兒更亮更閃！"""
+text_ai_NT_nowFamiliar,"""你們的外來作風很奇怪，但你們的小玩意兒確實很閃亮。也許我們會重新考慮你們的提議……"""
+text_ai_NT_counter,"""想要我們接受你們的外來作風，得拿更多、更亮、更閃的小玩意兒來！"""
+text_ai_NT_accept,"""你們慷慨贈送的閃亮小玩意兒，讓我們相信你們的外來作風確實高明！"""
+text_ai_NT_berserk,"""我們會追殺你到天涯海角！你的子子孫孫都要血債血償！"""
+text_ai_NT_berserk2,"""對我們這驕傲的民族如此無禮，只會讓你走向滅亡！"""
+text_ai_NT_berserk3,"""等我們收拾完你，河水將被鮮血染紅！"""
+text_ai_NT_unassimilate,"""少了你們強而有力的領導，我們又回到從前的原始生活了！"""
+text_ai_NT_unassimilate2,"""少了你們的指引之手，我們又退回從前的野蠻狀態了！"""
+text_ai_NT_unassimilate3,"""少了你們持續不斷的殖民監督，我們根深蒂固的傳統習俗又冒出來了！"""

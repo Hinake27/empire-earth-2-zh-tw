@@ -1,0 +1,92 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_e2_killed,"""Your leader has been killed."""
+//,
+text_scenario_e2_shot0,"""西元前2182年，埃及——\n紀念碑既已建成，尼斐爾卡拉誓言剷除國境內的黑日勢力。"""
+text_scenario_e2_shot1,"""黑日部落是一群盜匪部族，由兇殘的暴君阿赫凱特率領。"""
+text_scenario_e2_shot2,"""黑日在赫拉克利奧波利斯大城後方的山岩間建立了設防營地。"""
+text_scenario_e2_shot3,"""他們從這些堅固據點不斷劫掠王國的糧倉，殺害法老的子民。"""
+text_scenario_e2_shot4,"""要讓三角洲重享和平富足，就必須將他們根除，並殺死阿赫凱特。"""
+text_scenario_e2_shot5,"""人民的英雄肯薩再度肩負重任，阻止盜匪來犯，將惡徒逐出山中據點。"""
+text_scenario_e2_shot6,""" """
+text_scenario_e2_shot7,""" """
+text_scenario_e2_shot8,"""黑日部落不復存在！赫拉克利奧波利斯大城擺脫了他們的威脅－\n你勝利了！"""
+//
+text_scenario_e2_open1,"""肯薩，組建一支大軍。開進城市上方的山區，剷除黑日的威脅！"""
+text_scenario_e2_grainattack,"""糧倉遭到攻擊！我們必須保護糧食！"""
+text_scenario_e2_grainreward,"""為犒賞填滿糧倉之功，法老准許動用精銳的王宮衛隊，協助粉碎黑日據點。"""
+//,
+text_scenario_e2_citydead1,"""赫拉克利奧波利斯大城陷落了！盜匪獲勝，你的文明已被摧毀！"""
+text_scenario_e2_templedead,"""荷魯斯神廟倒塌了！黑日摧毀了一座偉大的紀念碑，法老對你的信任大受打擊。法老從庫藏中扣除了資源！"""
+text_scenario_e2_siegeworks,"""黑日工坊已被剿除！法老的王宮衛隊派來新部隊協助討伐盜匪！"""
+//,
+text_scenario_e2_lose2,"""肯薩必須存活"""
+text_scenario_e2_lose1,"""都城赫拉克利奧波利斯不可陷落"""
+//,
+text_scenario_e2_heroheal,"""EgyptName2"""
+text_scenario_e2_ahketdead,"""阿赫凱特已死！眾神必定眷顧著你！"""
+//,
+text_scenario_e2_grainstores1,"""糧倉遭到攻擊！"""
+//,
+text_scenario_e2_stronghold1,"""黑日城市已被剿滅！"""
+text_scenario_e2_stronghold2,"""黑日軍事建築已被剿滅！"""
+//,
+text_scenario_e2_banditsanger1,"""黑日察覺我們進入其領土……準備迎接反擊！"""
+text_scenario_e2_banditsanger2,"""黑日知道我們在他們的地盤上……他們殺過來了！"""
+//,
+text_scenario_e2_name1,"""阿赫凱特"""
+text_scenario_e2_name2,"""赫拉克利奧波利斯"""
+text_scenario_e2_name3,"""黑日據點"""
+text_scenario_e2_name4,"""巴拉卡"""
+text_scenario_e2_name5,"""底比斯使節"""
+text_scenario_e2_name6,"""荷魯斯大神廟"""
+text_scenario_e2_name7,"""肯薩"""
+text_scenario_e2_name8,"""利比亞人"""
+text_scenario_e2_name9,"""底比斯"""
+text_scenario_e2_name10,"""黑日盜匪"""
+text_scenario_e2_name11,"""埃及"""
+text_scenario_e2_name12,"""尼斐爾卡拉"""
+text_scenario_e2_name13,""" """
+text_scenario_e2_name14,""" """
+text_scenario_e2_name15,""" """
+//,
+text_scenario_e2_verbose1,"""阿赫凱特必須死－\n\n剷除當地的黑日首領，遏止對你子民的威脅。"""
+text_scenario_e2_verbose2,"""摧毀所有黑日城市中心"""
+text_scenario_e2_verbose3,"""摧毀所有黑日軍事建築（兵營、馬廄、工坊）"""
+text_scenario_e2_verbose4,"""為讓工人和軍隊有足夠糧食剷除黑日威脅，填滿糧倉，確保埃及糧草充足，撐到衝突結束。這也能讓農民抽身，壯大埃及軍隊。\n\n > 採集4000食物。"""
+text_scenario_e2_verbose5,"""只要獻上薄禮表明誠意，巴拉卡很樂意助我們對抗黑日盜匪。不過他們目前與黑日訂有和約，使黑日不得進入其領土。若巴拉卡加入我方對抗黑日，我們就得兩面作戰。務必讓埃及做好準備！\n\n > 與巴拉卡締結同盟以取得其軍事援助。"""
+
+tx_e2_baraka_rejects_ally,"""巴拉卡對結盟另有具體想法。"""
+
+text_scenario_e2_verbose6,"""荷魯斯大神廟遭到攻擊！我們必須保護這座偉大的紀念碑。要讓盜匪不敢再攻擊紀念碑，就得摧毀他們的工坊。\n\n > 摧毀黑日工坊，阻止他們打造攻城器械攻擊荷魯斯大神廟。\n\n若未能保護荷魯斯大神廟，很可能招致眾神的嚴重不滿。"""
+text_scenario_e2_verbose7,"""都城赫拉克利奧波利斯不可陷落"""
+text_scenario_e2_verbose8,"""肯薩必須存活"""
+//
+//CAMP
+text_scen_e2_name,"""三角洲上的黑日"""
+text_scen_e2_brief,""""""
+text_scen_e2_victory,"""你獲勝了！"""
+text_scen_e2_loss,"""你戰敗了。"""
+text_scen_e2_hints,"""●　善用肯薩的集結之力。它可能扭轉戰局！\n\n●　試著取得旗幟或至尊領袖，以提升資源與單位的生產。\n\n > 完成的次要目標越多，下一關可選的援軍就越多。"""
+text_scen_e2_history,"""據傳統說法，尼斐爾卡拉是埃及第6王朝的末代君主，事實上也是埃及學家所稱「第一中間期」之前，古王國最後一位重要統治者。尼斐爾卡拉在位可能長達94年（部分埃及學家認為是64年），是古埃及史上最長的。他6歲即位，因此應活到了100歲。"""
+text_scen_e2_desc,"""劇本說明：\n\n西元前2182年，埃及。紀念碑既已建成，尼斐爾卡拉誓言剷除國境內的黑日勢力。黑日部落是一群盜匪部族，由兇殘的暴君阿赫凱特率領。阿赫凱特在埃及大城赫拉克利奧波利斯後方的山岩間建立了設防營地。必須根除他們並殺死阿赫凱特，三角洲才能重享和平富足。\n\n●　剷除盜匪首領阿赫凱特。"""
+text_scen_e2_date,"""西元前2182年"""
+text_scen_e2_pobj1,"""剷除阿赫凱特"""
+text_scen_e2_pobj2,"""摧毀所有黑日城市"""
+text_scen_e2_pobj3,"""摧毀黑日軍事建築"""
+text_scen_e2_sobj1,"""填滿糧倉"""
+text_scen_e2_sobj2,"""與巴拉卡締結同盟"""
+text_scen_e2_sobj3,"""保衛荷魯斯大神廟"""
+text_scen_e2_lobj1,"""肯薩必須存活"""
+text_scen_e2_lobj2,"""赫拉克利奧波利斯必須倖存"""
+	//
+	//ENEMY LEADER
+tx_utn_cmpgnAhket_sname,"""戰役阿赫凱特領袖"""
+tx_e1_ahket_display,"""阿赫凱特"""
+tx_e1_ahket_display_p,"""阿赫凱特"""
+tx_e1_ahket_vtt,"""阿赫凱特統治著附近的黑日盜匪。黑日勢力遍布各地，但阿赫凱特是最迫切的威脅。"""
+	//
+	//monument
+vtt_unit_MonumentHorus,"""荷魯斯大神廟是宏偉的禮拜聖地。"""
+tx_utn_MonumentHorus_name,"""荷魯斯大神廟"""
+tx_e2_name_horus_scen,"""戰役荷魯斯大神廟"""

@@ -1,0 +1,72 @@
+﻿// GENERIC SCENARIO THINGS -- CAMPSCEN
+txt_kursk_name_german,"""庫斯克會戰：德國"""
+txt_kursk_name_russia,"""庫斯克會戰：俄羅斯"""
+txt_kursk_german_name,"""德國"""
+txt_kursk_russia_name,"""俄羅斯"""
+txt_kursk_victory,"""你勝利了"""
+txt_kursk_lose,"""你輸了"""
+txt_kursk_german_hints,"""派間諜偵察俄軍防線的弱點。\n\n德軍裝甲比俄軍強大，要善加運用。\n\n每控制一塊領土，每分鐘會獲得額外資源。\n\n別讓俄軍取得制空權。"""
+txt_kursk_russia_hints,"""\n\n在發現德軍主攻之前，保留裝甲預備隊。\n\n每控制一塊領土，每分鐘會獲得額外資源。\n\n別讓德軍取得制空權。"""
+txt_kursk_history,"""1943年冬季在史達林格勒慘敗之後，軸心國部隊急欲打贏一場大仗。他們把目標鎖定在庫斯克，一座此前沒什麼人在意的城鎮。俄軍知道軸心國要來，做了周密的準備，包括設置各式陷阱和大規模布雷。俄軍很幸運，春季帶來的暴雨讓重型車輛幾乎無法越野行進，使他們有更多時間準備迎擊來犯之敵。\n\n雙方許多高級將領都認為庫斯克是這場戰爭中最重要的戰役之一：投入庫斯克會戰的戰車數量超過以往任何戰役。庫斯克會戰確實是第二次世界大戰的轉捩點。"""
+tx_fe_prog_EE2X_Kursk_German,"""攻下波內里、奧博揚和庫斯克等城鎮。今日的勝利將確保我們戰勝俄國人！戰爭的未來取決於這場攻勢的成敗。"""
+tx_fe_prog_EE2X_Kursk_Russia,"""「露西」諜報網的特工回報，德軍今夏主攻目標是庫斯克突出部，行動即將展開。\n\n為把握殲滅德軍裝甲的良機，我們暫緩了自己的夏季攻勢。\n\n不惜一切擋住德軍！"""
+txt_kursk_date,"""1943年7月"""
+
+txt_Kursk_German_Timer,"""攻佔城鎮"""
+txt_Kursk_Russia_Timer,"""防守城鎮"""
+
+// Objectives, German Side
+txt_kursk_German_pObj1,"""攻下庫斯克"""
+txt_kursk_German_pObj1_desc,"""攻佔庫斯克領土"""
+txt_kursk_German_pObj2,"""攻下波內里"""
+txt_kursk_German_pObj2_desc,"""攻佔波內里領土"""
+txt_kursk_German_pObj3,"""攻下奧博揚"""
+txt_kursk_German_pObj3_desc,"""攻佔奧博揚領土"""
+//txt_kursk_German_pObj4,"""Find the minefield in the south"""
+//txt_kursk_German_pObj4_desc,"""Have a spy sabotage the command tent to disable the minefield in the south."""
+//txt_kursk_German_pObj5,"""Find the minefield in the north"""
+//txt_kursk_German_pObj5_desc,"""Have a spy sabotage the command tent to disable the minefield in the north."""
+txt_kursk_German_dObj,"""未能在30分鐘內攻下庫斯克、波內里和奧博揚"""
+txt_kursk_German_dObj_desc,"""若未能在30分鐘內攻下庫斯克、波內里和奧博揚，你就會落敗。"""
+txt_kursk_German_sObj1,"""奪取普羅霍羅夫卡的倉庫"""
+txt_kursk_German_sObj1_desc,"""奪取普羅霍羅夫卡的倉庫以獲得援軍。"""
+txt_kursk_German_sObj2,"""奪取波內里的倉庫"""
+txt_kursk_German_sObj2_desc,"""奪取波內里的倉庫以獲得援軍。"""
+
+
+// Objectives, Russian Side
+txt_kursk_Russia_pObj,"""防守庫斯克、波內里和奧博揚"""
+txt_kursk_Russia_pObj_desc,"""控制庫斯克、波內里和奧博揚領土30分鐘。"""
+txt_kursk_Russia_dObj,"""失去庫斯克、波內里或奧博揚"""
+txt_kursk_Russia_dObj_desc,"""控制庫斯克、波內里和奧博揚領土30分鐘。"""
+txt_kursk_Russia_sObj1,"""取得制空權"""
+txt_kursk_Russia_sObj1_desc,"""摧毀別爾哥羅德與奧廖爾附近的機場以掌控天空。"""
+txt_kursk_Russia_sObj2,"""轟炸德軍預備隊"""
+txt_kursk_Russia_sObj2_desc,"""你已取得制空權，利用此優勢摧毀德軍預備隊。"""
+
+
+// Russian Cities
+txt_TPKursk_kursk,"""庫斯克"""
+txt_TPKursk_oboyan,"""奧博揚"""
+txt_TPKursk_ponyri,"""波內里"""
+txt_TPKursk_lgovskly,"""利戈夫斯基"""
+txt_TPKursk_prokhorovka,"""普羅霍羅夫卡"""
+txt_TPKursk_korocha,"""科羅恰"""
+txt_TPKursk_novosll,"""諾沃西利"""
+txt_TPKursk_dmitriyev,"""德米特里耶夫－利戈夫斯基"""
+txt_TPKursk_korenvo,"""科列涅沃"""
+txt_TPKursk_kolopny,"""科爾普內"""
+
+// German Cities
+txt_TPKursk_belgorod,"""別爾哥羅德"""
+txt_TPKursk_sumy,"""蘇梅"""
+txt_TPKursk_sevsk,"""謝夫斯克"""
+txt_TPKursk_dmitrovsk,"""德米特羅夫斯克－奧爾洛夫斯基"""
+txt_TPKursk_orel,"""奧廖爾"""
+txt_TPKursk_boromlya,"""博羅姆利亞"""
+
+// General Russian text
+txt_kursk_reserves, """德軍預備隊正準備進攻。趁他們準備好之前消滅他們！"""
+txt_kursk_reserves_gone,"""德軍預備隊已經出動。你動作太慢，沒能阻止他們。"""
+txt_kursk_air_done,"""我們摧毀了他們的機場，掌控了天空。"""
+txt_kursk_reserves_done,"""我們摧毀了他們的預備隊，他們的攻勢將大為減弱。"""

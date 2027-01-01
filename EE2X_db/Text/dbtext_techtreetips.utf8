@@ -1,0 +1,207 @@
+﻿// ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//	TECH TREE UPGRADE VERBOSE TOOLTIPS
+// 	FORMAT:  NAME,TEXT
+// ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+vtt_tt_donotuse,"""零號項目－請勿使用"""
+
+
+// FRAGMENTS FOR CONSTRUCTING TECHTREE TOOLTIPS
+
+tt_tt_notYetImplemented,"""<color red>尚未實作</color>"""
+tt_tt_bonus,"""<colorRGB 128 128 255>加成：</color>"""
+tt_tt_affects,"""<colorRGB 128 128 255>影響單位：</color>"""
+tt_tt_comma,""", """
+tt_tt_newline,"""\n<indent 0 16>•"""
+tt_tt_lineEnd,"""</indent>"""
+tt_tt_nameIndentStart,"""<indent 0 16>"""
+tt_tt_nameIndentEnd,"""</indent>"""
+tt_tt_resCost,"""%RESOURCE%：%COST%"""
+tt_tt_resCost_cantAfford,"""%RESOURCE%：<color Red>%COST%</color>"""
+tt_tt_rps,"""相剋：%RPS%"""
+tt_tt_popCost,"""人口花費：%COST%"""
+tt_tt_popCost_cantAfford,"""人口花費：<color Red>%COST%</color>"""
+tt_tt_buildReq,"""<indent 0 16>需要：%BUILDING%</indent>"""
+tt_tt_buildReq_dontHave,"""<indent 0 16>需要：<color Red>%BUILDING%</color></indent>"""
+tt_tt_researched,"""（研發完成）"""
+
+// some alternate versions used for unit info area
+tt_tt_bonus_unitinfo,"""<color blue>加成：</color>"""
+tt_tt_bonus_unitinfo_nospace,"""<color blue>加成：</color>"""
+tt_tt_affects_unitinfo,"""<color blue>影響：</color>"""
+tt_tt_affects_unitinfo_nospace,"""<color blue>影響：</color>"""
+
+
+
+// UNIT TYPE FACTOR UPGRADE TOOLTIPS,
+
+tt_tt_factor_simple,"""%VALUE%"""
+tt_tt_factor_percent,"""%VALUE%\\\\%"""
+
+tt_tt_factor_BldCaptureTime,"""%VALUE%\\\\%建築物佔領時間"""
+tt_tt_factor_CaptureResist,"""%VALUE%\\\\%抗佔領能力"""
+tt_tt_factor_ConversionResist,"""%VALUE%\\\\%抗轉化能力"""
+tt_tt_factor_ConversionRange,"""%VALUE%轉化距離"""
+tt_tt_factor_ConvertTimeMod,"""%VALUE%\\\\%轉化時間修正"""
+tt_tt_factor_Damage,"""%VALUE%\\\\%傷害"""
+tt_tt_factor_AreaDamageRadius,"""%VALUE%範圍傷害半徑"""
+tt_tt_factor_GarrisonSlots,"""%VALUE%駐守欄位"""
+tt_tt_factor_GarrisonHealRate,"""%VALUE%\\\\%駐守治療速度"""
+tt_tt_factor_HealingRate,"""%VALUE%\\\\%治療速度"""
+tt_tt_factor_HealingRadius,"""%VALUE%治療半徑"""
+tt_tt_factor_HitPoints,"""%VALUE%\\\\%生命值"""
+tt_tt_factor_LOS,"""%VALUE%視野"""
+tt_tt_factor_popCap,"""%VALUE%人口上限"""
+tt_tt_factor_PowerRechargeTime,"""%VALUE%\\\\%能力充能時間"""
+tt_tt_factor_Range,"""%VALUE%射程"""
+tt_tt_factor_ReloadTime,"""%VALUE%\\\\%裝填時間"""
+tt_tt_factor_Speed,"""%VALUE%\\\\%速度"""
+tt_tt_factor_paratrooper,"""%VALUE%名傘兵"""
+
+// ability upgrades
+tt_tt_factor_ICBMTargetingProb,"""洲際彈道飛彈瞄準機率"""
+tt_tt_factor_LatentAttackAb,"""賦予攻擊能力"""
+tt_tt_factor_SpySabRest,"""賦予破壞與修復能力"""
+tt_tt_factor_SpyContamDecon,"""賦予污染與除污能力"""
+tt_tt_factor_TanksFullMove,"""惡劣天氣下移動不受影響"""
+tt_tt_factor_EliteUpgrade,"""啟用菁英升級"""
+tt_tt_factor_Currency,"""允許對外貿易"""
+tt_tt_factor_SabBonus,"""破壞持續時間+20\\\\%"""
+tt_tt_factor_ContamBonus,"""污染傷害+20\\\\%"""
+
+// resource gathering upgrades
+tt_tt_factor_GatherFoodFarming,"""%VALUE%\\\\%食物採集（農耕）"""
+tt_tt_factor_GatherFood,"""%VALUE%\\\\%食物採集（一般）"""
+tt_tt_factor_GatherWood,"""%VALUE%\\\\%木材採集"""
+tt_tt_factor_GatherStone,"""%VALUE%\\\\%石材採集"""
+tt_tt_factor_GatherGold,"""%VALUE%\\\\%黃金採集"""
+tt_tt_factor_GatherTin,"""%VALUE%\\\\%錫採集"""
+tt_tt_factor_GatherIron,"""%VALUE%\\\\%鐵採集"""
+tt_tt_factor_GatherSaltpeter,"""%VALUE%\\\\%硝石採集"""
+tt_tt_factor_GatherOil,"""%VALUE%\\\\%石油採集"""
+tt_tt_factor_GatherUranium,"""%VALUE%\\\\%鈾採集"""
+tt_tt_factor_GatherTech,"""%VALUE%\\\\%科技採集"""
+tt_tt_factor_GatherBasic,"""%VALUE%\\\\%基本資源採集速度"""
+tt_tt_factor_GatherSpecial,"""%VALUE%\\\\%特殊資源採集速度"""
+tt_tt_factor_TechOnGatherIntel,"""%VALUE%\\\\%蒐集情報所得科技點數"""
+
+// trade upgrades
+tt_tt_factor_TradeRouteDrop,"""%VALUE%\\\\%貿易路線卸貨量"""
+tt_tt_factor_TradeLoadTime,"""%VALUE%\\\\%貿易裝貨時間"""
+
+// city upgrades
+tt_tt_factor_CityRadius,"""%VALUE%\\\\%城市半徑"""
+tt_tt_factor_CityHealRate,"""%VALUE%\\\\%城市治療速度"""
+tt_tt_factor_CityCaptureResist,"""%VALUE%\\\\%城市抗佔領能力"""
+
+// territory upgrades
+tt_tt_factor_TerrMoraleBonus,"""%VALUE%\\\\%士氣"""
+tt_tt_factor_TerrFervorBonus,"""%VALUE%\\\\%狂熱"""
+tt_tt_factor_TerrMaxMFBonus,"""%VALUE%\\\\%領土士氣／狂熱加成上限"""
+tt_tt_factor_TerrFoodBonus,"""%VALUE%\\\\%領土食物加成"""
+tt_tt_factor_TerrGoldBonus,"""%VALUE%\\\\%領土黃金加成"""
+tt_tt_factor_TerrStoneBonus,"""%VALUE%\\\\%領土石材加成"""
+tt_tt_factor_TerrWoodBonus,"""%VALUE%\\\\%領土木材加成"""
+tt_tt_factor_TerrGenResBonus,"""%VALUE%\\\\%領土一般資源加成"""
+tt_tt_factor_TerrMaxResBonus,"""%VALUE%\\\\%領土資源加成上限"""
+
+// techtree uppgrades
+tt_tt_factor_BuildTime,"""%VALUE%\\\\%生產時間"""
+tt_tt_factor_Cost,"""%VALUE%\\\\%造價"""
+tt_tt_factor_CostBasic,"""%VALUE%\\\\%造價（基本資源）"""
+tt_tt_factor_CostSpecial,"""%VALUE%\\\\%造價（特殊資源）"""
+tt_tt_factor_CostFood,"""%VALUE%\\\\%造價（食物）"""
+tt_tt_factor_CostWood,"""%VALUE%\\\\%造價（木材）"""
+tt_tt_factor_CostStone,"""%VALUE%\\\\%造價（石材）"""
+tt_tt_factor_CostGold,"""%VALUE%\\\\%造價（黃金）"""
+tt_tt_factor_CostTin,"""%VALUE%\\\\%造價（錫）"""
+tt_tt_factor_CostIron,"""%VALUE%\\\\%造價（鐵）"""
+tt_tt_factor_CostSaltpeter,"""%VALUE%\\\\%造價（硝石）"""
+tt_tt_factor_CostOil,"""%VALUE%\\\\%造價（石油）%VALUE%\\\\%"""
+tt_tt_factor_CostUranium,"""%VALUE%\\\\%造價（鈾）"""
+tt_tt_factor_CostTech,"""%VALUE%\\\\%造價（科技）"""
+
+// player upgrades
+tt_tt_factor_TributeTax,"""%VALUE%\\\\%進貢稅"""
+tt_tt_factor_RegPowRecharge,"""%VALUE%\\\\%地區力量充能時間"""
+tt_tt_factor_RegPowDuration,"""%VALUE%\\\\%地區力量持續時間"""
+
+
+///////////////////////////////////////////////////////
+// override display names for some groups of units
+tt_tt_allUnits,"""所有單位"""
+tt_tt_allNaval,"""所有海上單位"""
+tt_tt_allTrade,"""所有貿易單位"""
+tt_tt_allBuildings,"""所有建築物"""
+
+// override for territory
+tt_tt_territories,"""佔領的領土"""
+
+
+//////////////////////////////////
+// CIV TRAIT TOOLTIPS
+
+tt_civTrait_SpecRes_Cost,"""所有單位的特殊資源造價降低25%"""
+tt_civTrait_HInf_Health,"""所有重步兵單位生命值增加10%"""
+tt_civTrait_MarkDock_Cost,"""碼頭與市場造價降低25%"""
+tt_civTrait_Boat_Dmg,"""戰鬥槳帆船、風帆戰艦與主力艦傷害 增加10%"""
+tt_civTrait_BarrWkshp_Cost,"""兵營、工坊與工廠造價降低25%"""
+tt_civTrait_HInf_Dmg,"""所有重步兵單位傷害增加10%"""
+tt_civTrait_Trade_Drop,"""所有貿易路線獲得的黃金增加25%"""
+tt_civTrait_FightBomb_Dmg,"""戰鬥機、戰術轟炸機與轟炸機傷害 增加10%"""
+tt_civTrait_Univ_Cost,"""大學造價降低25%"""
+tt_civTrait_Wkshp_Cost,"""工廠與工坊造價降低25%"""
+tt_civTrait_LArt_Dmg,"""所有輕砲傷害增加20%"""
+tt_civTrait_Fort_Health,"""要塞生命值增加25%"""
+tt_civTrait_HMount_Health,"""所有重騎乘生命值增加10%"""
+tt_civTrait_ConversionResist,"""所有單位被轉化的難度提高25%"""
+tt_civTrait_HMount_Dmg,"""所有重騎乘單位傷害增加10%"""
+tt_civTrait_CCenter_Cost,"""城市中心造價降低25%"""
+tt_civTrait_BarrStab_Cost,"""兵營、馬廄與製造廠造價降低25%"""
+tt_civTrait_FightFBomb_Dmg,"""戰鬥機與戰術轟炸機傷害增加10%"""
+tt_civTrait_Wond_Cost,"""所有奇觀造價降低25%"""
+tt_civTrait_LMount_Health,"""所有輕騎乘單位生命值增加10%"""
+tt_civTrait_Wall_Cost,"""城牆、城門與塔樓造價降低25%"""
+tt_civTrait_Pallisade_Health,"""木柵欄生命值增加25%"""
+tt_civTrait_HArt_Dmg,"""所有重砲單位傷害增加10%"""
+tt_civTrait_Spy_Recharge,"""間諜能力恢復速度提高25%"""
+tt_civTrait_LInf_Dmg,"""所有輕步兵單位傷害增加10%"""
+tt_civTrait_Cit_Gthr_Gold,"""市民採集黃金的速度提高10%"""
+tt_civTrait_LInf_Health,"""所有輕步兵單位生命值增加10%"""
+tt_civTrait_PriestSpy_Recharge,"""祭司與間諜能力恢復速度提高25%"""
+tt_civTrait_PriestSpy_Health,"""祭司與間諜生命值增加25%"""
+tt_civTrait_FortOutp_Health,"""哨站與要塞生命值增加25%"""
+tt_civTrait_Heli_Dmg,"""所有直升機傷害增加10%"""
+tt_civTrait_Herc_Dmg,"""所有HERC機甲傷害增加10%"""
+
+tt_civTrait_LMount_Dmg,"""所有輕騎乘單位傷害增加10%"""
+tt_civTrait_HArt_Health,"""所有重砲單位生命值增加10%"""
+tt_civTrait_LArt_Health,"""所有輕砲單位生命值增加20%"""
+tt_civTrait_WkshpStab_Cost,"""工坊、工廠、馬廄與製造廠造價 降低25%"""
+tt_civTrait_UnivTemp_Cost,"""大學與神廟造價降低25%"""
+tt_civTrait_FortOutp_Cost,"""要塞與哨站造價降低25%"""
+tt_civTrait_WallPal_Cost,"""木柵欄、城牆、城門與塔樓造價 降低25%"""
+tt_civTrait_WallPal_Health,"""木柵欄、城牆、城門與塔樓生命值 增加25%"""
+tt_civTrait_CoastAirDef_Health,"""海岸防禦與防空建築生命值 增加25%"""
+tt_civTrait_CoastAirDef_Dmg,"""海岸防禦與防空建築傷害增加25%"""
+tt_civTrait_Boat1_Cost,"""戰鬥槳帆船、風帆戰艦與主力艦造價 降低25%"""
+tt_civTrait_Boat2_Health,"""蓋倫帆船、潛艇與航空母艦生命值 增加10%"""
+tt_civTrait_Boat2_Cost,"""蓋倫帆船、潛艇與航空母艦造價 降低25%"""
+tt_civTrait_Boat3_Health,"""巡防艦、驅逐艦與運輸船生命值 增加10%"""
+tt_civTrait_Boat3_Cost,"""巡防艦、驅逐艦與運輸船造價 降低25%"""
+tt_civTrait_Plane_Health,"""戰鬥機、轟炸機與戰術轟炸機生命值 增加10%"""
+tt_civTrait_Plane_Dmg,"""戰鬥機、轟炸機與戰術轟炸機傷害 增加10%"""
+tt_civTrait_AirpHangar_Cost,"""機場與機庫造價降低25%"""
+tt_civTrait_Heli_Health25,"""武裝直升機與飛彈直升機生命值 增加10%"""
+tt_civTrait_Heli_Dmg25,"""武裝直升機與飛彈直升機傷害 增加10%"""
+
+
+
+// special aztec severe weather movement tooltip 
+// (for now at least this civ trait is not available for custom civs)
+tt_civTrait_Aztec_weather,"""你的單位在惡劣天氣下移動不受影響"""
+
+// special zulu beast-horns tooltip 
+// (for now at least this civ trait is not available for custom civs)
+tt_civTrait_Zulu_beastHorns,"""所有以獸角陣型作戰的重步兵傷害 增加25%"""
+

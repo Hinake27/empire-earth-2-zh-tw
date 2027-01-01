@@ -1,0 +1,11 @@
+﻿// NAME,TEXT
+tt_fullmap_donotuse_EE2X,"""零號項目－請勿使用"""
+
+// warplans tips (concise),
+tt_warplans_execute,"""執行目前的計畫"""
+tt_warplans_save,"""儲存此戰爭計畫"""
+
+// warplans tips (verbose),
+vtt_warplans_execute,"""讓你的編隊執行目前戰爭計畫中指定的移動命令"""
+vtt_warplans_save,"""儲存此戰爭計畫"""
+

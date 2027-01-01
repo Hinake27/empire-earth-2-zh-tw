@@ -1,0 +1,22 @@
+﻿// front end miscellaneous text for EE2X
+tx_fe_misc_donotuse_EE2X,"""@BUG"""
+
+// GAME INFO CHANGE MESSAGES
+tx_fe_chng_game_teamstate,"""<color red>隊伍狀態已改為%VALUE%</color>\n"""
+
+// vcond
+tx_fe_chng_vc_tow_maps,"""<color red>地圖數量已改為%VALUE%</color>\n"""
+tx_fe_chng_vc_tow_btls,"""<color red>戰役數量已改為%VALUE%</color>\n"""
+
+// native tribes stuff
+tx_fe_chng_NT_amount,"""<color red>原住民部落數量已改為%VALUE%</color>\n"""
+tx_fe_chng_NT_diff,"""<color red>原住民部落難度已改為%VALUE%</color>\n"""
+tx_fe_chng_NT_armySize,"""<color red>原住民部落軍隊規模已改為%VALUE%</color>\n"""
+
+// custom civs allowed
+tx_fe_chng_CCivs_allow,"""<color red>允許使用自訂文明</color>\n"""
+tx_fe_chng_CCivs_disallow,"""<color red>不允許使用自訂文明</color>\n"""
+
+// army size changes messages for custom quick start
+tx_fe_chng_qstart_armySize_3,"""<color red>你的自訂起始部隊使用了此軍隊規模的%CURRENT% / %MAX%點</color>\n"""
+

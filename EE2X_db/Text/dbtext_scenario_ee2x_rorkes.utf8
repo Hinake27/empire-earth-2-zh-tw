@@ -1,0 +1,105 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_r1_killed,"""Your leader has been killed."""
+//,
+//
+text_scenario_r1_shot6,""" """
+//,
+text_scenario_r1_open1,"""重整兵力，準備再次進攻。"""
+text_scenario_r1_open2,"""持續對堡壘施壓。別給英軍片刻喘息、重整旗鼓的機會。我們只能靠人數優勢贏得這場仗。我們的火力比不上英軍，只能靠龐大的人數彌補。"""
+//,
+text_scenario_r1_dead1,"""布羅姆黑德中尉陣亡了！沒有他，守軍必敗無疑！"""
+text_scenario_r1_dead2,"""查德中尉陣亡了！沒有他，守軍必敗無疑！"""
+text_scenario_r1_dead3,"""達布拉曼齊．卡姆潘德王子戰死了！沒有他，我們的大業必將失敗！"""
+//,
+text_scenario_r1_timer1,"""守住堡壘！"""
+text_scenario_r1_timer2,"""摧毀堡壘！"""
+//,
+//,
+text_scenario_r1_heroheal,"""你的英雄生命值危急！快把他撤回來！"""
+//,
+//,
+text_scen_r1_name1,"""約翰．勞斯．梅里奧特．查德中尉"""
+text_scen_r1_name2,"""岡維爾．布羅姆黑德中尉"""
+text_scen_r1_name3,"""皇家工兵第5連"""
+text_scen_r1_name4,"""第2營B連"""
+text_scen_r1_name5,"""因德魯恩圭團"""
+text_scen_r1_name6,"""烏圖瓦納團"""
+text_scen_r1_name7,"""因德隆德洛團"""
+text_scen_r1_name8,"""烏德洛科團"""
+text_scen_r1_name9,"""達布拉曼齊．卡姆潘德王子"""
+text_scen_r1_name10,"""祖魯"""
+text_scen_r1_name11,"""英軍"""
+text_scen_r1_name12,"""羅克渡口"""
+text_scen_r1_name13,"""夸祖魯"""
+text_scen_r1_name14,"""第5連英雄"""
+text_scen_r1_name15,"""B連英雄"""
+
+tx_e1_dabulamanzi_display,"""達布拉曼齊．卡姆潘德王子"""
+tx_e1_dabulamanzi_display_p,"""達布拉曼齊．卡姆潘德王子"""
+tx_utn_cmpgnDabulamanzi_sname,"""戰役－達布拉曼齊．卡姆潘德王子"""
+tx_e1_dabulamanzi_vtt,"""達布拉曼齊．卡姆潘德王子－他違抗兄長塞奇瓦約．卡姆潘德國王的命令，執意進攻羅克渡口的英軍基地。"""
+
+
+	//@TODO@
+tx_rorke_bromhead_name,"""岡維爾．布羅姆黑德中尉"""
+tx_rorke_bromhead_name_ed,"""戰役－岡維爾．布羅姆黑德中尉"""
+tx_rorke_bromhead_verbose,"""岡維爾．布羅姆黑德中尉"""
+
+tx_rorke_chard_name,"""約翰．勞斯．梅里奧特．查德中尉"""
+tx_rorke_chard_name_ed,"""戰役－約翰．勞斯．梅里奧特．查德中尉"""
+tx_rorke_chard_verbose,"""約翰．勞斯．梅里奧特．查德中尉"""
+//,
+//BRIT OBJ
+text_scenario_r1_verbose1,"""挺過祖魯大軍的猛攻－消滅你遇到的所有祖魯部隊。"""
+text_scenario_r1_verbose10,"""保住查德性命－查德中尉必須活下來獲頒維多利亞十字勳章，不惜一切代價保護他"""
+text_scenario_r1_verbose11,"""保住布羅姆黑德性命－布羅姆黑德中尉必須活下來獲頒維多利亞十字勳章，不惜一切代價保護他"""
+text_scenario_r1_verbose12,"""未能在指定時間內守住堡壘，即告失敗。"""
+text_scenario_r1_verbose13,"""若堡壘的軍事建築全部被毀，即告失敗。"""
+
+//ZULU OBJ
+text_scenario_r1_verbose2,"""攻佔羅克渡口的堡壘－在15分鐘內摧毀英軍建築物。\n新的戰士會定時抵達，善加利用。\n另外還有三支勢力會進攻基地。試著透過編隊的戰爭計畫配合他們的攻勢。"""
+text_scenario_r1_verbose8,"""保住達布拉曼齊．卡姆潘德王子性命－他若陣亡，將重創士氣"""
+text_scenario_r1_verbose9,"""未能在指定時間內摧毀堡壘，即告失敗。"""
+
+
+
+tx_rorke_zulu_reinforce,"""又一批狂熱的祖魯戰士抵達了！"""
+
+//CAMP
+// RORKE'S DRIFT BRITISH,
+text_scen_ror_brit_name,"""羅克渡口－英軍"""
+text_scen_ror_brit_brief,""""""
+text_scen_ror_brit_victory,"""你獲勝了！"""
+text_scen_ror_brit_loss,"""你戰敗了。"""
+text_scen_ror_brit_hints,"""●　設法維持前線防禦，用槍砲的威力遏止祖魯人潮。\n\n●不會有任何援軍，善用手邊僅有的部隊。你無法在軍事生產建築中訓練任何部隊。"""
+text_scen_ror_brit_history,"""到了十九世紀中葉，大英帝國在非洲南部擁有兩塊殖民地：開普殖民地和納塔爾。它們從非洲大陸南端（好望角）沿東海岸向北延伸（納塔爾）。內陸有兩個獨立的波耳人共和國：奧蘭治自由邦和德蘭士瓦。在這些歐洲人的領地之間，是原有非洲各國的殘餘勢力，其中最強大的是緊鄰納塔爾北方的祖魯王國。\n在英國政府的南非高級專員亨利．巴特爾．愛德華．弗里爾爵士看來，這種局面絕不能容忍。弗里爾認為，極力維護獨立的祖魯人，嚴重威脅到他所提倡的「聯邦」政策。\n1878年12月初，弗里爾的代表向塞奇瓦約國王提出一連串要求，並限三十天內答覆。弗里爾心知國王絕不可能接受。\n與此同時，切姆斯福德集結部隊，準備即將展開的入侵。1879年1月11日，他率領縱隊在一處名為羅克渡口的地方（昔日的貿易站、當時的傳教站）渡過納塔爾與夸祖魯的界河姆濟尼亞提河（水牛河）。入侵夸祖魯的行動就此展開。\n英軍在伊散德爾瓦納戰敗、祖魯獲勝之後，堅守羅克渡口的英軍官兵被國人譽為英雄。其中十一人獲頒維多利亞十字勳章，數量超過英國軍事史上任何一場單一戰鬥，另有五人獲頒傑出行為勳章。然而，攻打羅克渡口的祖魯人回到家鄉後，卻遭到羞辱和嘲笑。事實上，交戰雙方的士兵都同樣頑強英勇，理應受到肯定。"""
+text_scen_ror_brit_desc,"""靠著玉米袋（每袋200磅的穀物）和餅乾箱（每箱100磅）堆成的路障，加上祖魯人沒有火砲、槍械普遍低劣，羅克渡口的據點其實還算穩固。\n儘管人數極為懸殊，英國守軍仍有一些優勢。首先，你們據守堡壘，即使只是臨時搭建的，祖魯人也無法施展「牛角陣」，因為沒有側翼可供包抄。\n此外，防線範圍小，祖魯指揮官很難隨時投入全部的人數優勢。這裡根本沒有空間讓他們的士兵同時進攻。\n沒有時間砍除據點北面的灌木與樹林，也無法清出射界，因為構築路障才是當務之急。\n彈藥箱打開了，刺刀也上好了。"""
+text_scen_ror_brit_date,"""西元1879年"""
+text_scen_ror_brit_pobj1,"""擊敗祖魯軍隊"""
+text_scen_ror_brit_pobj2,""" """
+text_scen_ror_brit_pobj3,""" """
+text_scen_ror_brit_pobj4,""" """
+text_scen_ror_brit_pobj5,""" """
+text_scen_ror_brit_pobj6,""" """
+text_scen_ror_brit_sobj1,""" """
+text_scen_ror_brit_sobj2,""" """
+text_scen_ror_brit_lobj1,"""查德中尉必須存活"""
+text_scen_ror_brit_lobj2,"""布羅姆黑德中尉必須存活"""
+text_scen_ror_brit_lobj3,"""最後一人奮戰到底"""
+text_scen_ror_brit_lobj4,"""保護守軍"""
+
+// RORKE'S DRIFT ZULU,
+text_scen_ror_zulu_name,"""羅克渡口－祖魯軍"""
+text_scen_ror_zulu_brief,""""""
+text_scen_ror_zulu_victory,"""你獲勝了！"""
+text_scen_ror_zulu_loss,"""你戰敗了。"""
+text_scen_ror_zulu_hints,"""●　持續猛攻，用人數與長矛的威力壓垮英軍。\n\n●　你的援軍依榮譽高低列隊待命。若目前這波攻勢失利，還有源源不絕的援軍可用。"""
+text_scen_ror_zulu_history,"""到了十九世紀中葉，大英帝國在非洲南部擁有兩塊殖民地：開普殖民地和納塔爾。它們從非洲大陸南端（好望角）沿東海岸向北延伸（納塔爾）。內陸有兩個獨立的波耳人共和國：奧蘭治自由邦和德蘭士瓦。在這些歐洲人的領地之間，是原有非洲各國的殘餘勢力，其中最強大的是緊鄰納塔爾北方的祖魯王國。\n在英國政府的南非高級專員亨利．巴特爾．愛德華．弗里爾爵士看來，這種局面絕不能容忍。弗里爾認為，極力維護獨立的祖魯人，嚴重威脅到他所提倡的「聯邦」政策。\n1878年12月初，弗里爾的代表向塞奇瓦約國王提出一連串要求，並限三十天內答覆。弗里爾心知國王絕不可能接受。\n與此同時，切姆斯福德集結部隊，準備即將展開的入侵。1879年1月11日，他率領縱隊在一處名為羅克渡口的地方（昔日的貿易站、當時的傳教站）渡過納塔爾與夸祖魯的界河姆濟尼亞提河（水牛河）。入侵夸祖魯的行動就此展開。\n英軍在伊散德爾瓦納戰敗、祖魯獲勝之後，堅守羅克渡口的英軍官兵被國人譽為英雄。其中十一人獲頒維多利亞十字勳章，數量超過英國軍事史上任何一場單一戰鬥，另有五人獲頒傑出行為勳章。然而，攻打羅克渡口的祖魯人回到家鄉後，卻遭到羞辱和嘲笑。事實上，交戰雙方的士兵都同樣頑強英勇，理應受到肯定。"""
+text_scen_ror_zulu_desc,"""1879年1月，塞奇瓦約國王的人民軍隊在伊散德爾瓦納之戰中以長矛回應來犯之敵，迎戰並擊敗了英國殖民軍的精銳。此一壯舉名留青史，是世界各地反抗外族統治的奮鬥中最光榮、最輝煌的成就之一。面對強大的優勢敵軍，我們英勇的戰士毫無懼色。為了在這片無疑屬於自己的土地上保有自由，他們血流成河。\n在這場敵人蓄意挑起的戰爭中，人民軍隊清楚表明了動機：人民總有走到只剩一條路的時候，那就是以武力和暴力挑戰壓迫。\n英軍在伊散德爾瓦納的潰敗，可比美國在越南、法國在奠邊府的敗仗，成為原住民族反抗外族統治與帝國主義時，希望與決心的象徵。"""
+text_scen_ror_zulu_date,"""西元1879年"""
+text_scen_ror_zulu_pobj1,"""摧毀羅克渡口的守軍"""
+text_scen_ror_zulu_pobj2,"""達布拉曼齊王子必須存活"""
+text_scen_ror_zulu_sobj1,"""預留位置"""
+text_scen_ror_zulu_lobj1,"""守軍仍安然無恙"""
+

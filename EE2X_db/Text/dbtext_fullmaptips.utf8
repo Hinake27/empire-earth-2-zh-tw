@@ -1,0 +1,76 @@
+﻿// NAME,TEXT
+tt_fullmap_donotuse,"""零號項目－請勿使用"""
+
+// tab tooltips
+tt_tab_citmanager,"""市民管理員"""
+tt_tab_warplans,"""戰爭計畫"""
+tt_tab_options,"""選項"""
+tt_tab_objectives,"""目標"""
+
+// citizen manager column headers
+tt_citman_list_numCits,"""已指派市民"""
+tt_citman_list_amounts,"""資源數量"""
+
+// citizen manager concise task-pool tips
+tt_citman_gather,"""%RESOURCE%\n採集中的市民：%NUMCITS%"""
+tt_citman_garrison,"""%RESOURCE%\n駐守中的市民：%NUMCITS%"""
+tt_citman_buildRepair,"""建造／修理\n已指派市民：%NUMCITS%\n建造／修理工作數：%NUMTASKS%"""
+
+// for in-game citizen manager summary verbose tooltip
+vtt_citman_summary,"""市民管理：\n\n"""
+vtt_citman_summary_gather,"""採集%RESOURCE%的市民：%NUMCITS%"""
+vtt_citman_summary_garrison,"""為%RESOURCE%駐守的市民：%NUMCITS%"""
+
+// concise tooltips for individual tasks
+tt_citman_infinite,"""無限"""
+tt_citman_task_gather,"""%RESOURCE%\n採集中的市民：%NUMCITS%\n數量：%AMOUNT%"""
+tt_citman_task_gather_wood,"""%RESOURCE%\n採集中的市民：%NUMCITS%"""
+tt_citman_task_ungatherable,"""%RESOURCE%\n需建造%UNIT%才能採集"""
+tt_citman_task_garrison,"""%UNIT%\n駐守中的市民：%NUMCITS%"""
+tt_citman_task_build,"""正在建造%UNIT%\n已指派市民：%NUMCITS%"""
+tt_citman_task_repair,"""正在修理%UNIT%\n已指派市民：%NUMCITS%"""
+
+// warplans tips (concise),
+tt_warplans_filter,"""檢視送出／收到的戰爭計畫"""
+tt_warplans_accept,"""接受此戰爭計畫"""
+tt_warplans_reject,"""拒絕此戰爭計畫"""
+tt_warplans_delete,"""刪除此戰爭計畫"""
+tt_warplans_copy,"""複製此戰爭計畫"""
+tt_warplans_select,"""元素選取工具"""
+tt_warplans_path,"""為此戰爭計畫建立路徑"""
+tt_warplans_area,"""為此戰爭計畫建立區域"""
+tt_warplans_point,"""為此戰爭計畫建立目標點"""
+tt_warplans_label,"""為此戰爭計畫建立標籤"""
+tt_warplans_create,"""建立新的戰爭計畫"""
+tt_warplans_clear,"""清除目前的戰爭計畫"""
+tt_warplans_send,"""傳送目前的戰爭計畫"""
+tt_warplans_send_allies,"""將目前的戰爭計畫\n傳送給盟友"""
+tt_warplans_player,"""檢視%PLAYER%的戰爭計畫"""
+tt_warplans_curplayer,"""檢視你建立的戰爭計畫"""
+tt_warplans_color,"""玩家%PLAYER%的顏色"""
+
+// warplans tips (verbose),
+vtt_warplans_filter,"""檢視送出／收到的戰爭計畫"""
+vtt_warplans_accept,"""接受此戰爭計畫"""
+vtt_warplans_reject,"""拒絕此戰爭計畫"""
+vtt_warplans_delete,"""刪除此戰爭計畫"""
+vtt_warplans_copy,"""複製此戰爭計畫"""
+vtt_warplans_select,"""元素選取工具"""
+vtt_warplans_path,"""為此戰爭計畫建立路徑"""
+vtt_warplans_area,"""為此戰爭計畫建立區域"""
+vtt_warplans_point,"""為此戰爭計畫建立目標點"""
+vtt_warplans_label,"""為此戰爭計畫建立標籤"""
+vtt_warplans_create,"""建立新的戰爭計畫"""
+vtt_warplans_clear,"""清除目前的戰爭計畫"""
+vtt_warplans_send,"""將目前的戰爭計畫傳送給自選的收件人。"""
+vtt_warplans_send_allies,"""將目前的戰爭計畫傳送給盟友。"""
+
+// objectives tips
+tt_objectives_info,"""檢視劇本資訊"""
+vtt_objectives_info,"""按此按鈕可查看劇本簡報、歷史背景與提示。"""
+tt_objectives_primary,"""檢視主要目標"""
+vtt_objectives_primary,"""按此按鈕可檢視本劇本的主要目標。"""
+tt_objectives_secondary,"""檢視次要目標"""
+vtt_objectives_secondary,"""按此按鈕可檢視本劇本的次要目標。"""
+tt_objectives_lose,"""檢視失敗條件"""
+vtt_objectives_lose,"""按此按鈕可檢視本劇本的失敗條件。"""

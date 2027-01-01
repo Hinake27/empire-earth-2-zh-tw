@@ -1,0 +1,103 @@
+﻿// NAME,TEXT
+// FORMAT: text_scenario_<scenario>_<name>,"""Your text should be in quotes"""
+// EXAMPLE: text_scenario_korean5_killed,"""Your leader has been killed!"""
+
+//  tx_k5_intro_shot0,"""Silla, 356 A.D."""
+//  tx_k5_intro_shot1,"""Silla continues to grow with refugees fleeing the constant wars with Paekche, Koguryo, China, and Japan."""
+//  tx_k5_intro_shot2,"""Silla must still defend itself, and cannot afford to take on all foes at once."""
+//  tx_k5_intro_shot3,"""Diplomacy may be called for."""
+//  tx_k5_intro_shot4,"""Warfare surely will."""
+
+tx_k5_blank,""""""
+
+
+// 5,
+text_scen_k5_name,"""三國"""
+text_scen_k5_brief,""""""
+text_scen_k5_victory,"""你獲勝了！"""
+text_scen_k5_loss,"""你戰敗了。"""
+text_scen_k5_hints,"""●　能得到伽耶的幫助最好。事實上，任何幫助你都求之不得。\n\n●　攻佔其他土地有助增加人口、壯大實力。"""
+text_scen_k5_history,"""燕人被逐出後的數百年間，政權幾度劇烈更迭。政變與其他入侵者使此地區動盪不安。最終，三大勢力從亂局中崛起。百濟、新羅、高句麗三國爭奪霸權，聯合一方以取代另一方，日後又撕毀盟約。中國與日本在此的利益使紛爭更加複雜。\n\n新羅王國與中國結盟，以克服鄰國百濟。日本對朝鮮半島的興趣，在於取得先進的技術與資源，尤其是洛東江下游一帶盛產的鐵。日本藉由介於百濟與新羅之間的伽耶諸國聯盟，在此地區取得了些許勢力。但到了6世紀，新羅軍力強盛。局勢幾經反覆，最終新羅於562年併吞伽耶，將日本勢力徹底逐出半島。"""
+text_scen_k5_desc,"""中國勢力被逐出後，百濟、新羅、高句麗三國相互爭戰，盟約頻頻變動。中國的利益使局勢更加複雜，日本則在伽耶境內保有影響力。飽受戰火的難民湧入新羅尋求庇護，王國人口因而增長。但新羅軍力無法同時對抗高句麗和百濟。新羅必須謹慎調度部隊，否則將被對手吞沒。\n\n從鄰國百濟與高句麗各奪取一塊領土，使新羅崛起稱雄。新羅資源匱乏，但可與伽耶交好以取得鐵和錫。當然，你也可以試著以武力奪取伽耶的財富……"""
+text_scen_k5_date,"""西元356-562年"""
+text_scen_k5_paekche,"""取得百濟一塊主要領土的控制權（全羅北道、平安北道）"""
+text_scen_k5_koguryo,"""取得高句麗一塊主要領土的控制權（濟州道、江原道）"""
+text_scen_k5_paekche_short,"""攻佔百濟部分領土"""
+text_scen_k5_koguryo_short,"""攻佔高句麗部分領土"""
+text_scen_k5_ironworking,"""研發冶鐵術"""
+text_scen_k5_defend_king,"""奈勿王陣亡"""
+text_scen_k5_defend_home,"""原州城被摧毀"""
+text_scen_k5_kaya_ally,"""與伽耶結盟或征服伽耶，以取得鐵和錫。伽耶耐性有限，若不與他們交好，他們終會向你宣戰。"""
+text_scen_k5_kaya_ally_short,"""與伽耶結盟或征服伽耶，以取得鐵和錫"""
+text_scen_k5_kaya_trade,"""派貿易車隊前往伽耶，取得鐵和錫，並逐步贏得伽耶的信任。\n（別讓市民靠近伽耶的資源！）"""
+text_scen_k5_kaya_trade_short,"""與伽耶貿易"""
+
+//  tx_k5_in_the_wake_of_the,"""In the wake of the Chinese being driven out, three kingdoms have arisen. The kingdoms of Paekche, Silla, and Koguryo now struggle with each other for dominance in the region."""
+//  tx_k5_this_competition_and,"""This competition and conflict has caused alliances to shift frequently."""
+//  tx_k5_chinese_interests_in_the,"""Chinese interests in the region have complicated the situation further, and Japan has a foothold in the south in the form of the Kaya territory."""
+//  tx_k5_as_refugees_from_the,"""As refugees from the constant warfare seek sanctuary in Silla, the kingdom's population grows. But the military is not equipped to battle both Koguryo and Paekche at once."""
+//  tx_k5_silla_must_deploy_its,"""Silla must deploy its troops with discretion, or face being swallowed up by its adversaries."""
+
+//in description
+// tx_k5_intro_help,"""Bring your nation of Silla to prominence by capturing a territory from each of your neighbors, Paekche and Koguryo.  Silla's resource are scarce, and you may find it easiest to befriend Kaya to gain more resources.  Of course, you could try taking Kaya's wealth by force..."""
+
+tx_k5_the_kingdom_of_silla_was,"""新羅王國從百濟與高句麗軍隊手中收復了邊境領土。"""
+tx_k5_with_a_well_trained_and,"""奈勿王擁有訓練精良、裝備齊全的軍隊與忠誠勤奮的百姓作後盾，開始思索不僅新羅、乃至整個朝鮮半島未來的各種可能。"""
+
+tx_k5_king_naemul_has_been,"""奈勿王遇害，新羅王國失去領導，注定覆亡！"""
+tx_k5_the_capitol_lies_in_ruin,"""都城淪為廢墟！新羅再也無法存續！"""
+
+tx_k5_iron_working_has_been,"""冶鐵術研發完成！"""
+
+tx_k5_a_paekche_city_center_has,"""百濟的一塊領土已落入你手中！"""
+tx_k5_a_koguryo_city_center_has,"""高句麗的一塊領土已落入你手中！"""
+tx_k5_kaya_has_been,"""伽耶已被摧毀！"""
+tx_k5_get_resources,"""取得資源！"""
+tx_k5_give_kaya_500_food_and_we,"""只要價錢合適，我們很樂意與你結盟。"""
+tx_k5_kaya_help_us,"""救命！百濟攻打我們！請速派軍援！"""
+tx_k5_kaya_reject_but_maybe,"""我們認為你的提議條件不妥，不過或許你願意稍作修改？"""
+
+
+
+// tx_k5_food_for_peace,"""Kaya can't possibly ally with you at this time, but might trade iron with you if you tribute them 500 food."""
+// //  tx_k5_kaya_untrusting,"""Kaya doesn't trust you enough for an alliance, but might consider it after further trading with you."""
+// tx_k5_no_ally_when_hostile,"""Kaya won't ally with you while you still wage war!  Leave the people of Kaya alone and they will consider it!"""
+// tx_k5_kaya_not_enough_for_ally,"""Kaya won't ally with such stingy people.\n(Offer 500 Food with the alliance proposal.)"""
+// tx_k5_not_long_enough_for_ally,"""Kaya wants a strong and lasting alliance.\n(Set duration to Until War is Declared in the alliance proposal)"""
+// tx_k5_no_ally_for_borderPerm,"""Kaya isn't willing to allow your people in Kaya's lands, only your Traders.\n(Set Border Permissions to 'Trade')"""
+// tx_k5_no_ally_for_mining,"""Kaya isn't willing to allow you access to Kaya's resources.\n(Set Resource Rights to 'None')"""
+// tx_k5_no_ally_for_tariff,"""Kaya isn't willing to tithe you Iron.\n(Set the tarriff  for Iron to zero)"""
+
+tx_k5_kaya_timer_display,"""與伽耶結盟"""
+tx_k5_alliance_accepted,"""%PLAYER%接受了你的結盟提議！"""
+
+tx_k5_kaya_you_dare_to_refuse,"""你竟敢拒絕我的慷慨提議。受死吧！"""
+tx_k5_kaya_we_shall_crush_our,"""我們將並肩粉碎敵人！"""
+tx_k5_kaya_you_are_stealing_our,"""你在竊取我們的資源！立刻把你的市民撤出伽耶領土，否則我們就宣戰！"""
+tx_k5_kaya_youve_stolen_from,"""這是你最後一次偷取伽耶的東西了！"""
+tx_k5_received_10_iron_in_trade,"""你剛從與伽耶的貿易中獲得10單位的鐵"""
+tx_k5_thanks_to_much_prosperous,"""由於貿易繁榮，伽耶決定全面加入你！伽耶現在允許你採集他們的資源。"""
+tx_k5_kaya_now_allied,"""伽耶現在是你的盟友了！（儘管採集伽耶的資源吧。）"""
+
+///DISPLAY NAMES
+
+tx_k5_name_King_Naemul,"""奈勿王"""
+
+tx_k5_name_Taejon,"""大田"""
+tx_k5_name_Chorwon,"""鐵原"""
+tx_k5_name_Inchon,"""仁川"""
+tx_k5_name_Chunchon,"""春川"""
+tx_k5_name_Kaesong,"""開城"""
+tx_k5_name_Wonju,"""原州"""
+
+tx_k5_name_human,"""新羅"""
+tx_k5_name_paekche,"""百濟"""
+tx_k5_name_koguryo,"""高句麗"""
+tx_k5_name_kaya,"""伽耶"""
+tx_k5_name_china,"""中國"""
+
+tx_k5_blurb_wounded,"""%LEADER%受傷了！"""
+tx_k5_blurb_iron_traded,"""與伽耶貿易取得的鐵：%COUNT%"""
+tx_k5_blurb_iron_traded_ratio,"""與伽耶貿易取得的鐵：%COUNT%／%TOTAL%"""
+tx_k5_blurb_tin_traded_ratio,"""與伽耶貿易取得的錫：%COUNT%／%TOTAL%"""
+tx_k5_blurb_enough,"""夠了！""" 

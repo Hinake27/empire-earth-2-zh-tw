@@ -1,0 +1,82 @@
+﻿// Name,Text
+
+// Zulu Leader Names
+tx_leader_zulu_0,"""軍事領袖"""
+tx_leader_zulu_1,"""帝國領袖"""
+tx_leader_zulu_2,"""經濟領袖"""
+
+// Zulu Player Names
+tx_player_zulu_0,"""馬蘭德拉"""
+tx_player_zulu_1,"""祖魯"""
+tx_player_zulu_2,"""恩達巴．卡蓬加"""
+tx_player_zulu_3,"""賈馬"""
+tx_player_zulu_4,"""森贊格科納"""
+tx_player_zulu_5,"""夏卡"""
+tx_player_zulu_6,"""丁岡"""
+tx_player_zulu_7,"""姆潘德"""
+tx_player_zulu_8,"""塞奇瓦約"""
+
+// Maasai Leader Names
+tx_leader_maasai_0,"""軍事領袖"""
+tx_leader_maasai_1,"""帝國領袖"""
+tx_leader_maasai_2,"""經濟領袖"""
+
+// Maasai Player Names
+tx_player_maasai_0,"""恰庫拉．邦德"""
+tx_player_maasai_1,"""庫布瓦．姆托"""
+tx_player_maasai_2,"""庫賈．齊瓦"""
+tx_player_maasai_3,"""基多加．卡利馬"""
+tx_player_maasai_4,"""朱馬皮拉．拉菲基"""
+tx_player_maasai_5,"""伊朱瑪．烏西庫"""
+tx_player_maasai_6,"""庫賈．阿拉西里"""
+tx_player_maasai_7,"""卡利．恩貢貝"""
+tx_player_maasai_8,"""豐古瓦．馬吉"""
+
+// Russian Leader Names
+tx_leader_russian_0,"""軍事領袖"""
+tx_leader_russian_1,"""帝國領袖"""
+tx_leader_russian_2,"""經濟領袖"""
+
+// Russian Player Names
+tx_player_russian_0,"""彼得大帝"""
+tx_player_russian_1,"""恐怖伊凡"""
+tx_player_russian_2,"""亞歷山大．羅曼諾夫"""
+tx_player_russian_3,"""凱薩琳大帝"""
+tx_player_russian_4,"""約瑟夫．史達林"""
+tx_player_russian_5,"""弗拉迪米爾．列寧"""
+tx_player_russian_6,"""尼基塔．赫魯雪夫"""
+tx_player_russian_7,"""米哈伊爾．戈巴契夫"""
+tx_player_russian_8,"""波利斯．葉爾欽"""
+
+// French Leader Names
+tx_leader_french_0,"""軍事領袖"""
+tx_leader_french_1,"""帝國領袖"""
+tx_leader_french_2,"""經濟領袖"""
+
+// French Player Names
+tx_player_french_0,"""拿破崙．波拿巴"""
+tx_player_french_1,"""查理曼"""
+tx_player_french_2,"""路易十四"""
+tx_player_french_3,"""鐵鎚查理"""
+tx_player_french_4,"""矮子丕平"""
+tx_player_french_5,"""克洛維"""
+tx_player_french_6,"""聖女貞德"""
+tx_player_french_7,"""勝利者查理"""
+tx_player_french_8,"""夏爾．戴高樂"""
+
+// Native tribe names,
+tx_tribe_iroquois,"""易洛魁族"""
+tx_tribe_inuit,"""因紐特人"""
+tx_tribe_navajo,"""納瓦荷族"""
+tx_tribe_mixtec,"""米斯特克人"""
+tx_tribe_olmec,"""奧爾梅克人"""
+tx_tribe_cherokee,"""切羅基族"""
+tx_tribe_lakota,"""拉科塔族"""
+tx_tribe_aleut,"""阿留申人"""
+tx_tribe_mauri,"""毛利人"""
+tx_tribe_ainu,"""愛努人"""
+tx_tribe_celtic,"""凱爾特人"""
+tx_tribe_visigoth,"""西哥德人"""
+tx_tribe_viking,"""維京人"""
+tx_tribe_roma,"""羅姆人"""
+tx_tribe_baka,"""巴卡族"""

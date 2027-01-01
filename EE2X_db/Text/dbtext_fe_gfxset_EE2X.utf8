@@ -1,0 +1,11 @@
+﻿/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//	All of the entries in this file are created by postfixing "tx_gfxset_"	//
+//	with the last part of the respective widget name (everything after //
+//	the "options_video_" part).  The widget "options_video_pip" has	//
+//	an entry tx_gfxset_pip.  											//
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// lighting detail
+tx_gfxset_light_menu_0,"""•　最佳效能。\n•　簡單的環境光照。\n•　沒有動態光照。"""
+tx_gfxset_light_menu_1,"""•　建築物上有天空與地面反射的環境光照。\n•　建築物最多2個動態光源。\n•　地形最多8個動態光源。"""
+tx_gfxset_light_menu_2,"""•　最佳畫質。\n•　所有模型都有天空與地面反射的環境光照。\n•　部分模型有鏡面光照。\n•　建築物最多4個動態光源。\n•　樹木與移動單位最多2個動態光源。\n•　地形圖塊最多8個動態光源。\n•　高動態範圍色彩濾鏡。"""

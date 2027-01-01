@@ -1,0 +1,198 @@
+﻿// NAME,TEXT
+tt_power_zero_entry,"""@TEMP@ do not use"""
+
+// ECONOMIC CROWN POWERS,
+tt_power_AirSuperiority,"""航空專業"""
+vtt_power_unitinfo_AirSuper,"""在此建築物生產的單位造價較低、生產較快。"""
+tt_power_Farming,"""農耕"""
+vtt_power_unitinfo_Farming,"""此單位從農田採集食物的速度較快。"""
+tt_power_FoodProc,"""食品加工"""
+vtt_power_unitinfo_FoodProc,"""此單位從採集點採集食物的速度較快。"""
+tt_power_Immigration,"""移民潮"""
+vtt_power_unitinfo_Immigration,"""剛抵達的移民會在城市中心集合。"""
+tt_power_IncomeTax,"""所得稅"""
+vtt_power_unitinfo_IncomeTax,"""此單位採集黃金的速度較快。"""
+tt_power_Lumbering,"""伐木業"""
+vtt_power_unitinfo_Lumbering,"""此單位採集木材的速度較快。"""
+tt_power_MarketStabl,"""市場穩定"""
+vtt_power_unitinfo_MarketStabl,"""在市場買賣資源時，降低漲跌幅度。"""
+tt_power_Quarrying,"""採石業"""
+vtt_power_unitinfo_Quarrying,"""此單位採集石材的速度較快。"""
+tt_power_Retooling,"""設備更新"""
+vtt_power_unitinfo_Retooling,"""此單位採集特殊資源的速度較快。"""
+tt_power_RuleWaves,"""制海權"""
+vtt_power_unitinfo_RuleWaves,"""在此建築物生產的單位造價較低、生產較快。"""
+tt_power_WarEconomy,"""戰時經濟"""
+vtt_power_unitinfo_WarEcon,"""在此建築物生產的單位造價較低、生產較快。"""
+
+// IMPERIAL CROWN POWERS,
+tt_power_Centralize,"""中央集權"""
+vtt_power_unitinfo_Centralize,"""此建築物受到的傷害降低，抗佔領能力提高。"""
+tt_power_Drills,"""操練"""
+vtt_power_unitinfo_Drills,"""此單位移動速度較快。"""
+tt_power_Expansionism,"""擴張主義"""
+vtt_power_unitinfo_Expansion,"""此單位的人口上限提高。"""
+tt_power_Exploration,"""探索"""
+vtt_power_unitinfo_Exploration,"""此單位的速度與視野提高。"""
+tt_power_Fanaticism,"""狂熱信仰"""
+vtt_power_unitinfo_Fanaticism,"""此單位免疫轉化。"""
+tt_power_FiringRange,"""射擊靶場"""
+vtt_power_unitinfo_FiringRange,"""此單位的射程提高。"""
+tt_power_Missionaries,"""傳教士"""
+vtt_power_unitinfo_Mission_T,"""祭司建造成本降低。"""
+vtt_power_unitinfo_Mission_P,"""此單位移動較快，轉化距離較遠。"""
+tt_power_Piracy,"""海盜行為"""
+vtt_power_unitinfo_Piracy,"""若此艦被帝國王冠持有者擊沉，該玩家將獲得其總資源造價的一定比例。"""
+tt_power_SocMedicine,"""公醫制度"""
+vtt_power_unitinfo_SocMedicine,"""此單位的治療能力提升。"""
+tt_power_SuperSpies,"""超級間諜"""
+vtt_power_unitinfo_SuperSpies,"""此單位移動較快、生命值增加，遭破壞的目標停擺時間更長。"""
+tt_power_ThinkTank,"""智庫"""
+vtt_power_unitinfo_ThinkTank,"""此建築物產生科技點數的速度較快。"""
+
+// MILITARY CROWN POWERS,
+tt_power_DoctrineAir,"""制空權準則"""
+vtt_power_unitinfo_DoctrineAir,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineAmph,"""兩棲作戰準則"""
+vtt_power_unitinfo_DoctrineAmph,"""此單位速度較快、生命值增加。"""
+tt_power_DoctrineFire,"""火力支援準則"""
+vtt_power_unitinfo_DoctrineFire,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineInf,"""步兵準則"""
+vtt_power_unitinfo_DoctrineInf,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineMob,"""機動作戰準則"""
+vtt_power_unitinfo_DoctrineMob,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineSea,"""海上交通線準則"""
+vtt_power_unitinfo_DoctrineSea,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineStat,"""靜態防禦準則"""
+vtt_power_unitinfo_DoctrineStat,"""此單位的生命值增加、射程提高。"""
+tt_power_DoctrineBomb,"""戰略轟炸準則"""
+vtt_power_unitinfo_DoctrineBomb,"""此單位造成的傷害提高、生命值增加。"""
+tt_power_DoctrineVert,"""垂直包圍準則"""
+vtt_power_unitinfo_DocVert_Para,"""此單位的生命值增加。"""
+
+// VERBOSE POWER TIPS,
+vtt_power_Propaganda,"""此能力讓領袖嘗試大規模轉化一定距離內的任何單位。若領袖所屬時代高於欲轉化的單位，成功率會提高。"""
+vtt_power_HealGroup,"""此能力讓阿茲特克醫護兵能治療一群距目標指定距離內的單位。"""
+vtt_power_BreathOfDragon,"""此能力在一段時間內提高單位的攻擊速度。"""
+vtt_power_FireAndManeuver,"""附近友軍單位速度提高50%，附近敵方單位30秒內無法移動。"""
+vtt_power_DeadlyAim,"""此能力在一段時間內提高單位每次攻擊造成的傷害量。"""
+vtt_power_Bless,"""祭司的祝福讓目標單位的攻擊力增強。"""
+vtt_power_Rally,"""此能力讓領袖治療附近所有友軍單位。"""
+vtt_power_Forage,"""此能力讓義大利敢死隊能在採集點或農田覓食，治療自己。"""
+vtt_power_FastTracking,"""此能力讓任一建築物的建造立即完成，奇觀和城市中心除外。"""
+
+// CONCISE POWER TIPS,
+tt_power_Propaganda,"""宣傳"""
+tt_power_HealGroup,"""群體治療"""
+tt_power_BreathOfDragon,"""龍之吐息"""
+tt_power_FireAndManeuver,"""火力與機動"""
+tt_power_DeadlyAim,"""致命瞄準"""
+tt_power_Bless,"""祝福"""
+tt_power_Rally,"""號召"""
+tt_power_Forage,"""覓食"""
+tt_power_Loyalty,"""忠誠"""
+tt_power_HighFervor,"""狂熱高昂"""
+tt_power_HighMorale,"""士氣高昂"""
+tt_power_Tolerance,"""寬容"""
+tt_power_Discipline,"""紀律"""
+tt_power_Resourcefullness,"""足智多謀"""
+tt_power_ProjMan,"""專案管理"""
+tt_power_Lectures,"""講學"""
+tt_power_Customs,"""關稅"""
+tt_power_FastTracking,"""趕工"""
+
+// VERBOSE TOOLTIPS FOR DESCRIBING WHAT PASSIVE POWERS A LEADER HAS
+vtt_power_pl_Customs,"""此領袖附近的貿易建築物，可從成功的貿易中多賺黃金。"""
+vtt_power_pl_Priority,"""此領袖附近的市民建造與修理速度較快。"""
+vtt_power_pl_ProjMan,"""此領袖附近的採集單位採集資源速度較快。"""
+vtt_power_pl_Loyalty,"""此領袖附近的單位免疫轉化。"""
+vtt_power_pl_Lectures,"""此領袖作用範圍內的神廟和大學，科技點數產生速度提高。"""
+vtt_power_pl_national,"""當此領袖位於你控制的領土內，該領土的士氣與狂熱加成提高。"""
+
+// TOOLTIPS FOR UNITS BEING AFFECTED BY SPECIAL POWERS,
+vtt_power_unitinfo_Loyalty,"""此單位免疫轉化。"""
+vtt_power_unitinfo_HighFervor,"""此單位造成的傷害提高。"""
+vtt_power_unitinfo_HighMorale,"""此單位受到的傷害降低。"""
+vtt_power_unitinfo_FaM_slow,"""此單位的移動受到限制。"""
+vtt_power_unitinfo_FaM_fast,"""此單位移動較快。"""
+vtt_power_unitinfo_Tolerance,"""此單位的能力恢復速度提高50%。"""
+vtt_power_unitinfo_Discipline,"""此單位受到的範圍傷害降低。"""
+vtt_power_unitinfo_Resourcefull,"""此單位的能力恢復速度較快。"""
+vtt_power_unitinfo_ProjMan,"""此單位採集資源速度較快。"""
+vtt_power_unitinfo_DocVert_FB,"""此單位造成的傷害提高、生命值增加。"""
+vtt_power_unitinfo_Lectures,"""此建築物產生科技點數的速度較快。"""
+vtt_power_unitinfo_Customs,"""此建築物從成功的貿易中獲得兩倍黃金。"""
+vtt_power_unitinfo_Bless,"""此單位受到祝福，攻擊力提高。"""
+vtt_power_unitinfo_FavorOfGods,"""此單位沐浴在眾神的柔光中，因此受到的傷害較少。"""
+vtt_power_unitinfo_tradsanc,"""此市場因貿易制裁而關閉。"""
+vtt_power_unitinfo_burgmarkets,"""拜新興市場的魔力所賜，除了黃金之外，還有多種資源正運往此市場。"""
+vtt_power_unitinfo_tribcust,"""此單位採集資源的速度提高。"""
+vtt_power_unitinfo_mobilize,"""此建築物已動員，能以極快速度生產單位。"""
+vtt_power_unitinfo_national,"""此單位受民族主義鼓舞，攻擊值提高。"""
+vtt_power_unitinfo_imperial,"""此建築物暫時刀槍不入，也無法被佔領。"""
+vtt_power_unitinfo_priority,"""此單位已列為優先，任何建造或修理工作都會加速。"""
+vtt_power_unitinfo_MassConv,"""所有敵方單位進入此城市時，都有機率被轉化。"""
+vtt_power_unitinfo_citadel,"""此單位不受任何傷害。"""
+
+// ART OF WAR,
+tt_power_ArtOfWar,"""此能力讓你的入侵部隊也能享有敵方玩家房屋提供的士氣／狂熱加成。"""
+vtt_power_unitinfo_ArtOfWar,"""此單位正享有敵方玩家房屋帶來的士氣／狂熱加成。"""
+
+// ENDEAVOR TIPS,
+tt_power_Endeavor,"""奮進"""
+vtt_power_Endeavor,"""縮短任一選定城市中心或奇觀地基的建造時間。"""
+
+// SPY POWERS
+tt_power_Sabotage,"""破壞"""
+vtt_power_Sabotage,"""此能力讓間諜破壞建築物，使其暫時停擺。生產佇列凍結、資源無法存放，玩家也無法操控。"""
+vtt_power_unitinfo_Sabotage,"""此建築物遭到破壞，功能暫時停擺。"""
+tt_power_Restore,"""修復"""
+vtt_power_Restore,"""此能力讓間諜移除建築物的破壞效果。"""
+tt_power_Extraction,"""撤離"""
+vtt_power_Extraction,"""啟動此能力時，地圖上會設置一個撤離點。撤離點只會作用一小段時間，若間諜在計時結束前抵達，就會自動返回友方城市。"""
+vtt_power_ToxicSpill,"""此能力讓間諜污染城市中心或倉庫。任何接觸到受污染建築物的單位都會生病，在效果作用期間持續受到傷害。"""
+vtt_power_unitinfo_ToxicSpill,"""此單位已受到有毒物質污染。"""
+tt_power_ToxicSpill,"""毒物污染"""
+tt_power_ToxicSick,"""中毒"""
+vtt_power_unitinfo_ToxicSick,"""中毒"""
+tt_power_ToxicCleanup,"""毒物除污"""
+vtt_power_ToxicCleanup,"""此能力讓間諜移除建築物的毒物污染效果。"""
+
+// TERRITORY POWERS
+tt_TerrAttack,"""保衛家園"""
+vtt_unitinfo_TerrAttack,"""此單位正在保衛家園，攻擊能力提升"""
+
+// HERC - anti-missile system
+tt_power_antimissile,"""反飛彈系統"""
+vtt_power_antimissile,"""產生球形能量護盾，在限定時間內抵擋飛彈攻擊"""
+
+// HERC - shield
+tt_power_shield,"""施放護盾"""
+vtt_power_shield,"""對另一具HERC機甲施放防護盾"""
+
+// HERC - EMP - disabled (cannot move / attack)
+tt_power_EMP,"""電磁脈衝（EMP）"""
+vtt_power_unitinfo_EMP,"""此單位遭電磁脈衝（EMP）暫時癱瘓"""
+vtt_power_EMP,"""向指定位置發射EMP彈體，癱瘓半徑5格內的所有車輛與HERC機甲。"""
+
+// Great Pyramid of Tenotchtitlan -- The Lost City
+tt_power_LostCity,"""失落之城"""
+vtt_power_unitinfo_LostCity,"""此單位暫時隱形，敵人看不到也無法攻擊。"""
+
+// Robotics Factory -- Overtime
+tt_power_Overtime,"""加班趕工"""
+vtt_power_unitinfo_Overtime,"""勤奮高效的員工加班趕工，讓此建築物的生產能力提升。"""
+
+// nuclear fall out area effect
+tt_power_nuclear_fallout,"""核子落塵"""
+vtt_power_nuclear_fallout,"""核爆後殘留輻射造成的傷害"""
+
+// Rapid deployment tooltips
+// First one for the button
+vtt_power_rapidDep_fortress,"""點此按鈕，讓此建築物內的單位離開駐守並傳送到遠處。只有在選取單一要塞時才能使用。"""
+// Second one for the glow icon
+vtt_power_rapidDep_fortress2,"""此單位可讓內部單位離開駐守並傳送到遠處。"""
+
+// REGIONAL POWER - SUPREME EFFORT
+tt_power_supreme,"""至高努力"""
+vtt_power_unitinfo_supreme,"""效果持續期間，此單位的建造與修理速度提高100%。"""

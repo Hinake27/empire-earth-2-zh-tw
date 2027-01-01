@@ -1,0 +1,319 @@
+﻿// NAME,TEXT
+tt_fe_donotuse,""""""
+
+
+// SETTINGS TOOLTIPS
+
+// game type descriptions
+tt_fe_gametype_Conquest,"""征服：\n要在此遊戲類型中獲勝，必須消滅遊戲中所有其他玩家。"""
+tt_fe_gametype_CrownsNumber,"""王冠（數量）：\n贏得指定數量的王冠即可獲勝。重複贏得同一王冠不會計入目標。"""
+tt_fe_gametype_CrownsTime,"""王冠（持有時間）：\n掌握任意組合的王冠達指定時間即可獲勝。"""
+tt_fe_gametype_KingOfTheHill,"""山丘之王：\n要贏得山丘之王遊戲，必須佔領地圖中央的領土並守住指定的時間。取得該領土的唯一條件，是佔領位於其中的「山丘」物件。此物件無法摧毀，一旦被佔領，計時器就開始倒數。計時歸零時，控制它的玩家即獲勝。若「山丘」在計時歸零前易主，計時器會自動重設。"""
+tt_fe_gametype_Capitols,"""首都：\n要在此遊戲類型中獲勝，必須佔領其他所有玩家的起始城市中心（首都）並守住指定時間，藉此淘汰他們。若玩家未能在指定時間內奪回首都，就會被淘汰出局。此遊戲類型中的首都無法摧毀。"""
+tt_fe_gametype_AlliedCapitols,"""盟友首都：\n這是首都模式的團隊版本，仍須佔領其他所有玩家的起始城市中心（首都）並守住指定時間，藉此淘汰他們。若玩家及其盟友都未能在指定時間內奪回首都，該玩家就會被淘汰出局。盟友奪回首都時，首都會立即歸還原主。此遊戲類型中的首都無法摧毀。"""
+tt_fe_gametype_Regicide,"""弒君：\n弒君遊戲開始時，每位玩家都有一位國王。你必須不惜一切代價保護這個單位；國王一死，你就出局。國王駐守時，所有玩家都能在全地圖上看到以其主人顏色標示的特殊圖示。"""
+tt_fe_gametype_HotSpots,"""熱點：\n在熱點遊戲中，地圖上有幾個公認的要地，會逐一揭露。第一個在熱點上建造要塞的玩家取得該熱點，接著揭露下一個。遊戲持續到所有熱點都揭露並被佔有為止。遊戲結束時擁有最多熱點者獲勝。"""
+tt_fe_gametype_HotSpots_Terr,"""領土熱點：\n在領土熱點遊戲中，地圖上有幾個公認的重要領土，會逐一揭露。第一個佔領該領土的玩家取得熱點，接著揭露下一個。遊戲持續到所有熱點都揭露並被佔有為止。遊戲結束時擁有最多熱點者獲勝。"""
+tt_fe_gametype_TerritoryControl,"""領土控制：\n在此遊戲類型中，控制地圖上指定百分比的領土即可獲勝。"""
+tt_fe_gametype_LoadSavedGame,"""載入存檔"""
+tt_fe_gametype_LoadScenario,"""進行劇本"""
+tt_fe_gametype_SoleSurvivor,"""唯一倖存者：\n唯一倖存者規定只能有一位玩家獲勝。可以在遊戲設定時組隊，遊戲中也可以結盟，但當只剩一支隊伍時，隊員會自動彼此為敵。之後可以再締結新的同盟，直到只剩兩位玩家為止。"""
+
+// generic player setup tooltips
+tt_fe_player_name,"""玩家名稱"""
+tt_fe_player_savedName,"""存檔玩家名稱"""
+tt_fe_player_nodeName,"""加入玩家名稱"""
+tt_fe_player_type,"""玩家類型"""
+tt_fe_player_team,"""玩家的起始隊伍"""
+tt_fe_player_color,"""玩家的顏色"""
+tt_fe_player_epoch,"""玩家的起始時代。若遊戲的起始或結束時代為隨機，所有玩家都會在同一時代開始。"""
+tt_fe_player_numCits,"""玩家起始的市民數量"""
+tt_fe_mp_ping,"""延遲時間（毫秒）"""
+
+// mp player status tooltips
+tt_fe_mp_status_ready,"""玩家狀態：準備完成"""
+tt_fe_mp_status_notReady,"""玩家狀態：尚未準備"""
+tt_fe_mp_status_needFile,"""正在下載檔案\"%FILE%\"\n（已完成%PERCENT%\\\\%）"""
+tt_fe_mp_status_needFile_unk,"""正在下載檔案\n（已完成%PERCENT%\\\\%）"""
+
+// handicap descriptions
+tt_fe_handicap_Newbie,"""新手玩家的強弱調整：\n•　所有單位與建築的建造速度加快40%\n•　所有單位與建築的資源成本降低20%\n•　升級到下一時代所需的科技點數減少20%\n•　大學和神廟產生科技點數的速度加快20%\n•　所有建築的抗佔領能力提高20%\n•　所有單位的抗轉化能力提高20%\n•　所有單位的移動速度提高20%\n•　玩家造成的所有傷害提高30%"""
+tt_fe_handicap_Average,"""一般玩家的強弱調整：\n•　所有單位與建築的建造速度加快20%\n•　所有單位與建築的資源成本降低10%\n•　升級到下一時代所需的科技點數減少10%\n•　大學和神廟產生科技點數的速度加快10%\n•　所有建築的抗佔領能力提高10%\n•　所有單位的抗轉化能力提高10%\n•　所有單位的移動速度提高10%\n•　玩家造成的所有傷害提高15%"""
+tt_fe_handicap_Good,"""高手玩家的強弱調整：\n•　高手玩家不做任何強弱調整"""
+tt_fe_handicap_Expert,"""專家玩家的強弱調整：\n•　所有單位與建築的建造速度減慢20%\n•　所有單位與建築的資源成本增加10%\n•　升級到下一時代所需的科技點數增加10%\n•　玩家造成的所有傷害降低15%"""
+tt_fe_handicap_GameGod,"""遊戲之神的強弱調整：\n•　所有單位與建築的建造速度減慢40%\n•　所有單位與建築的資源成本增加20%\n•　升級到下一時代所需的科技點數增加20%\n•　玩家造成的所有傷害降低30%"""
+
+// player type descriptions
+tt_fe_plyrType_Human,"""技術程度不定的真人玩家"""
+tt_fe_plyrType_Observer,"""此玩家是觀戰者。觀戰者可看見整個世界與所有玩家，但無法互動"""
+tt_fe_plyrType_OpenHuman,"""此位置開放中，僅限真人玩家加入"""
+tt_fe_plyrType_OpenObserver,"""此位置開放中，僅限觀戰者加入"""
+//tt_fe_plyrType_Computer,"""A computer player."""
+tt_fe_plyrType_ComputerEasiest,"""AI（最簡單）：\n此設定影響 AI 的整體表現。在最簡單難度下，AI 生產單位和建築所需時間大幅增加，造成的傷害大幅降低。\n\nAI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也極為緩慢。"""
+tt_fe_plyrType_ComputerEasier,"""AI（較簡單）：\n此設定影響 AI 的整體表現。在較簡單難度下，AI 生產單位和建築所需時間明顯增加，造成的傷害明顯降低。\n\nAI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也比較慢。"""
+tt_fe_plyrType_ComputerEasy,"""AI（簡單）：\n此設定影響 AI 的整體表現。在簡單難度下，AI 生產單位和建築所需時間增加，造成的傷害降低。\n\nAI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也偏慢。"""
+tt_fe_plyrType_ComputerNormal,"""AI（普通）：\n此設定影響 AI 的整體表現。在普通難度下，AI 沒有任何優勢或劣勢。"""
+tt_fe_plyrType_ComputerHard,"""AI（困難）：\n此設定影響 AI 的整體表現。在困難難度下，AI 生產單位和建築所需時間較短，造成的傷害提高。\n\nAI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也比較快。"""
+tt_fe_plyrType_ComputerHardest,"""AI（最困難）：\n此設定影響 AI 的整體表現。在最困難難度下，AI 生產單位和建築所需時間短得多，造成的傷害明顯提高。\n\nAI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也快得多。"""
+
+// for campaigns
+tt_fe_campPlayer_Easiest,"""最簡單：\n此設定影響所選戰役中 AI 的整體表現。在最簡單難度下，AI 生產單位和建築所需時間大幅增加，造成的傷害大幅降低。"""
+tt_fe_campPlayer_Easier,"""較簡單：\n此設定影響所選戰役中 AI 的整體表現。在較簡單難度下，AI 生產單位和建築所需時間明顯增加，造成的傷害明顯降低。"""
+tt_fe_campPlayer_Easy,"""簡單：\n此設定影響所選戰役中 AI 的整體表現。在簡單難度下，AI 生產單位和建築所需時間增加，造成的傷害降低。"""
+tt_fe_campPlayer_Normal,"""普通：\n此設定影響所選戰役中 AI 的整體表現。在普通難度下，AI 沒有任何優勢或劣勢。"""
+tt_fe_campPlayer_Hard,"""困難：\n此設定影響所選戰役中 AI 的整體表現。在困難難度下，AI 生產單位和建築所需時間較短，造成的傷害提高。"""
+tt_fe_campPlayer_Hardest,"""最困難：\n此設定影響所選戰役中 AI 的整體表現。在最困難難度下，AI 生產單位和建築所需時間短得多，造成的傷害明顯提高。AI 決定何時將軍事單位升級為老兵和菁英、何時研發新科技，也快得多。"""
+
+/////////////////////////////////////////////////////////////////////
+// CIVILIZATION/REGION TOOLTIPS
+
+// random civ tooltip
+tt_fe_player_civ_random,"""隨機選擇一個文明"""
+
+
+/////////////////////////////////////
+// civilization powers
+
+// civ powers title
+tt_fe_civPower_title,"""<smallCaps>%CIVNAME%文明加成</smallCaps>："""
+
+// western civs
+tt_fe_civPower_german,"""<indent 0 16>•　所有單位的特殊資源成本降低25%\n•　所有重步兵單位的生命值提高10%</indent>"""
+tt_fe_civPower_english,"""<indent 0 16>•　碼頭和市場的成本降低25%\n•　戰鬥槳帆船、風帆戰艦和主力艦造成的傷害提高10%</indent>"""
+tt_fe_civPower_roman,"""<indent 0 16>•　兵營、工坊和工廠的成本降低25%\n•　所有重步兵單位造成的傷害提高10%</indent>"""
+tt_fe_civPower_american,"""<indent 0 16>•　所有貿易路線的黃金收益提高25%\n•　戰鬥機、戰術轟炸機和轟炸機造成的傷害提高10%</indent>"""
+tt_fe_civPower_greek,"""<indent 0 16>•　大學成本降低25%\n•　所有輕步兵的生命值提高10%</indent>"""
+
+// far-eastern civs
+tt_fe_civPower_korean,"""<indent 0 16>•　所有單位被轉化的難度提高25%\n•　所有重騎乘單位造成的傷害提高10%</indent>"""
+tt_fe_civPower_chinese,"""<indent 0 16>•　城市中心成本降低25%\n•　所有重步兵單位的生命值提高10%</indent>"""
+tt_fe_civPower_japanese,"""<indent 0 16>•　兵營、馬廄和製造廠的成本降低25%\n•　戰鬥機和戰術轟炸機造成的傷害提高10%</indent>"""
+
+// middle-eastern civs
+tt_fe_civPower_egyptian,"""<indent 0 16>•　所有奇觀的成本降低25%\n•　所有輕騎乘單位的生命值提高10%</indent>"""
+tt_fe_civPower_turkish,"""<indent 0 16>•　城牆、城門和塔樓的成本降低25%\n•　木柵欄的生命值提高25%\n•　所有重砲單位造成的傷害提高10%</indent>"""
+tt_fe_civPower_babylonian,"""<indent 0 16>•　間諜的能力恢復速度加快25%\n•　所有輕步兵單位造成的傷害提高10%</indent>"""
+
+// meso-american civs
+tt_fe_civPower_inca,"""<indent 0 16>•　市民採集黃金的速度加快10%\n•　所有輕步兵單位的生命值提高10%</indent>"""
+tt_fe_civPower_aztec,"""<indent 0 16>•　所有輕砲單位造成的傷害提高20%\n•　你的單位在惡劣天氣下移動不受影響</indent>"""
+tt_fe_civPower_mayan,"""<indent 0 16>•　間諜的能力恢復速度加快25%\n•　祭司的能力恢復速度加快25%\n•　間諜的生命值提高25%\n•　祭司的生命值提高25%</indent>"""
+
+
+//////////////////////////////////////////
+// region bonuses
+
+// region bonuses title
+tt_fe_regionBonus_title,"""<smallCaps>%REGIONNAME%地區加成</smallCaps>："""
+
+// western
+tt_fe_regionBonus_western,"""<indent 0 16>•　大學產生科技點數的速度加快10%\n•　大學的抗佔領能力提高20%\n•　大學的生命值提高20%\n•　佔領敵方的神廟或大學時，你可額外獲得10%的科技點數</indent>"""
+
+// far-east
+tt_fe_regionBonus_farEast,"""<indent 0 16>•　城市中心的人口上限增加25%\n•　城市中心的抗佔領能力提高20%\n•　城市中心的生命值提高20%\n•　每升級一個時代，即可從新時代中隨機獲得一項免費科技</indent>"""
+
+// middle-east
+tt_fe_regionBonus_midEast,"""<indent 0 16>•　貿易路線的收益提高10%\n•　市場的抗佔領能力提高20%\n•　市場的生命值提高20%\n•　建成奇觀時，立即獲得相當於研發目前時代所有必要科技並升級到下一時代所需的科技點數總量</indent>"""
+
+// meso-american
+tt_fe_regionBonus_mesoAm,"""<indent 0 16>•　神廟產生科技點數的速度加快10%\n•　神廟的抗佔領能力提高20%\n•　神廟的生命值提高20%\n•　每轉化一個敵軍單位，即可獲得3點科技點數</indent>"""
+
+
+/////////////////////////////////////////
+// region powers
+
+// region powers title
+tt_fe_regionPower_title,"""<smallCaps>%REGIONNAME%地區力量</smallCaps>："""
+
+// western
+tt_fe_regionPower_western,"""<indent 0 16>•　部落習俗（時代1-5）： 在力量持續期間，科技點數以外所有資源的採集速率提高100%。\n•　學術自由（時代6-10）： 在力量持續期間，科技研發時間縮短50%。\n•　快速部署（時代11-15）： 駐守在己方任一要塞內的所有單位，可以瞬間運送到玩家視野內的任何有效位置。</indent>"""
+
+// far-east
+tt_fe_regionPower_farEast,"""<indent 0 16>•　堅城（時代1-5）： 在力量持續期間，城牆、木柵欄、城門和塔樓不受傷害。\n•　市場繁榮（時代6-10）： 在力量持續期間，你的貿易單位每抵達一次市場或碼頭，你就獲得各種資源各10單位（黃金與科技點數除外）可供收取。\n•　加班趕工（時代11-15）： 在力量持續期間，兵營、馬廄、工坊、機場、機庫和碼頭生產的所有單位，建造速度加快50%。</indent>"""
+
+// middle-east
+tt_fe_regionPower_midEast,"""<indent 0 16>•　全力以赴（時代1-5）： 在力量持續期間，市民的建造速度提高100%。\n•　失落之城（時代6-10）： 己方所有城市中心範圍內的單位與建築都會隱形，所有敵方單位（包括間諜與哨站）都看不到。玩家進入受影響城市範圍的單位也會隱形。\n•　黑市（時代11-15）： 在力量持續期間，你可從全世界所有市場和碼頭的市場交易與貿易路線收入中抽取一定比例。</indent>"""
+
+// meso-american
+tt_fe_regionPower_mesoAm,"""<indent 0 16>•　大規模轉化（時代1-5）： 力量啟動期間，己方任一城市中心範圍內，以及移入該範圍的所有單位，有45%的機率立即遭到轉化。\n•　眾神眷顧（時代6-11）： 在力量持續期間，位於你所擁有且建有神廟的領土內時，你所有陸上單位和建築受到的傷害降低33%。\n•　複製技術（時代11-15）： 力量啟動期間，每當你成功轉化一個單位，旁邊就會出現一個一模一樣的複製品。</indent>"""
+
+
+// generic game settings tooltips
+tt_fe_gameset_speed,"""遊戲速度：\n決定遊戲進行的快慢。"""
+tt_fe_gameset_startEpoch,"""起始時代\n若起始時代為隨機，所有玩家都會在同一個隨機時代開始。"""
+tt_fe_gameset_endEpoch,"""結束時代\n若結束時代為隨機而起始時代不是，所有玩家都會從起始時代開始。"""
+tt_fe_gameset_teams,"""隊伍"""
+tt_fe_gameset_teamsLocked,"""固定隊伍：\n選取此選項後，遊戲中無法透過外交改變起始隊伍分配。"""
+tt_fe_gameset_coopTeams,"""合作隊伍：\n選取此選項後，同一起始隊伍的所有玩家共同控制一個文明。"""
+tt_fe_gameset_lockSpeed,"""鎖定速度：\n選取此選項後，遊戲中無法變更遊戲速度。"""
+tt_fe_gameset_cheats,"""密技：\n選取此選項後，遊戲中可以使用密技。"""
+tt_fe_gameset_ceaseFire,"""開局停戰：\n停戰期間不得發動任何攻擊，且只能在起始領土內建造建築。"""
+tt_fe_gameset_ceaseFireTime,"""停戰時間"""
+tt_fe_gameset_popCap,"""城市人口：\n每座城市中心提供的人口上限。"""
+tt_fe_gameset_unbTreaties,"""不可撕毀條約：\n選取此選項後，所有有時限的外交條約都無法撕毀。"""
+tt_fe_gameset_lockHcap,"""鎖定強弱調整：\n選取此選項後，只有主機能變更玩家的強弱調整。"""
+tt_fe_gameset_teamPlace,"""隊伍配置：\n選取此選項後，同隊玩家會配置在彼此附近，否則隨機配置。"""
+tt_fe_gameset_popRedis,"""人口重新分配：\n選取此選項後，當玩家被移出遊戲時，其人口上限會重新分配給其餘玩家。"""
+tt_fe_gameset_maxPop,"""最大人口：\n這是全場的最大人口上限，遊戲開始時平均分給所有玩家。玩家遭淘汰時，其人口上限會重新分配給其餘玩家。"""
+tt_fe_gameset_qstart_Adv,"""快速開始：\n啟用此選項後，可以設定每位玩家起始部隊的規模。玩家按「選擇部隊」按鈕各自挑選範本，決定實際的部隊編成。"""
+tt_fe_gameset_qstart_Advanced,"""小型：\n依所選範本，每位玩家起始擁有17-26個單位和3-7座建築。"""
+tt_fe_gameset_qstart_Large,"""中型：\n依所選範本，每位玩家起始擁有30-51個單位和4-9座建築。"""
+tt_fe_gameset_qstart_Huge,"""大型：\n依所選範本，每位玩家起始擁有59-100個單位和6-13座建築。"""
+tt_fe_gameset_qstart_Basic,"""基本：\n啟用此選項後，只能設定每位玩家的起始市民數量。"""
+tt_fe_gameset_qstart_cit,"""每位玩家起始的市民數量。"""
+
+// tournament mode settings
+tt_fe_gameset_tournMode,"""按此按鈕自訂遊戲步調"""
+tt_fe_gameset_tournModeSlow,"""慢速：\n步調較慢的遊戲中，資源採集和建造速度較慢，生命值、佔領時間和轉化時間增加，造成的傷害降低。"""
+tt_fe_gameset_tournModeMedium,"""中速：\n這是預設的遊戲步調。"""
+tt_fe_gameset_tournModeFast,"""快速：\n步調較快的遊戲中，資源採集和建造速度較快，生命值、佔領時間和轉化時間減少，造成的傷害提高。"""
+tt_fe_gameset_tournModeCustom,"""自訂：\n可自行設定遊戲步調的各項數值。"""
+tt_fe_gameset_bldSpdProdMod,"""調整生產單位所需的時間。倍率低於1.00會縮短單位生產時間，高於1.00則會延長。"""
+tt_fe_gameset_bldSpdConsMod,"""調整建造建築所需的時間。倍率低於1.00會縮短建造時間，高於1.00則會延長。"""
+tt_fe_gameset_hitPointMod,"""調整所有單位與建築的生命值。倍率低於1.00會降低生命值，高於1.00則會提高。"""
+tt_fe_gameset_resGthrMod,"""調整市民採集資源（科技點數除外）的速度。倍率低於1.00會降低採集速度，高於1.00則會提高。"""
+tt_fe_gameset_bldCostMod,"""調整所有單位與建築的資源成本。倍率低於1.00會降低成本，高於1.00則會提高。"""
+tt_fe_gameset_epochUpMod,"""調整升級到下一時代所需的科技點數。倍率低於1.00會減少所需科技點數，高於1.00則會增加。"""
+tt_fe_gameset_techPtGthrMod,"""調整駐守的大學和神廟產生科技點數的速度。倍率低於1.00會降低速率，高於1.00則會提高。"""
+tt_fe_gameset_capResMod,"""調整佔領建築所需的時間。倍率低於1.00會縮短佔領時間，高於1.00則會延長。"""
+tt_fe_gameset_convResMod,"""調整轉化單位所需的時間。倍率低於1.00會縮短轉化時間，高於1.00則會延長。"""
+tt_fe_gameset_techResMod,"""調整研發科技所需的時間。倍率低於1.00會縮短研發時間，高於1.00則會延長。"""
+tt_fe_gameset_mvSpdMod,"""調整遊戲中所有單位的移動速度。倍率低於1.00會降低移動速度，高於1.00則會提高。"""
+tt_fe_gameset_damageMod,"""調整單位或建築造成的傷害。倍率低於1.00會降低傷害，高於1.00則會提高。"""
+tt_fe_gameset_immobildMod,"""調整固定防禦建築的生命值與攻擊力，包括哨站、要塞、高射砲和海岸砲。倍率低於1.00會降低攻擊力與生命值，高於1.00則會提高。"""
+
+// game settings resource levels descriptions
+tt_fe_resLv_Low,"""少量：\n起始擁有少量基本資源（食物、木材、石材和黃金），沒有特殊資源。"""
+tt_fe_resLv_Defensive,"""防禦：\n起始擁有少量基本資源（食物、木材、黃金），沒有特殊資源，但有較多石材可建造城牆和建築。"""
+tt_fe_resLv_Standard,"""標準：\n起始擁有相當充足的基本資源與特殊資源。"""
+tt_fe_resLv_High,"""大量：\n起始擁有大量的基本資源與特殊資源。"""
+tt_fe_resLv_DeathMatch,"""死鬥：\n起始擁有多到難以形容的基本資源與特殊資源。"""
+tt_fe_mp_destroyPlayer_diff,"""設定接手電腦玩家的難度。"""
+
+// game settings reveal map descriptions
+tt_fe_revealMap_Unrevealed,"""未揭露：\n地圖被黑幕覆蓋，且有戰爭迷霧。"""
+tt_fe_revealMap_Explored,"""已探索：\n移除地圖黑幕，地形可見，但仍有戰爭迷霧。"""
+tt_fe_revealMap_Revealed,"""全揭露：\n地圖上沒有黑幕和戰爭迷霧，一切隨時完全可見。"""
+
+// game settings MP destroyed player descriptions
+tt_fe_mp_destroyPlyr_Remove,"""移除：\n真人玩家離開遊戲時，其所有單位和建築都會從世界中移除。"""
+tt_fe_mp_destroyPlyr_NoAI,"""防守：\n真人玩家離開遊戲時，其所有單位和建築會留在世界中，遭攻擊時會反擊，但不會主動進攻。"""
+tt_fe_mp_destroyPlyr_AIEasiest,"""AI 接手（最簡單）：\n真人玩家離開遊戲時，由功能完整的 AI 以最簡單難度接手。"""
+tt_fe_mp_destroyPlyr_AIEasier,"""AI 接手（較簡單）：\n真人玩家離開遊戲時，由功能完整的 AI 以較簡單難度接手。"""
+tt_fe_mp_destroyPlyr_AIEasy,"""AI 接手（簡單）：\n真人玩家離開遊戲時，由功能完整的 AI 以簡單難度接手。"""
+tt_fe_mp_destroyPlyr_AINormal,"""AI 接手（普通）：\n真人玩家離開遊戲時，由功能完整的 AI 以普通難度接手。"""
+tt_fe_mp_destroyPlyr_AIHard,"""AI 接手（困難）：\n真人玩家離開遊戲時，由功能完整的 AI 以困難難度接手。"""
+tt_fe_mp_destroyPlyr_AIHardest,"""AI 接手（最困難）：\n真人玩家離開遊戲時，由功能完整的 AI 以最困難難度接手。"""
+
+// generic map settings tooltips
+tt_fe_mapset_elevation,"""起伏：\n決定地圖上陸地的平坦程度。"""
+tt_fe_mapset_forestation,"""森林覆蓋：\n決定地圖上的森林數量。"""
+tt_fe_mapset_rivers,"""河流：\n決定地圖上的河流數量。"""
+tt_fe_mapset_randmap,"""依所選地圖設定產生隨機地圖。"""
+tt_fe_mapset_loadmap,"""載入地圖檔來進行遊戲。"""
+tt_fe_mapset_browsemap,"""瀏覽可用的地圖檔。"""
+
+// resource distribution levels
+tt_fe_mapset_res_uniform,"""均勻：\n資源堆平均分布在地圖上所有領土。"""
+tt_fe_mapset_res_nonuniform,"""隨機：\n資源堆隨機分布在地圖上的領土，有些領土的資源堆比較多。此選項不影響玩家起始領土中的資源堆配置。"""
+
+// map settings size tooltips
+tt_fe_mapSize_Tiny,"""極小：\n玩家人數上限 = 2\n地圖大小 = 90x90"""
+tt_fe_mapSize_Small,"""小型：\n玩家人數上限 = 4\n地圖大小 = 120x120"""
+tt_fe_mapSize_Medium,"""中型：\n玩家人數上限 = 6\n地圖大小 = 160x160"""
+tt_fe_mapSize_Large,"""大型：\n玩家人數上限 = 8\n地圖大小 = 200x200"""
+tt_fe_mapSize_Huge,"""超大：\n玩家人數上限 = 10\n地圖大小 = 250x250"""
+tt_fe_mapSize_Gigantic,"""巨大：\n玩家人數上限 = 10\n地圖大小 = 300x300"""
+
+// map settings geography tooltips
+tt_fe_geo_SmallIslands,"""小群島：\n此地圖由被水域環繞的小島組成。"""
+tt_fe_geo_LargeIslands,"""大群島：\n此地圖由被水域環繞的大島組成。"""
+tt_fe_geo_Continents,"""大陸群：\n此地圖由被水域環繞的多塊大陸組成。"""
+tt_fe_geo_Plains,"""平原：\n此地圖全為陸地，沒有水域。"""
+tt_fe_geo_Mediterranean,"""地中海：\n此地圖由環繞一片大型內海的陸地組成。"""
+tt_fe_geo_Pangea,"""盤古大陸：\n此地圖由一塊被水道環繞的大陸組成。"""
+tt_fe_geo_random,"""隨機：\n隨機選擇地形類型。"""
+
+// map settings climate tooltips
+tt_fe_climate_Temperate,"""溫帶：\n此地圖使用溫帶地形組。"""
+tt_fe_climate_Arid,"""乾旱：\n此地圖使用乾旱地形組。"""
+tt_fe_climate_Tropical,"""熱帶：\n此地圖使用熱帶地形組。"""
+tt_fe_climate_random,"""隨機：\n隨機選擇氣候。"""
+
+// load map invalid map tooltips
+tt_fe_customMap_invalid,"""地圖檔無效"""
+tt_fe_customMap_numPlayers,"""地圖檔最多只支援%MAXPLAYERS%位玩家"""
+tt_fe_customMap_gameType,"""地圖檔不支援%GAMETYPE%遊戲類型"""
+
+// generic environmental settings tooltips
+tt_fe_envset_cycleSeasons,"""季節循環：\n選取此選項後，季節會依序更替。"""
+tt_fe_envset_minPerSeason,"""每季分鐘數：\n決定每個季節經歷幾分鐘。"""
+tt_fe_envset_startSeason,"""起始季節：\n遊戲開始時的季節。"""
+tt_fe_envset_timeOfDay,"""時段：\n決定遊戲中使用的光照條件。"""
+tt_fe_envset_weather,"""啟用天氣：\n選取此選項後，會依目前季節出現各種天氣。"""
+tt_fe_envset_wind,"""啟用風：\n選取此選項後，遊戲中會有風的效果。"""
+
+
+// GAMESPY TOOLTIPS
+
+// rating type
+tt_fe_gs_ratingType_Unrated,"""進行非排名遊戲不會影響你的排名積分。"""
+tt_fe_gs_ratingType_Tournament,"""排名錦標賽遊戲中，大部分遊戲選項都會鎖定，以確保公平與平衡。比賽結果會影響你的錦標賽積分。"""
+tt_fe_gs_ratingType_Skirmish,"""排名遭遇戰遊戲中，可使用所有一般遊戲選項。比賽結果會影響你的遭遇戰積分。"""
+
+// privacy type
+tt_fe_gs_privacy_Open,"""任何人都能加入你的遊戲。"""
+tt_fe_gs_privacy_Password,"""只有輸入正確密碼或受你明確邀請的玩家才能加入你的遊戲。"""
+
+// gamespy lobby tooltips
+tt_fe_gs_game_name,"""%GAME%"""
+tt_fe_gs_game_rating,"""排名：%RATINGTYPE%（主機積分%RATING%）"""
+tt_fe_gs_game_rating_hostUnk,"""排名：%RATINGTYPE%"""
+tt_fe_gs_game_rating_U,"""排名：非排名"""
+tt_fe_gs_game_type,"""遊戲類型：%TYPE%"""
+tt_fe_gs_game_filename,"""檔名：%FILENAME%"""
+tt_fe_gs_game_customMap,"""地圖：%MAP%"""
+tt_fe_gs_game_randomMap,"""地圖：隨機地圖（%CLIMATE%、%GEOGRAPHY%）"""
+tt_fe_gs_game_players,"""玩家（%CURRENT%/%MAX%）：\n<indent 10 10>%PLAYERS%</indent>"""
+tt_fe_gs_game_player,"""%NAME%、"""
+tt_fe_gs_game_playerLast,"""%NAME%"""
+tt_fe_gs_unknownfordemo,"""不明（試玩版）"""
+tt_fe_gs_player,"""%NAME% %AFK%\n版本：%VERSION%"""
+tt_fe_gs_playerinfo_afk,"""（離開）"""
+tt_fe_gs_playerinfo_notafk,""""""
+tt_fe_gs_player_CRCs,"""%NAME%\n版本：%VERSION%\nCRC：%CRCS%"""
+tt_fe_gs_unknown,"""不明"""
+tt_fe_gs_pending,"""等候中"""
+tt_fe_gs_buddy,"""%NAME%（%STATUS%）"""
+tt_fe_gs_buddyStatus_online,"""已登入"""
+tt_fe_gs_buddyStatus_offline,"""未登入"""
+tt_fe_gs_room_oneType,"""%NAME%\n遊戲類型：%GAMETYPE%\n房內玩家：%NUMPLAYERS%/%MAXPLAYERS%\n遊戲數：%NUMGAMES%"""
+tt_fe_gs_room_multTypes,"""%NAME%\n遊戲類型：%GAMETYPES%\n房內玩家：%NUMPLAYERS%/%MAXPLAYERS%\n遊戲數：%NUMGAMES%"""
+tt_fe_gs_room,"""%NAME%\n房內玩家：%NUMPLAYERS%/%MAXPLAYERS%\n遊戲數：%NUMGAMES%"""
+tt_fe_gs_room_type,"""%s、"""
+tt_fe_gs_room_typeLast,"""%s"""
+
+tt_fe_gs_pStats,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n總場數：%NUMTOTAL%\n最愛的遊戲類型：%FAVGAMETYPE%"""
+tt_fe_gs_pStats_winLoseS,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n獲勝後遭遇戰積分：+%WINDELTA%\n落敗後遭遇戰積分：-%LOSEDELTA%\n總場數：%NUMTOTAL%\n最愛的遊戲類型：%FAVGAMETYPE%"""
+tt_fe_gs_pStats_winLoseT,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n獲勝後錦標賽積分：+%WINDELTA%\n落敗後錦標賽積分：-%LOSEDELTA%\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n總場數：%NUMTOTAL%\n最愛的遊戲類型：%FAVGAMETYPE%"""
+
+tt_fe_gs_pStats_noFav,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n總場數：%NUMTOTAL%"""
+tt_fe_gs_pStats_winLoseS_noFav,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n獲勝後遭遇戰積分：+%WINDELTA%\n落敗後遭遇戰積分：-%LOSEDELTA%\n總場數：%NUMTOTAL%"""
+tt_fe_gs_pStats_winLoseT_noFav,"""錦標賽積分：%RATINGTOURN%（%NUMTOURN% %GAMETOURN%）\n獲勝後錦標賽積分：+%WINDELTA%\n落敗後錦標賽積分：-%LOSEDELTA%\n遭遇戰積分：%RATINGSK%（%NUMSK% %GAMESK%）\n總場數：%NUMTOTAL%"""
+
+tt_fe_gs_stats_game,"""遊戲"""
+tt_fe_gs_stats_games,"""遊戲"""
+
+tt_fe_gs_chatMonitor,"""%NAME%\n%NAME%是負責維護聊天規範的機器人。你可以在此閱讀聊天規範：http://www.gamespyarcade.com/support/chatrules.shtml"""
+
+// players list icon tooltips
+tt_fe_gs_ignored,"""你正在忽略此玩家"""
+tt_fe_gs_ingame,"""此玩家正在遊戲中"""
+
+
+/////////////////////////////////////////////////
+// OPTIONS TOOLTIPS
+
+// general options tooltips
+tt_fe_optgen_groupclick,"""啟用後，按一下即可選取單位所屬的整個陣型，ALT＋按一下則只選取該單位。否則，按一下只選取該單位，ALT＋按一下選取整個陣型。"""
+tt_fe_optgen_advancedUser,"""啟用後，單位動作按鈕面板會顯示「攻擊單位群」與「攻擊偏好單位類型」按鈕。"""

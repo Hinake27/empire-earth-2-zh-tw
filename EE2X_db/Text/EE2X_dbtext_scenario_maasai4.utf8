@@ -1,0 +1,63 @@
+﻿// Scenario Info
+txt_scen_m4_name,"""入侵"""
+txt_scen_m4_victory,"""你勝利了"""
+txt_scen_m4_loss,"""你輸了"""
+txt_scen_m4_hints,""">你將無法研究科技。\n\n> 使用巴里迪的「集結」能力，在戰鬥中取得優勢。\n\n> 為避免部隊自動攻擊貝林礦開採機，在主力對付敵軍抵抗的同時，派一個步兵單位去佔領你們正在爭奪的那台。部隊不會攻擊你正在嘗試佔領的建築。"""
+txt_scen_m4_history,"""過去五年間，馬賽人日漸興盛。他們控制了世界上已知最大的貝林礦藏，勢力愈發強大。然而正如酋長臨終前不久所預言，布爾克內吉人捲土重來，而且人數更多。若非他兒子巴里迪的英勇與犧牲，馬賽人早已像那些愛好和平的鄰人一樣，遭到擊敗、征服。"""
+txt_maasai_temp,"""暫定"""
+//tx_fe_prog_EE2X_Maasai4,"""The Burkeneji have spent the last five years building an army and fortifying their capital city Nairobi with the help of Globo Corp. They have launched an all out attack on us and our peaceful neighbors. Chief Daktari Bonde Nyama fought bravely and stopped the Burkeneji from overrunning our lands but died in the battle. His son, Baridi Hatari Nyama has become chief. The Burkeneji are too powerful to take on face to face, their capital city of Nairobi is too well defended. We must strike their outlying bases and cut them off from their Behrinium deposits. We must claim as many Behrinium deposits as possible and avenge the death of Daktari Bonde Nyama. The cowardly Kesho Mwizi is hiding in Nairobi, by destroying the enemy Behrinium mines and claiming them for ourselves we will draw him out of hiding."""
+txt_scen_m4_date,"""2038年秋"""
+tx_fe_prog_EE2X_Maasai4,"""與幕僚反覆商議後，巴里迪擬定了一項大膽的計畫。布爾克內吉人出口給環球公司的貝林礦，大多開採自肯亞東北部瓦吉爾一帶。此外，據信布爾克內吉首領凱肖．穆維齊正親自監督礦場。只要馬賽人能阻止他們生產，並把凱肖趕下台，布爾克內吉的戰爭機器就會停擺。環球公司在該地區肯定駐有兵力，但若布爾克內吉人證明無力守住貝林礦床，環球公司可能就會撤回對凱肖的支持。\n\n> 奪取一塊領土，建立新的作戰基地。"""
+// Objectives
+txt_scen_m4_pobj1,"""奪取領土"""
+txt_scen_m4_pobj1_desc,"""雖然敵人料想不到我們會大膽深入他們的領土，但想讓攻勢持續下去，就得先建立基地。"""
+txt_scen_m4_pobj2,"""擊殺凱肖．穆維齊"""
+txt_scen_m4_pobj2_desc,"""敵方軍閥凱肖．穆維齊正逐漸失去民心。他與環球公司結盟，經濟上收穫甚少，卻引發了與其他部族的重重衝突。只要除掉他，布爾克內吉人對馬賽人就不會再那麼咄咄逼人。"""
+txt_scen_m4_pobj3,"""摧毀或佔領所有貝林礦開採機"""
+txt_scen_m4_pobj3_desc,"""布爾克內吉人正在開採貝林礦並出口給環球公司。只要能中止他們的採礦能力，他們就無力資助對我方領土的軍事進犯。"""
+txt_scen_m4_dobj1,"""保護巴里迪．哈塔里．尼亞馬"""
+txt_scen_m4_dobj1_desc,"""若巴里迪．哈塔里．尼亞馬陣亡，你就會戰敗。"""
+txt_scen_m4_sobj1,"""佔領4台貝林礦開採機"""
+txt_scen_m4_sobj1_desc,"""布爾克內吉人已全面開發本地區的貝林礦床。不幸的是，我們沒有設備能建造任何新的開採機。不過萊斯科技公司承諾，只要我們至少完整佔領4台開採機，讓重建成本降到最低，就給予豐厚獎賞。小心！開採機只有8台，而且非常脆弱！"""
+txt_scen_m4_sobj2,"""干擾貝林礦貿易路線"""
+txt_scen_m4_sobj2_desc,"""在貿易配額達成前摧毀或佔領環球公司的市場，阻止布爾克內吉人完成50次貝林礦交易。只要能干擾布爾克內吉人的貿易運輸，環球公司應該就不得不撤回在本地區的軍事支援。"""
+
+// Mission text
+txt_warlord_dead,"""布爾克內吉軍閥已被擊斃！"""
+//txt_Behrinium_desc_no_trade,"""Behrinium can be refined into a powerful fuel. Once you build a mine on a Behrinium deposit, you will begin harvesting Behrinium. A shipment of Behrinium will be produced every few minutes. Send the truck to either Laistech's market in Maralai or Delta Corp's market in Namanga to receive resources, units, tech points and access to more advanced units and buildings. Unfortunately, the Burkeneji have surrounded Laistech and Delta Corp's markets. Behrinium shipments won't be produced until after you break the blockade. You will not be able to generate Tech points at Universities and Temples."""
+txt_m4_Tech,"""你透過貿易獲得了科技點數。"""
+txt_m4_Techs,"""現在可以研究先進科技。"""
+txt_m4_Heavy_Artillery,"""你從萊斯科技獲得了重砲。"""
+txt_m4_Light_Artillery,"""你從萊斯科技獲得了輕砲。"""
+txt_m4_alpha_Resources,"""你從萊斯科技獲得了資源。"""
+txt_m4_delta_Resources,"""你從三角洲公司獲得了資源。"""
+txt_m4_truck_produce,"""一批新的貝林礦已備妥，可以出口了。"""
+txt_m4_urnanium,"""我們取得了鈾礦場的設計圖，現在可以自行採集鈾了！"""
+text_maasai_mine_status,"""貝林礦開採機：%MINES%"""
+text_maasai_truck_status,"""貝林礦卡車：%TRUCKS%"""
+txt_warlord_spotted,"""我們發現了敵方軍閥凱肖．穆維齊。必須殺掉他！"""
+txt_m4_kalenjin_free,"""我們解放了卡倫金人，取得了萊斯科技的管道。"""
+txt_m4_sambura_free,"""我們解放了桑布拉人，取得了三角洲公司的管道。"""
+txt_m4_Kwafi_free,"""我們解放了克瓦菲人"""
+txt_m4_bridge,"""環球公司的工兵炸毀了通往他們當地作戰基地的橋樑。他們想爭取時間，盡可能多蒐集貝林礦！"""
+txt_m4_mines_completed,"""為感謝我們努力完整佔領貝林礦開採機，萊斯科技送來了建造機庫和直升機的設計圖與材料。"""
+txt_m4_destroy_mines,"""我們已摧毀布爾克內吉人在本地區的所有貝林礦開採機。這肯定會削弱他們的軍力。"""
+text_m4_trade_status,"""已完成交易：%TRADES%"""
+txt_m4_trade_bonus,"""升級"""
+txt_m4_trade_bonus_desc,"""別拖太久才去干擾布爾克內吉人與環球公司的貝林礦貿易！布爾克內吉人交易出去的貝林礦越多，武器和生產設施獲得的升級就越多！拖太久的話，他們可能會強大到打不贏！"""
+
+txt_m4_name_Maasai,"""馬賽"""
+txt_m4_name_Burkeneji,"""布爾克內吉"""
+txt_m4_name_Globo,"""環球公司"""
+txt_m4_name_Laistech,"""萊斯科技"""
+
+
+
+// Narration
+// Intro
+text_m4_cin_intro,"""達克塔里．邦德．尼亞馬去世後，其子巴里迪．哈塔里．尼亞馬繼任酋長。布爾克內吉勢力太強，無法正面對抗。我們必須攻其最弱處，終結他們的暴政。"""
+// Text for lose cinematic for hero death for all scenarios in Maasai1.utf8
+//text_maasai_cin_lose_hero,"""With the death of Baridi Hatari Nyama the Maasai were quickly subjugated.""" 
+// Text for lose cinematic "Lose control of Behrinium mine" in Maasai3.utf8
+//text_m3_cin_resource,"""Without control of the valuable Behrinium mines, the Maasai could not compete with it's enemies."""
+text_m4_cin_win,"""酋長凱肖．姆維齊一死，正是布爾克內吉最虛弱之時。肅清他們惡臭的時刻到了！"""
